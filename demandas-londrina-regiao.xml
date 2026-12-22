@@ -1,0 +1,1792 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-22T19:21:23.587Z" total="44" total_ranking="34">
+  <agregados>
+    <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
+    <sentimento>
+      <total>44</total>
+      <favoravel contagem="0" percentual="0"/>
+      <neutro contagem="6" percentual="13.6"/>
+      <critico contagem="38" percentual="86.4"/>
+      <predominante>critico</predominante>
+      <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
+    </sentimento>
+    <temas>
+      <tema categoria="obras_viario" contagem="12" percentual_ranking="35.3">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="4" percentual_ranking="11.8">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="4" percentual_ranking="11.8">Limpeza urbana</tema>
+      <tema categoria="transporte" contagem="4" percentual_ranking="11.8">Transporte</tema>
+      <tema categoria="saude" contagem="3" percentual_ranking="8.8">Saúde</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="5.9">Iluminação</tema>
+      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.9">Assistência social</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="2.9">Energia</tema>
+      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.9">Esporte e lazer</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.9">Meio ambiente</tema>
+      <tema categoria="servicos_publicos" contagem="1" percentual_ranking="2.9">Serviços públicos</tema>
+    </temas>
+    <fontes>
+      <fonte contagem="17">Instagram</fonte>
+      <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
+      <fonte contagem="4">cml.pr.gov.br</fonte>
+      <fonte contagem="4">Facebook</fonte>
+      <fonte contagem="3">gazetadoparana.com.br</fonte>
+      <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
+      <fonte contagem="2">Threads</fonte>
+      <fonte contagem="1">cmibipora.pr.gov.br</fonte>
+      <fonte contagem="1">newclique.com.br</fonte>
+      <fonte contagem="1">newslondrina.com.br</fonte>
+      <fonte contagem="1">orlandogonzalez.com.br</fonte>
+      <fonte contagem="1">pontocardial.com.br</fonte>
+      <fonte contagem="1">portalrolandia.com.br</fonte>
+      <fonte contagem="1">Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
+      <fonte contagem="1">tudoibipora.com.br</fonte>
+    </fontes>
+    <canais>
+      <canal contagem="17">instagram</canal>
+      <canal contagem="11">noticias</canal>
+      <canal contagem="10">site_oficial</canal>
+      <canal contagem="4">facebook</canal>
+      <canal contagem="2">threads</canal>
+    </canais>
+    <cidades>
+      <cidade contagem="26">Londrina</cidade>
+      <cidade contagem="6">Ibiporã</cidade>
+      <cidade contagem="5">Arapongas</cidade>
+      <cidade contagem="4">Rolândia</cidade>
+      <cidade contagem="3">Cambé</cidade>
+    </cidades>
+    <hashtags_palavras_chave>
+      <termo contagem="6">buracos</termo>
+      <termo contagem="4">drenagem</termo>
+      <termo contagem="4">sanepar</termo>
+      <termo contagem="4">ubs</termo>
+      <termo contagem="3">alagamento</termo>
+      <termo contagem="3">asfalto</termo>
+      <termo contagem="3">ministério público</termo>
+      <termo contagem="3">tapa-buraco</termo>
+      <termo contagem="2">ana rosa</termo>
+      <termo contagem="2">buraco</termo>
+      <termo contagem="2">cmtu</termo>
+      <termo contagem="2">espera</termo>
+      <termo contagem="2">iluminação</termo>
+      <termo contagem="2">iluminação pública</termo>
+      <termo contagem="2">manutenção</termo>
+      <termo contagem="2">segurança</termo>
+      <termo contagem="2">superlotação</termo>
+      <termo contagem="2">transporte escolar</termo>
+      <termo contagem="2">vazamento</termo>
+      <termo contagem="1">acessibilidade</termo>
+      <termo contagem="1">acesso a bairros</termo>
+      <termo contagem="1">acidente</termo>
+      <termo contagem="1">acostamento</termo>
+      <termo contagem="1">agepar</termo>
+      <termo contagem="1">ana eliza iii</termo>
+      <termo contagem="1">antt</termo>
+      <termo contagem="1">asfaltamento</termo>
+      <termo contagem="1">aterro</termo>
+      <termo contagem="1">atolamento</termo>
+      <termo contagem="1">auditoria</termo>
+      <termo contagem="1">avenida das torres</termo>
+      <termo contagem="1">avenida maracanã</termo>
+      <termo contagem="1">avenida maringá</termo>
+      <termo contagem="1">avenida selmi</termo>
+      <termo contagem="1">br-369</termo>
+      <termo contagem="1">bueiro</termo>
+      <termo contagem="1">cafezal</termo>
+      <termo contagem="1">caic</termo>
+      <termo contagem="1">calçada</termo>
+      <termo contagem="1">câmara</termo>
+      <termo contagem="1">campo de futebol</termo>
+      <termo contagem="1">cascalho</termo>
+      <termo contagem="1">cemitério</termo>
+      <termo contagem="1">central de remédios</termo>
+      <termo contagem="1">centrofarma</termo>
+      <termo contagem="1">chácaras são miguel</termo>
+      <termo contagem="1">chuva</termo>
+      <termo contagem="1">cmei</termo>
+      <termo contagem="1">coleta</termo>
+      <termo contagem="1">coleta de lixo</termo>
+      <termo contagem="1">contaminação</termo>
+      <termo contagem="1">copel</termo>
+      <termo contagem="1">cratera</termo>
+      <termo contagem="1">crateras</termo>
+      <termo contagem="1">descarte irregular</termo>
+      <termo contagem="1">distrito industrial</termo>
+      <termo contagem="1">enxurrada</termo>
+      <termo contagem="1">escola</termo>
+      <termo contagem="1">estrada rural</termo>
+      <termo contagem="1">falta de água</termo>
+      <termo contagem="1">fechamento</termo>
+      <termo contagem="1">fila</termo>
+      <termo contagem="1">frota</termo>
+      <termo contagem="1">goteira</termo>
+      <termo contagem="1">grama alta</termo>
+      <termo contagem="1">granja</termo>
+      <termo contagem="1">greve</termo>
+      <termo contagem="1">idosos</termo>
+      <termo contagem="1">indicações</termo>
+      <termo contagem="1">infiltração</termo>
+      <termo contagem="1">inglaterra</termo>
+      <termo contagem="1">iptu</termo>
+      <termo contagem="1">jamile dequech</termo>
+      <termo contagem="1">jardim campos verdes</termo>
+      <termo contagem="1">justiça fiscal</termo>
+      <termo contagem="1">licitação</termo>
+      <termo contagem="1">liminar</termo>
+      <termo contagem="1">limpeza</termo>
+      <termo contagem="1">lixo</termo>
+      <termo contagem="1">loris sahyun</termo>
+      <termo contagem="1">luminária apagada</termo>
+      <termo contagem="1">manutenção urbana</termo>
+      <termo contagem="1">manutenção viária</termo>
+      <termo contagem="1">mato alto</termo>
+      <termo contagem="1">mau cheiro</termo>
+      <termo contagem="1">medicamentos</termo>
+      <termo contagem="1">médicos</termo>
+      <termo contagem="1">miguel petri</termo>
+      <termo contagem="1">mobilidade urbana</termo>
+      <termo contagem="1">moradia</termo>
+      <termo contagem="1">moscas</termo>
+      <termo contagem="1">motiva paraná</termo>
+      <termo contagem="1">motociclistas</termo>
+      <termo contagem="1">motoristas</termo>
+      <termo contagem="1">neurocirurgia</termo>
+      <termo contagem="1">ônibus</termo>
+      <termo contagem="1">pavimentação</termo>
+      <termo contagem="1">pedestres</termo>
+      <termo contagem="1">pev</termo>
+      <termo contagem="1">pneu</termo>
+      <termo contagem="1">pneu estourado</termo>
+      <termo contagem="1">poço</termo>
+      <termo contagem="1">ponte</termo>
+      <termo contagem="1">ponto de ônibus</termo>
+      <termo contagem="1">ponto inteligente</termo>
+      <termo contagem="1">posto portelão</termo>
+      <termo contagem="1">praça</termo>
+      <termo contagem="1">praça escura</termo>
+      <termo contagem="1">procon</termo>
+      <termo contagem="1">progov</termo>
+      <termo contagem="1">pronto atendimento 18h</termo>
+      <termo contagem="1">prvias</termo>
+      <termo contagem="1">queda de energia</termo>
+      <termo contagem="1">rachadura</termo>
+      <termo contagem="1">recesso</termo>
+      <termo contagem="1">reclamações</termo>
+      <termo contagem="1">religamento</termo>
+      <termo contagem="1">reparo emergencial</termo>
+      <termo contagem="1">reparo insuficiente</termo>
+      <termo contagem="1">repasse atrasado</termo>
+      <termo contagem="1">reposição salarial</termo>
+      <termo contagem="1">resíduos</termo>
+      <termo contagem="1">rio bandeirantes</termo>
+      <termo contagem="1">rua anita pereira corrêa</termo>
+      <termo contagem="1">rua camilo simões</termo>
+      <termo contagem="1">rua canadá</termo>
+      <termo contagem="1">rua estados unidos</termo>
+      <termo contagem="1">rua luís da costa manso</termo>
+      <termo contagem="1">rua quebrada</termo>
+      <termo contagem="1">rua sovia</termo>
+      <termo contagem="1">ruas deterioradas</termo>
+      <termo contagem="1">samae</termo>
+      <termo contagem="1">santos dumont</termo>
+      <termo contagem="1">servidores</termo>
+      <termo contagem="1">sindserv</termo>
+      <termo contagem="1">subsídio</termo>
+      <termo contagem="1">tarifa</termo>
+      <termo contagem="1">taxa de lixo</termo>
+      <termo contagem="1">transporte coletivo</termo>
+      <termo contagem="1">traves</termo>
+      <termo contagem="1">uber preso</termo>
+      <termo contagem="1">urgência</termo>
+      <termo contagem="1">varrição</termo>
+      <termo contagem="1">vigilância sanitária</termo>
+      <termo contagem="1">vila romana</termo>
+      <termo contagem="1">zona norte</termo>
+      <termo contagem="1">zona rural</termo>
+      <termo contagem="1">zona sul</termo>
+    </hashtags_palavras_chave>
+    <perfis_destaque>
+      <perfil contagem="2">Duarte News (@duarte_news)</perfil>
+      <perfil contagem="1">@marcfilh</perfil>
+      <perfil contagem="1">Adriana Adami (@adrikadr)</perfil>
+      <perfil contagem="1">Andre Luz (@andreluzoficial)</perfil>
+      <perfil contagem="1">Antonio Souza (@oantonio_souza)</perfil>
+      <perfil contagem="1">Carlos Galdeano (@carlosgaldeanotv)</perfil>
+      <perfil contagem="1">Chiara Camargo (@chiaracamargo_)</perfil>
+      <perfil contagem="1">Duarte News (@duarte_news), relato de morador</perfil>
+      <perfil contagem="1">Eric Fernandes</perfil>
+      <perfil contagem="1">Felipe Macedo/Macedão TV (@emacedao)</perfil>
+      <perfil contagem="1">Janete (@janete_em_londrina)</perfil>
+      <perfil contagem="1">José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes</perfil>
+      <perfil contagem="1">Maicon Denis (@maicondenis.oficial)</perfil>
+      <perfil contagem="1">Mariadelourdes Beraldo (@beraldomariadelourdes)</perfil>
+      <perfil contagem="1">Modo Chef (@mariano_modochef)</perfil>
+      <perfil contagem="1">Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</perfil>
+      <perfil contagem="1">Rafael Couto Piza</perfil>
+      <perfil contagem="1">Repórter do Direito do Consumidor Paulo</perfil>
+      <perfil contagem="1">Roberto Fu (@robertofu_oficial)</perfil>
+      <perfil contagem="1">RTV Cidades (@rtvcidades)</perfil>
+      <perfil contagem="1">Shop do Berna</perfil>
+      <perfil contagem="1">Vander De Silvio Martins (@vanderdesilviomartins)</perfil>
+    </perfis_destaque>
+    <gestao_oficial total="10">
+      <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
+      <registro id="rolandia-avenida-selmi-reparos"><titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Rolândia</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalrolandia.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url></registro>
+      <registro id="ibipora-indicacoes-drenagem-educacao"><titulo>Câmara de Ibiporã aprova 12 indicações com demandas de drenagem, educação e mobilidade</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cmibipora.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cmibipora.pr.gov.br/imprensa/noticias/0/1/2026/3341</url></registro>
+      <registro id="londrina-avenida-geraldo-julio-alagamentos"><titulo>Indicação nº 25490/2026 — estudos para conter alagamentos na Avenida Geraldo Júlio</titulo><data_publicacao>2026-12-10</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cml.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302545</url></registro>
+      <registro id="londrina-iluminacao-mata-cafezal-iv"><titulo>Indicação nº 25501/2026 — iluminação pública na Mata do Cafezal IV</titulo><data_publicacao>2026-12-10</data_publicacao><cidade>Londrina</cidade><categoria>iluminacao</categoria><canal>site_oficial</canal><fonte>cml.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302631</url></registro>
+      <registro id="londrina-estrada-cegonha-indicacao"><titulo>Indicação nº 25417/2026 — manutenção da Estrada Rural da Cegonha (Patrimônio Selva)</titulo><data_publicacao>2026-12-09</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cml.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/1/0/302447</url></registro>
+      <registro id="londrina-ubs-estrutura-pedido-informacao"><titulo>Pedido de Informação nº 746/2026 — condições estruturais das UBSs de Londrina</titulo><data_publicacao>2026-12-04</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>site_oficial</canal><fonte>cml.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Pedidos-de-Informacoes/2026/2/0/301833</url></registro>
+      <registro id="londrina-iluminacao-campos-verdes"><titulo>Iluminação em praça do Jardim Campos Verdes (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>iluminacao</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302553</url></registro>
+      <registro id="londrina-tapa-buraco-inglaterra"><titulo>Tapa-buraco no Bairro Inglaterra (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538</url></registro>
+      <registro id="londrina-tapa-buraco-jamile-dequech"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></registro>
+      <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
+    </gestao_oficial>
+    <cobrancas_populacao total="30">
+      <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="londrina-repasse-entidades-idosos"><titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo><data_publicacao>2026-12-19</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>resposta_anunciada</status><url>https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas</url></registro>
+      <registro id="londrina-subsidio-transporte-controle"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><data_publicacao>2026-12-18</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>orlandogonzalez.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>resposta_anunciada</status><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></registro>
+      <registro id="londrina-via-san-lake-recanto-salto"><titulo>Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada</titulo><data_publicacao>2026-12-18</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Andre Luz (@andreluzoficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhG_nLbtYfD/</url></registro>
+      <registro id="londrina-taxa-coleta-lixo"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><data_publicacao>2026-12-18</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>newclique.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>resolvido</status><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></registro>
+      <registro id="londrina-espera-transporte-publico"><titulo>Longa espera pelo transporte público</titulo><data_publicacao>2026-12-18</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>threads</canal><fonte>Threads</fonte><autor>Vander De Silvio Martins (@vanderdesilviomartins)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.threads.com/@vanderdesilviomartins/post/DhHCwUnFguB</url></registro>
+      <registro id="londrina-crateras-avenida-das-torres"><titulo>Crateras na Avenida das Torres e danos a veículos</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Felipe Macedo/Macedão TV (@emacedao)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhEEw6Ov-l-/</url></registro>
+      <registro id="rolandia-poco-bartira-contaminacao"><titulo>Moradora pede fechamento de poço próximo a cemitério e aterro no Bartira</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Rolândia</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/DhDLMsSvjS-/</url></registro>
+      <registro id="arapongas-rua-sovia-buracos"><titulo>Rua Sovia com buracos profundos em área industrial</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Arapongas</cidade><categoria>obras_viario</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Rafael Couto Piza</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.facebook.com/reel/1477111537302723/</url></registro>
+      <registro id="cambe-vazamento-ana-eliza-iii"><titulo>Vazamento de água há cerca de um mês no Jardim Ana Eliza III</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Cambé</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Duarte News (@duarte_news), relato de morador</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhDTvlBR-Th/</url></registro>
+      <registro id="cambe-vazamento-ana-rosa"><titulo>Vazamento persistente há aproximadamente 20 dias no Jardim Ana Rosa</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Cambé</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Duarte News (@duarte_news)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhDqz3JBH0J/</url></registro>
+      <registro id="londrina-buraco-rua-camilo-simoes"><titulo>Buraco com água na Rua Camilo Simões</titulo><data_publicacao>2026-12-16</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Chiara Camargo (@chiaracamargo_)</autor><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhAtkuhRXNY/</url></registro>
+      <registro id="londrina-buracos-tampa-bueiro"><titulo>Buracos e tampa de bueiro afundada em via movimentada</titulo><data_publicacao>2026-12-16</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Modo Chef (@mariano_modochef)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhBaz-2hH8e/</url></registro>
+      <registro id="cambe-crateras-ana-rosa"><titulo>Crateras no asfalto do Jardim Ana Rosa</titulo><data_publicacao>2026-12-16</data_publicacao><cidade>Cambé</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Duarte News (@duarte_news)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhAuiMlxfsW/</url></registro>
+      <registro id="londrina-medicamentos-ubs-medicos"><titulo>Falta de medicamentos, fechamento de UBS e falta de médicos</titulo><data_publicacao>2026-12-16</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>threads</canal><fonte>Threads</fonte><autor>Adriana Adami (@adrikadr)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>em_atendimento</status><url>https://www.threads.com/@adrikadr/post/DhBOcptkSjy</url></registro>
+      <registro id="rolandia-falta-agua-bairros"><titulo>Falta de água recorrente em vários bairros</titulo><data_publicacao>2026-12-15</data_publicacao><cidade>Rolândia</cidade><categoria>agua_esgoto</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Eric Fernandes</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>em_atendimento</status><url>https://www.facebook.com/eric.fernandes.416800/posts/pfbid02LEhnnYpVHVTAjADskSzgSiHWSgURP6Gd7uf86BsKsqnXgp6TrxwLJhinUCSHaC2Al</url></registro>
+      <registro id="ibipora-vila-romana-coleta-lixo"><titulo>Vila Romana está há mais de uma semana sem coleta de lixo em Ibiporã</titulo><data_publicacao>2026-12-15</data_publicacao><cidade>Ibiporã</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://tudoibipora.com.br/vila-romana-esta-ha-mais-de-uma-semana-sem-coleta-de-lixo-em-ibipora/</url></registro>
+      <registro id="ibipora-campo-futebol-manutencao"><titulo>Campo de futebol com corte parcial da grama e traves caídas/enferrujadas</titulo><data_publicacao>2026-12-15</data_publicacao><cidade>Ibiporã</cidade><categoria>esporte_lazer</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Antonio Souza (@oantonio_souza)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg-x699S2Ac/</url></registro>
+      <registro id="londrina-rua-cafezal"><titulo>Rua deteriorada no Cafezal, com pedras entrando no quintal</titulo><data_publicacao>2026-12-15</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>@marcfilh</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg_FMvQRET-/</url></registro>
+      <registro id="arapongas-ruas-residenciais-buracos"><titulo>Ruas residenciais com grandes buracos e cascalho exposto</titulo><data_publicacao>2026-12-15</data_publicacao><cidade>Arapongas</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Mariadelourdes Beraldo (@beraldomariadelourdes)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg-tLUgIxa1/</url></registro>
+      <registro id="londrina-avenida-maringa-drenagem"><titulo>Avenida Maringá com asfalto deteriorado e acúmulo de água</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Shop do Berna</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.facebook.com/reel/1002321389224399/</url></registro>
+      <registro id="londrina-buracos-generalizados-uber"><titulo>Buracos generalizados e carro de aplicativo preso em cratera</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Janete (@janete_em_londrina)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg8kkHrimkF/</url></registro>
+      <registro id="rolandia-mp-transporte-escolar-coletivo"><titulo>MP investiga suspeita de fraude em contratos de transporte escolar e coletivo em Rolândia</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Rolândia</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://gazetadoparana.com.br/publico/mp-investiga-suspeita-fraude-contratos-transporte-rolandia</url></registro>
+      <registro id="ibipora-ponto-onibus-miguel-petri"><titulo>Ponto de ônibus novo entregue sem calçada e com buraco no piso</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Ibiporã</cidade><categoria>transporte</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Carlos Galdeano (@carlosgaldeanotv)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg7drDER_K8/</url></registro>
+      <registro id="londrina-iluminacao-praca-cafe-sul-4"><titulo>Iluminação apagada na Praça do Café Sul 4 e ruas próximas</titulo><data_publicacao>2026-12-13</data_publicacao><cidade>Londrina</cidade><categoria>iluminacao</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Roberto Fu (@robertofu_oficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg42_MKR15a/</url></registro>
+      <registro id="londrina-mato-alto-norte-shopping"><titulo>Mato alto no entorno do Londrina Norte Shopping</titulo><data_publicacao>2026-12-13</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Maicon Denis (@maicondenis.oficial)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/Dg5_yrsjtDm/</url></registro>
+      <registro id="arapongas-aricanduva-granja-odor"><titulo>Protesto contra mau cheiro e moscas atribuídos a granja em Aricanduva</titulo><data_publicacao>2026-12-12</data_publicacao><cidade>Arapongas</cidade><categoria>meio_ambiente</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>RTV Cidades (@rtvcidades)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dg2Z9EJBFNs/</url></registro>
+      <registro id="ibipora-enxurradas-pontes-caic"><titulo>Enxurradas comprometem pontes na zona rural e provocam alagamentos no CAIC e no centro de Ibiporã</titulo><data_publicacao>2026-12-10</data_publicacao><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>tudoibipora.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://tudoibipora.com.br/enxurradas-comprometem-pontes-na-zona-rural-e-provocam-alagamentos-no-caic-e-no-centro-de-ibipora/</url></registro>
+      <registro id="ibipora-iluminacao-santos-dumont"><titulo>Comerciantes e moradores voltam a reclamar da falta de iluminação na Avenida Santos Dumont, em Ibiporã</titulo><data_publicacao>2026-12-09</data_publicacao><cidade>Ibiporã</cidade><categoria>iluminacao</categoria><canal>noticias</canal><fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://tudoibipora.com.br/comerciantes-e-moradores-voltam-a-reclamar-da-falta-de-iluminacao-na-avenida-santos-dumont-em-ibipora/</url></registro>
+      <registro id="londrina-mp-descarte-lixo"><titulo>MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias</titulo><data_publicacao>2026-11-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>pontocardial.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias</url></registro>
+      <registro id="arapongas-br369-buracos"><titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url></registro>
+    </cobrancas_populacao>
+    <recomendacao_inteligencia>
+      <texto>Nos 44 registros coletados, o tema dominante no ranking é Obras e viário (12 de 34 itens do ranking), e Londrina concentra o maior volume (26 registros). A percepção predominante é crítico (86.4% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <tema_dominante categoria="obras_viario" contagem="12">Obras e viário</tema_dominante>
+      <cidade_maior_registros contagem="26">Londrina</cidade_maior_registros>
+      <sentimento_predominante>critico</sentimento_predominante>
+      <urgencias_altas_abertas>26</urgencias_altas_abertas>
+      <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
+      <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
+      <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
+    </recomendacao_inteligencia>
+    <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
+  </agregados>
+  <item>
+    <id>londrina-repasse-entidades-idosos</id>
+    <titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo>
+    <resumo>Liminar de 17/12 determinou repasse de R$ 947.576,44 a cinco instituições após atrasos que comprometeram serviços a 278 idosos e salários de 217 trabalhadores; algumas entidades fizeram empréstimos e faltaram insumos como fraldas geriátricas. Município deve apresentar plano para 2027.</resumo>
+    <data_publicacao>2026-12-19</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>gazetadoparana.com.br</fonte>
+    <autor/>
+    <url>https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Cinco instituições de acolhimento/atendimento diurno</local_detalhe>
+    <categoria>assistencia_social</categoria>
+    <subcategoria>idosos e repasses</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resposta_anunciada</status>
+    <cluster_id>assistencia-londrina-idosos-repasse</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>idosos</palavra>
+      <palavra>repasse atrasado</palavra>
+      <palavra>Ministério Público</palavra>
+      <palavra>liminar</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-subsidio-transporte-controle</id>
+    <titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo>
+    <resumo>Executivo protocolou em 18/12 PL que limita subsídios (R$ 100 milhões em 2027), exige custos comprovados, auditoria independente e publicação mensal de dados. Subsídios subiram de R$ 37,19 milhões (2022) para R$ 172,84 milhões (2025); tarifa pública é R$ 6,25 e usuários caíram 20% entre 2020 e 2026.</resumo>
+    <data_publicacao>2026-12-18</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>orlandogonzalez.com.br</fonte>
+    <autor/>
+    <url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Sistema de transporte coletivo</local_detalhe>
+    <categoria>transporte</categoria>
+    <subcategoria>subsídio e fiscalização</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resposta_anunciada</status>
+    <cluster_id>transporte-londrina-subsidio</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>transporte coletivo</palavra>
+      <palavra>subsídio</palavra>
+      <palavra>tarifa</palavra>
+      <palavra>auditoria</palavra>
+      <palavra>CMTU</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>A Tribuna Regional</nome><canal>noticias</canal><data>2026-12-19</data><url>http://atribuna.jor.br/projeto-de-lei-preve-regras-mais-rigorosas-de-controle-fiscalizacao-e-transparencia-no-transporte-publico/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-via-san-lake-recanto-salto</id>
+    <titulo>Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada</titulo>
+    <resumo>Morador mostra rachaduras, buracos e ausência de acostamento em via estreita; afirma que motoristas precisam desviar e teme acidente grave.</resumo>
+    <data_publicacao>2026-12-18</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Andre Luz (@andreluzoficial)</autor>
+    <url>https://www.instagram.com/reel/DhG_nLbtYfD/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Acesso aos bairros San Lake, Recanto do Salto e Bom Tempo</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pavimentação e segurança viária</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>17 curtidas; comentários não exibidos</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-san-lake</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buracos</palavra>
+      <palavra>acostamento</palavra>
+      <palavra>acidente</palavra>
+      <palavra>acesso a bairros</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-taxa-coleta-lixo</id>
+    <titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo>
+    <resumo>PL 282/2026, que mudaria a metodologia da taxa e aumentaria o custo para parte da população, recebeu 11 votos favoráveis e 8 contrários, abaixo dos 13 necessários, e foi arquivado. Debate envolveu justiça fiscal e déficit de R$ 40,7 milhões (2017–2024).</resumo>
+    <data_publicacao>2026-12-18</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>newclique.com.br</fonte>
+    <autor/>
+    <url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>taxa de coleta e tributos</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>misto</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resolvido</status>
+    <cluster_id>limpeza-londrina-taxa-lixo</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>taxa de lixo</palavra>
+      <palavra>coleta</palavra>
+      <palavra>justiça fiscal</palavra>
+      <palavra>Câmara</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-espera-transporte-publico</id>
+    <titulo>Longa espera pelo transporte público</titulo>
+    <resumo>Postagem compartilha vídeo criticando o tempo de espera pelo transporte coletivo e cobrando coerência nas políticas de mobilidade. Relato indireto, sem linha ou terminal identificado.</resumo>
+    <data_publicacao>2026-12-18</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>threads</canal>
+    <fonte>Threads</fonte>
+    <autor>Vander De Silvio Martins (@vanderdesilviomartins)</autor>
+    <url>https://www.threads.com/@vanderdesilviomartins/post/DhHCwUnFguB</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>transporte</categoria>
+    <subcategoria>espera e frequência</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>transporte-londrina-espera</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>ônibus</palavra>
+      <palavra>espera</palavra>
+      <palavra>mobilidade urbana</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-crateras-avenida-das-torres</id>
+    <titulo>Crateras na Avenida das Torres e danos a veículos</titulo>
+    <resumo>Reportagem local mostra buracos com água, sinalização improvisada e pneu estourado; moradores/motoristas relatam prejuízos e risco no tráfego.</resumo>
+    <data_publicacao>2026-12-17</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Felipe Macedo/Macedão TV (@emacedao)</autor>
+    <url>https://www.instagram.com/reel/DhEEw6Ov-l-/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Avenida das Torres</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>crateras</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>450 curtidas e 71 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-avenida-torres</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Avenida das Torres</palavra>
+      <palavra>cratera</palavra>
+      <palavra>pneu</palavra>
+      <palavra>manutenção viária</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>rolandia-poco-bartira-contaminacao</id>
+    <titulo>Moradora pede fechamento de poço próximo a cemitério e aterro no Bartira</titulo>
+    <resumo>Segundo o relato reproduzido, haveria risco de contaminação da água por resíduos e animais enterrados nas proximidades; a moradora pede fechamento do poço e construção de outro afastado. Alegação não verificada na coleta.</resumo>
+    <data_publicacao>2026-12-17</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes</autor>
+    <url>https://www.instagram.com/p/DhDLMsSvjS-/</url>
+    <cidade>Rolândia</cidade>
+    <bairro>Bartira</bairro>
+    <local_detalhe>Próximo ao cemitério e ao aterro</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>possível contaminação de poço</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>27 curtidas e 2 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-rolandia-bartira-poco</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>poço</palavra>
+      <palavra>Sanepar</palavra>
+      <palavra>cemitério</palavra>
+      <palavra>aterro</palavra>
+      <palavra>contaminação</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>rolandia-avenida-selmi-reparos</id>
+    <titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo>
+    <resumo>Chuvas e tráfego pesado agravaram danos na Avenida Selmi; reparos são paliativos e parte precisou ser refeita. Obra definitiva, com novas caixas de contenção/captação e readequação da drenagem, está em licitação.</resumo>
+    <data_publicacao>2026-12-17</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalrolandia.com.br</fonte>
+    <autor/>
+    <url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url>
+    <cidade>Rolândia</cidade>
+    <bairro/>
+    <local_detalhe>Avenida Selmi</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>drenagem e pavimento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>media</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>viario-rolandia-avenida-selmi</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Avenida Selmi</palavra>
+      <palavra>drenagem</palavra>
+      <palavra>reparo emergencial</palavra>
+      <palavra>licitação</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>arapongas-rua-sovia-buracos</id>
+    <titulo>Rua Sovia com buracos profundos em área industrial</titulo>
+    <resumo>Motorista registra asfalto quebrado, cascalho e terra, afirmando que o problema atravessa gestões apesar do pagamento de IPTU; comentários reforçam a reclamação.</resumo>
+    <data_publicacao>2026-12-17</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>facebook</canal>
+    <fonte>Facebook</fonte>
+    <autor>Rafael Couto Piza</autor>
+    <url>https://www.facebook.com/reel/1477111537302723/</url>
+    <cidade>Arapongas</cidade>
+    <bairro/>
+    <local_detalhe>Rua Sovia, distrito industrial</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pavimentação</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>36 curtidas e 12 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-arapongas-rua-sovia</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Rua Sovia</palavra>
+      <palavra>buracos</palavra>
+      <palavra>distrito industrial</palavra>
+      <palavra>IPTU</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>cambe-vazamento-ana-eliza-iii</id>
+    <titulo>Vazamento de água há cerca de um mês no Jardim Ana Eliza III</titulo>
+    <resumo>Morador relata vazamento na Rua Matelândia, visita técnica sem solução e rachaduras surgindo na calçada; pede providência urgente.</resumo>
+    <data_publicacao>2026-12-17</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Duarte News (@duarte_news), relato de morador</autor>
+    <url>https://www.instagram.com/reel/DhDTvlBR-Th/</url>
+    <cidade>Cambé</cidade>
+    <bairro>Jardim Ana Eliza III</bairro>
+    <local_detalhe>Rua Matelândia</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>vazamento e dano à calçada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>20 curtidas e 2 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-cambe-ana-eliza-iii</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Sanepar</palavra>
+      <palavra>vazamento</palavra>
+      <palavra>rachadura</palavra>
+      <palavra>Ana Eliza III</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>cambe-vazamento-ana-rosa</id>
+    <titulo>Vazamento persistente há aproximadamente 20 dias no Jardim Ana Rosa</titulo>
+    <resumo>Água acumulada sobre asfalto rachado na Rua Osório Ricieri, mesmo após manutenção atribuída à Sanepar.</resumo>
+    <data_publicacao>2026-12-17</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Duarte News (@duarte_news)</autor>
+    <url>https://www.instagram.com/reel/DhDqz3JBH0J/</url>
+    <cidade>Cambé</cidade>
+    <bairro>Jardim Ana Rosa</bairro>
+    <local_detalhe>Rua Osório Ricieri</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>vazamento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>4 curtidas; comentários não exibidos</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-cambe-ana-rosa</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>vazamento</palavra>
+      <palavra>Sanepar</palavra>
+      <palavra>Ana Rosa</palavra>
+      <palavra>asfalto</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buraco-rua-camilo-simoes</id>
+    <titulo>Buraco com água na Rua Camilo Simões</titulo>
+    <resumo>Moradora faz protesto bem-humorado ao lado de buraco sinalizado com bandeirinhas e pede asfaltamento; comentários relatam problemas semelhantes e quase acidentes, especialmente com motociclistas.</resumo>
+    <data_publicacao>2026-12-16</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Chiara Camargo (@chiaracamargo_)</autor>
+    <url>https://www.instagram.com/reel/DhAtkuhRXNY/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Rua Camilo Simões</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buraco</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>misto</sentimento>
+    <engajamento>5.474 curtidas e 396 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-camilo-simoes</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Rua Camilo Simões</palavra>
+      <palavra>buraco</palavra>
+      <palavra>motociclistas</palavra>
+      <palavra>asfaltamento</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buracos-tampa-bueiro</id>
+    <titulo>Buracos e tampa de bueiro afundada em via movimentada</titulo>
+    <resumo>Morador registra veículos passando por grandes buracos e afirma que um pneu estourou no local.</resumo>
+    <data_publicacao>2026-12-16</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Modo Chef (@mariano_modochef)</autor>
+    <url>https://www.instagram.com/reel/DhBaz-2hH8e/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Rua não identificada; área comercial</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buracos e drenagem</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>23 curtidas e 7 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-bueiro</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buraco</palavra>
+      <palavra>bueiro</palavra>
+      <palavra>pneu estourado</palavra>
+      <palavra>asfalto</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>cambe-crateras-ana-rosa</id>
+    <titulo>Crateras no asfalto do Jardim Ana Rosa</titulo>
+    <resumo>Buracos com água e cones próximo ao Posto Portelão estariam causando transtornos e preocupação a motoristas; segundo relato enviado ao veículo, o problema antecedia as chuvas recentes.</resumo>
+    <data_publicacao>2026-12-16</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Duarte News (@duarte_news)</autor>
+    <url>https://www.instagram.com/reel/DhAuiMlxfsW/</url>
+    <cidade>Cambé</cidade>
+    <bairro>Jardim Ana Rosa</bairro>
+    <local_detalhe>Próximo ao Posto Portelão</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>crateras</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>43 curtidas e 4 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-cambe-ana-rosa</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>crateras</palavra>
+      <palavra>motoristas</palavra>
+      <palavra>Ana Rosa</palavra>
+      <palavra>Posto Portelão</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>arapongas-pronto-atendimento-18h</id>
+    <titulo>Discussão sobre possível fechamento do Pronto Atendimento 18h no fim do ano</titulo>
+    <resumo>Publicação mobiliza moradores contra eventual fechamento; comentários relatam esperas de até quatro horas mesmo com a unidade funcionando e preocupação com deslocamento até serviços 24h. Não é confirmação de fechamento. Fonte relacionada informa recesso municipal de 19/12/2026 a 04/01/2027 com fechamento de UBSs, farmácias, CAPS e prontos atendimentos de 18h, mantendo UPA, unidade 24h, SAMU e plantão odontológico.</resumo>
+    <data_publicacao>2026-12-16</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>facebook</canal>
+    <fonte>Facebook</fonte>
+    <autor>Repórter do Direito do Consumidor Paulo</autor>
+    <url>https://www.facebook.com/permalink.php?story_fbid=pfbid02dcc4zgBpjFVQnALem8TSYggodkRMq1HPk9XKqcfg6qnWYwjiHjLNfERHupu5WNW1l&amp;id=61578972963687</url>
+    <cidade>Arapongas</cidade>
+    <bairro/>
+    <local_detalhe>Pronto Atendimento 18h</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>acesso e horário de funcionamento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>61 curtidas e 130 comentários</engajamento>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-arapongas-pa18h-recesso</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>pronto atendimento 18h</palavra>
+      <palavra>fechamento</palavra>
+      <palavra>urgência</palavra>
+      <palavra>espera</palavra>
+      <palavra>recesso</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>portalblogdolago.com.br</nome><canal>noticias</canal><data>2026-12-19</data><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-medicamentos-ubs-medicos</id>
+    <titulo>Falta de medicamentos, fechamento de UBS e falta de médicos</titulo>
+    <resumo>Moradora relata escassez de remédios, postos fechados por períodos de 10 a 15 dias, superlotação nas unidades restantes e dificuldade para conseguir atendimento e receitas. Fontes relacionadas tratam da manutenção das UBSs após o incêndio na Centrofarma e da força-tarefa para recompor estoques.</resumo>
+    <data_publicacao>2026-12-16</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>threads</canal>
+    <fonte>Threads</fonte>
+    <autor>Adriana Adami (@adrikadr)</autor>
+    <url>https://www.threads.com/@adrikadr/post/DhBOcptkSjy</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Rede municipal de saúde; unidade não identificada</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>medicamentos, UBS e profissionais</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>saude-londrina-centrofarma-medicamentos</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>UBS</palavra>
+      <palavra>medicamentos</palavra>
+      <palavra>médicos</palavra>
+      <palavra>superlotação</palavra>
+      <palavra>Centrofarma</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>corrivus.com.br</nome><canal>noticias</canal><data>2026-12-17</data><url>https://corrivus.com.br/parana/londrina/apos-incendio-na-centrofarma-londrina-mantera-funcionamento-das-ubss</url></fonte_relacionada>
+      <fonte_relacionada><nome>Prefeitura/Blog de Londrina</nome><canal>site_oficial</canal><data>2026-12-16</data><url>https://blog.londrina.pr.gov.br/?p=249713</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-espera-atendimento-especializado</id>
+    <titulo>Espera prolongada por atendimento especializado</titulo>
+    <resumo>Coluna usa como exemplo consulta de neurocirurgia eletiva marcada para três anos depois e relaciona a incerteza ao incêndio na Central de Remédios e ao fechamento temporário de UBS.</resumo>
+    <data_publicacao>2026-12-15</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</autor>
+    <url>https://www.instagram.com/p/Dg-voZIAYNL/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Rede municipal de saúde</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>fila e atendimento especializado</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>12 curtidas; comentários não exibidos</engajamento>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-londrina-fila-especializada</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>neurocirurgia</palavra>
+      <palavra>fila</palavra>
+      <palavra>Central de Remédios</palavra>
+      <palavra>UBS</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>rolandia-falta-agua-bairros</id>
+    <titulo>Falta de água recorrente em vários bairros</titulo>
+    <resumo>Morador cobra a Sanepar e a AGEPAR; comentários confirmam interrupções em Jardim Guanabara, Primavera, Santiago, Novo Horizonte, Vila Oliveira, Jardim Europa, Alto Boa Vista e Jardim Rosangelo, além de reclamações sobre contas e bombas próximas ao Rio Bandeirantes. Fonte relacionada: Sanepar informou captações dos ribeirões Ema e Jaú inundadas em 15/12, com poços, água do Rio Tibagi e caminhões-pipa.</resumo>
+    <data_publicacao>2026-12-15</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>facebook</canal>
+    <fonte>Facebook</fonte>
+    <autor>Eric Fernandes</autor>
+    <url>https://www.facebook.com/eric.fernandes.416800/posts/pfbid02LEhnnYpVHVTAjADskSzgSiHWSgURP6Gd7uf86BsKsqnXgp6TrxwLJhinUCSHaC2Al</url>
+    <cidade>Rolândia</cidade>
+    <bairro/>
+    <local_detalhe>Jardim Guanabara, Primavera, Santiago, Novo Horizonte, Vila Oliveira, Jardim Europa, Alto Boa Vista e Jardim Rosangelo (comentários)</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>interrupção de abastecimento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>65 curtidas e 87 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>agua-rolandia-abastecimento</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>Sanepar</palavra>
+      <palavra>AGEPAR</palavra>
+      <palavra>Rio Bandeirantes</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>sanepar.com.br</nome><canal>site_oficial</canal><data/><url>https://www.sanepar.com.br/es/node/203321</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-vila-romana-coleta-lixo</id>
+    <titulo>Vila Romana está há mais de uma semana sem coleta de lixo em Ibiporã</titulo>
+    <resumo>Moradores relataram lixeiras lotadas, necessidade de levar resíduos de volta para casa e varrição apenas uma vez por mês. Cobraram normalização do serviço e demonstraram preocupação com higiene e saúde pública.</resumo>
+    <data_publicacao>2026-12-15</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
+    <autor/>
+    <url>https://tudoibipora.com.br/vila-romana-esta-ha-mais-de-uma-semana-sem-coleta-de-lixo-em-ibipora/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro>Vila Romana</bairro>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>coleta de resíduos e varrição</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-ibipora-vila-romana</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coleta de lixo</palavra>
+      <palavra>Vila Romana</palavra>
+      <palavra>SAMAE</palavra>
+      <palavra>varrição</palavra>
+      <palavra>resíduos</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-campo-futebol-manutencao</id>
+    <titulo>Campo de futebol com corte parcial da grama e traves caídas/enferrujadas</titulo>
+    <resumo>Morador afirma que a manutenção foi incompleta e que recebe pedidos frequentes de moradores sobre esse e outro campo, citado como Pedro Esplendor.</resumo>
+    <data_publicacao>2026-12-15</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Antonio Souza (@oantonio_souza)</autor>
+    <url>https://www.instagram.com/reel/Dg-x699S2Ac/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe>Campo principal não identificado com precisão</local_detalhe>
+    <categoria>esporte_lazer</categoria>
+    <subcategoria>manutenção de campo</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>130 curtidas e 16 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>esporte-ibipora-campo</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>campo de futebol</palavra>
+      <palavra>grama alta</palavra>
+      <palavra>traves</palavra>
+      <palavra>manutenção</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-rua-cafezal</id>
+    <titulo>Rua deteriorada no Cafezal, com pedras entrando no quintal</titulo>
+    <resumo>Morador mostra asfalto quebrado, cascalho exposto e buracos em frente à residência, cobrando providências da prefeitura.</resumo>
+    <data_publicacao>2026-12-15</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>@marcfilh</autor>
+    <url>https://www.instagram.com/reel/Dg_FMvQRET-/</url>
+    <cidade>Londrina</cidade>
+    <bairro>Cafezal</bairro>
+    <local_detalhe>Zona Sul</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pavimentação residencial</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>1 curtida; comentários não exibidos</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-cafezal</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Cafezal</palavra>
+      <palavra>rua quebrada</palavra>
+      <palavra>cascalho</palavra>
+      <palavra>Zona Sul</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>arapongas-ruas-residenciais-buracos</id>
+    <titulo>Ruas residenciais com grandes buracos e cascalho exposto</titulo>
+    <resumo>Moradora documenta via severamente deteriorada e cobra o prefeito, afirmando que os reparos não resolveram o problema.</resumo>
+    <data_publicacao>2026-12-15</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Mariadelourdes Beraldo (@beraldomariadelourdes)</autor>
+    <url>https://www.instagram.com/reel/Dg-tLUgIxa1/</url>
+    <cidade>Arapongas</cidade>
+    <bairro/>
+    <local_detalhe>Rua/bairro não identificados</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pavimentação</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-arapongas-residencial</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>ruas deterioradas</palavra>
+      <palavra>buracos</palavra>
+      <palavra>reparo insuficiente</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-avenida-maringa-drenagem</id>
+    <titulo>Avenida Maringá com asfalto deteriorado e acúmulo de água</titulo>
+    <resumo>Morador registra pista molhada, rachaduras e água escoando junto à calçada, comparando a avenida a uma estrada rural.</resumo>
+    <data_publicacao>2026-12-14</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>facebook</canal>
+    <fonte>Facebook</fonte>
+    <autor>Shop do Berna</autor>
+    <url>https://www.facebook.com/reel/1002321389224399/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Avenida Maringá</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>drenagem e pavimento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>230 curtidas e 23 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-avenida-maringa</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Avenida Maringá</palavra>
+      <palavra>drenagem</palavra>
+      <palavra>asfalto</palavra>
+      <palavra>chuva</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buracos-generalizados-uber</id>
+    <titulo>Buracos generalizados e carro de aplicativo preso em cratera</titulo>
+    <resumo>Moradora afirma que há buracos em praticamente todas as ruas e retoma vídeo anterior em que um Uber ficou preso em uma cratera.</resumo>
+    <data_publicacao>2026-12-14</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Janete (@janete_em_londrina)</autor>
+    <url>https://www.instagram.com/reel/Dg8kkHrimkF/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Rua da moradora não identificada</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>manutenção generalizada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>52 curtidas e 23 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-generalizado</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buracos</palavra>
+      <palavra>Uber preso</palavra>
+      <palavra>manutenção urbana</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-indicacoes-drenagem-educacao</id>
+    <titulo>Câmara de Ibiporã aprova 12 indicações com demandas de drenagem, educação e mobilidade</titulo>
+    <resumo>Na sessão de 14/12, indicações pediram drenagem na Rua Iguaçu (Domingos Moia), onde água invade casas; reparo de calhas/telhado e infiltrações no CMEI Professora Dálgima Eik Mendes Borges; pavimentação e galerias em cerca de 500 m da Rua Ilha do Maracá (Recanto do Engenho); solução para alagamentos no CAIC; além de vias, mobilidade e segurança no trânsito.</resumo>
+    <data_publicacao>2026-12-14</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>site_oficial</canal>
+    <fonte>cmibipora.pr.gov.br</fonte>
+    <autor/>
+    <url>https://www.cmibipora.pr.gov.br/imprensa/noticias/0/1/2026/3341</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe>Domingos Moia; Recanto do Engenho; CAIC; CMEI Professora Dálgima Eik Mendes Borges</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>drenagem, pavimentação e manutenção escolar</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>drenagem-ibipora-indicacoes</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>alagamento</palavra>
+      <palavra>drenagem</palavra>
+      <palavra>CMEI</palavra>
+      <palavra>pavimentação</palavra>
+      <palavra>indicações</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>rolandia-mp-transporte-escolar-coletivo</id>
+    <titulo>MP investiga suspeita de fraude em contratos de transporte escolar e coletivo em Rolândia</titulo>
+    <resumo>Inquérito civil instaurado em 08/12 apura possível conluio entre empresas, fiscalização municipal deficiente e problemas concretos do serviço: falhas mecânicas, idade da frota e possível superlotação no transporte coletivo e escolar.</resumo>
+    <data_publicacao>2026-12-14</data_publicacao>
+    <data_fato>2026-12-08</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>gazetadoparana.com.br</fonte>
+    <autor/>
+    <url>https://gazetadoparana.com.br/publico/mp-investiga-suspeita-fraude-contratos-transporte-rolandia</url>
+    <cidade>Rolândia</cidade>
+    <bairro/>
+    <local_detalhe>Transporte coletivo/escolar municipal</local_detalhe>
+    <categoria>transporte</categoria>
+    <subcategoria>frota, superlotação e fiscalização</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>transporte-rolandia-contratos</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>transporte escolar</palavra>
+      <palavra>superlotação</palavra>
+      <palavra>frota</palavra>
+      <palavra>Ministério Público</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-ponto-onibus-miguel-petri</id>
+    <titulo>Ponto de ônibus novo entregue sem calçada e com buraco no piso</titulo>
+    <resumo>Repórter local mostra abrigo no Conjunto Miguel Petri com concreto rachado, mato, lixo, poste antigo e abertura circular no pavimento, cobrando acabamento e segurança.</resumo>
+    <data_publicacao>2026-12-14</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Carlos Galdeano (@carlosgaldeanotv)</autor>
+    <url>https://www.instagram.com/reel/Dg7drDER_K8/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro>Conjunto Miguel Petri</bairro>
+    <local_detalhe>Zona Sul</local_detalhe>
+    <categoria>transporte</categoria>
+    <subcategoria>ponto de ônibus e acessibilidade</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>160 curtidas e 6 comentários</engajamento>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>transporte-ibipora-miguel-petri</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>ponto de ônibus</palavra>
+      <palavra>calçada</palavra>
+      <palavra>acessibilidade</palavra>
+      <palavra>Miguel Petri</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-iluminacao-praca-cafe-sul-4</id>
+    <titulo>Iluminação apagada na Praça do Café Sul 4 e ruas próximas</titulo>
+    <resumo>Postagem relata praça, via pública e três ruas do entorno sem iluminação, em frente a escola estadual, e cobra serviço urgente da Londrina Iluminação.</resumo>
+    <data_publicacao>2026-12-13</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Roberto Fu (@robertofu_oficial)</autor>
+    <url>https://www.instagram.com/reel/Dg42_MKR15a/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Praça do Café Sul 4, em frente à Escola Estadual Maria Guileira</local_detalhe>
+    <categoria>iluminacao</categoria>
+    <subcategoria>iluminação pública e segurança</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>1 curtida e 1 comentário</engajamento>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>iluminacao-londrina-cafe-sul-4</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>iluminação</palavra>
+      <palavra>praça escura</palavra>
+      <palavra>escola</palavra>
+      <palavra>segurança</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-mato-alto-norte-shopping</id>
+    <titulo>Mato alto no entorno do Londrina Norte Shopping</titulo>
+    <resumo>Denúncia mostra vegetação tomando grades e passeios e cobra fiscalização/notificação do responsável, citando a regra municipal de limpeza de terrenos.</resumo>
+    <data_publicacao>2026-12-13</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Maicon Denis (@maicondenis.oficial)</autor>
+    <url>https://www.instagram.com/p/Dg5_yrsjtDm/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Zona Norte, entorno do Londrina Norte Shopping</local_detalhe>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>mato alto e fiscalização</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>30 curtidas e 5 comentários</engajamento>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-londrina-norte-shopping</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>mato alto</palavra>
+      <palavra>CMTU</palavra>
+      <palavra>limpeza</palavra>
+      <palavra>Zona Norte</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>arapongas-aricanduva-granja-odor</id>
+    <titulo>Protesto contra mau cheiro e moscas atribuídos a granja em Aricanduva</titulo>
+    <resumo>Moradores afirmam conviver há quase dois anos com odor e infestação de moscas e pedem fiscalização ambiental e sanitária, sem exigir necessariamente o fechamento da granja.</resumo>
+    <data_publicacao>2026-12-12</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>RTV Cidades (@rtvcidades)</autor>
+    <url>https://www.instagram.com/reel/Dg2Z9EJBFNs/</url>
+    <cidade>Arapongas</cidade>
+    <bairro>Aricanduva</bairro>
+    <local_detalhe>Distrito de Aricanduva</local_detalhe>
+    <categoria>meio_ambiente</categoria>
+    <subcategoria>odor e vetores</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>ambiente-arapongas-aricanduva-granja</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>granja</palavra>
+      <palavra>mau cheiro</palavra>
+      <palavra>moscas</palavra>
+      <palavra>vigilância sanitária</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-enxurradas-pontes-caic</id>
+    <titulo>Enxurradas comprometem pontes na zona rural e provocam alagamentos no CAIC e no centro de Ibiporã</titulo>
+    <resumo>Chuvas alagaram ponte no acesso ao Balneário Tibagi, levaram parte da cabeceira de ponte rural e voltaram a invadir pátios, refeitório e salas do CAIC; moradores e comunidade escolar cobraram drenagem e manutenção definitivas, e vereador pediu manutenção emergencial no Balneário Tibagi e na Rua da Fartura.</resumo>
+    <data_publicacao>2026-12-10</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>noticias</canal>
+    <fonte>tudoibipora.com.br</fonte>
+    <autor/>
+    <url>https://tudoibipora.com.br/enxurradas-comprometem-pontes-na-zona-rural-e-provocam-alagamentos-no-caic-e-no-centro-de-ibipora/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe>Balneário Tibagi; Rua da Fartura; zona rural; centro; CAIC</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pontes, alagamento e drenagem</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>drenagem-ibipora-enxurradas-caic</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>enxurrada</palavra>
+      <palavra>ponte</palavra>
+      <palavra>CAIC</palavra>
+      <palavra>alagamento</palavra>
+      <palavra>zona rural</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>tudoibipora.com.br</nome><canal>noticias</canal><data>2026-12-10</data><url>https://tudoibipora.com.br/enxurradas-comprometem-pontes-na-zona-rural-e-provocam-alagamentos-no-caic-e-no-centro-de-ibiporã/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-avenida-geraldo-julio-alagamentos</id>
+    <titulo>Indicação nº 25490/2026 — estudos para conter alagamentos na Avenida Geraldo Júlio</titulo>
+    <resumo>Pedido de estudos para conter alagamentos em toda a extensão da avenida, nas Chácaras São Miguel, para segurança e bem-estar dos moradores.</resumo>
+    <data_publicacao>2026-12-10</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>cml.pr.gov.br</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302545</url>
+    <cidade>Londrina</cidade>
+    <bairro>Chácaras São Miguel</bairro>
+    <local_detalhe>Avenida Geraldo Júlio</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>alagamento e drenagem</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>drenagem-londrina-geraldo-julio</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>alagamento</palavra>
+      <palavra>drenagem</palavra>
+      <palavra>Chácaras São Miguel</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-iluminacao-mata-cafezal-iv</id>
+    <titulo>Indicação nº 25501/2026 — iluminação pública na Mata do Cafezal IV</titulo>
+    <resumo>Pedido de instalação/manutenção da iluminação entre as ruas Hércules Acorsi, José Coli e João Locardaire de Oliveira para maior segurança de pedestres e motoristas.</resumo>
+    <data_publicacao>2026-12-10</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>cml.pr.gov.br</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302631</url>
+    <cidade>Londrina</cidade>
+    <bairro>Mata do Cafezal IV</bairro>
+    <local_detalhe>Ruas Hércules Acorsi, José Coli e João Locardaire de Oliveira</local_detalhe>
+    <categoria>iluminacao</categoria>
+    <subcategoria>iluminação pública</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>iluminacao-londrina-mata-cafezal-iv</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>iluminação pública</palavra>
+      <palavra>segurança</palavra>
+      <palavra>pedestres</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-iluminacao-santos-dumont</id>
+    <titulo>Comerciantes e moradores voltam a reclamar da falta de iluminação na Avenida Santos Dumont, em Ibiporã</titulo>
+    <resumo>Luminárias ornamentais estavam apagadas há meses e o ponto inteligente da avenida também estava sem luz, segundo comerciantes e moradores.</resumo>
+    <data_publicacao>2026-12-09</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>noticias</canal>
+    <fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
+    <autor/>
+    <url>https://tudoibipora.com.br/comerciantes-e-moradores-voltam-a-reclamar-da-falta-de-iluminacao-na-avenida-santos-dumont-em-ibipora/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe>Avenida Santos Dumont</local_detalhe>
+    <categoria>iluminacao</categoria>
+    <subcategoria>luminárias apagadas e manutenção</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>iluminacao-ibipora-santos-dumont</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>iluminação pública</palavra>
+      <palavra>Santos Dumont</palavra>
+      <palavra>luminária apagada</palavra>
+      <palavra>ponto inteligente</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-estrada-cegonha-indicacao</id>
+    <titulo>Indicação nº 25417/2026 — manutenção da Estrada Rural da Cegonha (Patrimônio Selva)</titulo>
+    <resumo>Estudantes relataram via em estado crítico, com muitos buracos; na chuva, lama atola o transporte escolar e alunos perdem aulas e avaliações. Pedido de manutenção, nivelamento e cascalhamento urgentes.</resumo>
+    <data_publicacao>2026-12-09</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>cml.pr.gov.br</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/1/0/302447</url>
+    <cidade>Londrina</cidade>
+    <bairro>Patrimônio Selva</bairro>
+    <local_detalhe>Estrada Rural da Cegonha</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>estrada rural e transporte escolar</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-estrada-cegonha</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>estrada rural</palavra>
+      <palavra>buracos</palavra>
+      <palavra>transporte escolar</palavra>
+      <palavra>atolamento</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-ubs-estrutura-pedido-informacao</id>
+    <titulo>Pedido de Informação nº 746/2026 — condições estruturais das UBSs de Londrina</titulo>
+    <resumo>Pedido cobra situação de conservação de cada UBS (goteiras, infiltrações, alagamentos, telhados, calhas, instalações elétricas/hidráulicas) e registros de problemas em 2025–2026, citando baixos indicadores de estrutura e reclamações recebidas.</resumo>
+    <data_publicacao>2026-12-04</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>cml.pr.gov.br</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Pedidos-de-Informacoes/2026/2/0/301833</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>UBSs do município</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>estrutura e manutenção de UBS</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-londrina-ubs-estrutura</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>UBS</palavra>
+      <palavra>infiltração</palavra>
+      <palavra>goteira</palavra>
+      <palavra>manutenção</palavra>
+      <palavra>PROGOV</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-procon-copel-notificacao</id>
+    <titulo>Procon de Londrina e de mais 50 cidades do Paraná notificam a Copel</titulo>
+    <resumo>Quedas, interrupções, oscilações e demora no religamento motivaram notificação coletiva. O Procon Londrina registrava cerca de 180 reclamações contra a Copel em 2026 até então.</resumo>
+    <data_publicacao>2026-12-04</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
+    <autor/>
+    <url>https://blog.londrina.pr.gov.br/?p=248953</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>energia</categoria>
+    <subcategoria>interrupções, oscilações e religamento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>energia-londrina-copel</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Copel</palavra>
+      <palavra>Procon</palavra>
+      <palavra>queda de energia</palavra>
+      <palavra>religamento</palavra>
+      <palavra>reclamações</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-servidores-reajuste-greve</id>
+    <titulo>Servidores aprovam indicativo de greve após manutenção de reajuste para novembro de 2027</titulo>
+    <resumo>Servidores municipais rejeitaram por unanimidade reposição de 5,15% apenas em novembro de 2027 e aprovaram indicativo de greve; Prefeitura manteve a proposta alegando responsabilidade fiscal.</resumo>
+    <data_publicacao>2026-12-01</data_publicacao>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>noticias</canal>
+    <fonte>newslondrina.com.br</fonte>
+    <autor/>
+    <url>https://newslondrina.com.br/noticia/tiago-amaral-mantem-reajuste-servidores-greve</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Funcionalismo municipal</local_detalhe>
+    <categoria>servicos_publicos</categoria>
+    <subcategoria>funcionalismo e greve</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>10 comentários visíveis na página (01–03/12), majoritariamente críticos</engajamento>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>servicos-londrina-servidores</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>servidores</palavra>
+      <palavra>greve</palavra>
+      <palavra>reposição salarial</palavra>
+      <palavra>SINDSERV</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-mp-descarte-lixo</id>
+    <titulo>MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias</titulo>
+    <resumo>Recomendações do MP cobram combate ao descarte irregular — 162 pontos identificados, PEVs do Vista Bela e Nova Conquista viraram depósitos a céu aberto — com monitoramento, fiscalização, câmeras e recuperação de áreas degradadas; e exigências ambientais/urbanísticas para moradias em terrenos públicos. Publicado em 30/11/2026 e atualizado em 17/12/2026.</resumo>
+    <data_publicacao>2026-11-30</data_publicacao>
+    <data_fato>2026-12-17</data_fato>
+    <periodo>anterior_atualizado</periodo>
+    <canal>noticias</canal>
+    <fonte>pontocardial.com.br</fonte>
+    <autor/>
+    <url>https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Vista Bela; Nova Conquista; fundos de vale</local_detalhe>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>descarte irregular e PEV</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-londrina-descarte-irregular</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>lixo</palavra>
+      <palavra>descarte irregular</palavra>
+      <palavra>PEV</palavra>
+      <palavra>Ministério Público</palavra>
+      <palavra>moradia</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>arapongas-br369-buracos</id>
+    <titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo>
+    <resumo>Requerimento à ANTT e à Motiva Paraná/PRVias pediu recuperação do pavimento. Fotos de 09/12/2026 mostravam buracos, desgaste e acúmulo de água, com risco a motoristas, motociclistas e pedestres. Data exata de publicação não confirmada na coleta; 10/12 é a data do requerimento.</resumo>
+    <data_publicacao/>
+    <data_fato>2026-12-10</data_fato>
+    <periodo>ampliado</periodo>
+    <canal>noticias</canal>
+    <fonte>gazetadoparana.com.br</fonte>
+    <autor/>
+    <url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url>
+    <cidade>Arapongas</cidade>
+    <bairro/>
+    <local_detalhe>BR-369, Avenida Maracanã</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pavimentação rodoviária</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-arapongas-br369</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>BR-369</palavra>
+      <palavra>Avenida Maracanã</palavra>
+      <palavra>buracos</palavra>
+      <palavra>ANTT</palavra>
+      <palavra>Motiva Paraná</palavra>
+      <palavra>PRVias</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-iluminacao-campos-verdes</id>
+    <titulo>Iluminação em praça do Jardim Campos Verdes (indicação)</titulo>
+    <resumo>Pedido de iluminação pública em praça ao lado de UBS, entre Avenida Bento Amaral Monteiro, Rua Luiza Denardim Menocin, Rua Simone Cristina Juliani e Rua Eurides Martins Lins. Localizada no conjunto de indicações de 09–10/12/2026; data individual a confirmar na ingestão.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302553</url>
+    <cidade>Londrina</cidade>
+    <bairro>Jardim Campos Verdes</bairro>
+    <local_detalhe>Praça ao lado de UBS</local_detalhe>
+    <categoria>iluminacao</categoria>
+    <subcategoria>praça e entorno de UBS</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>iluminacao-londrina-campos-verdes</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>iluminação</palavra>
+      <palavra>praça</palavra>
+      <palavra>UBS</palavra>
+      <palavra>Jardim Campos Verdes</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-tapa-buraco-inglaterra</id>
+    <titulo>Tapa-buraco no Bairro Inglaterra (indicação)</titulo>
+    <resumo>Pedido de reparo na Rua Canadá, próximo ao nº 20, esquina com Rua Estados Unidos. Localizada no conjunto de indicações de 09–10/12/2026; data individual a confirmar na ingestão.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538</url>
+    <cidade>Londrina</cidade>
+    <bairro>Bairro Inglaterra</bairro>
+    <local_detalhe>Rua Canadá, próximo ao nº 20, esquina com Rua Estados Unidos</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>tapa-buraco</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-inglaterra</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>tapa-buraco</palavra>
+      <palavra>Rua Canadá</palavra>
+      <palavra>Rua Estados Unidos</palavra>
+      <palavra>Inglaterra</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-tapa-buraco-jamile-dequech</id>
+    <titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo>
+    <resumo>Pedido de reparo em toda a Rua Luís da Costa Manso. Localizada no conjunto de indicações de 09–10/12/2026; data individual a confirmar na ingestão.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url>
+    <cidade>Londrina</cidade>
+    <bairro>Conjunto Jamile Dequech</bairro>
+    <local_detalhe>Rua Luís da Costa Manso</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>pavimentação</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-jamile-dequech</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>tapa-buraco</palavra>
+      <palavra>Rua Luís da Costa Manso</palavra>
+      <palavra>Jamile Dequech</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-tapa-buraco-loris-sahyun</id>
+    <titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo>
+    <resumo>Pedido de tapa-buraco na Rua Anita Pereira Corrêa, nº 101. Localizada no conjunto de indicações de 09–10/12/2026; data individual a confirmar na ingestão.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>ampliado</periodo>
+    <canal>site_oficial</canal>
+    <fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
+    <autor/>
+    <url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url>
+    <cidade>Londrina</cidade>
+    <bairro>Residencial Loris Sahyun</bairro>
+    <local_detalhe>Rua Anita Pereira Corrêa, nº 101</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>tapa-buraco</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-loris-sahyun</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>tapa-buraco</palavra>
+      <palavra>Rua Anita Pereira Corrêa</palavra>
+      <palavra>Loris Sahyun</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+</demandas>
+
