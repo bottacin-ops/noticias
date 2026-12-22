@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-22T19:21:23.587Z",
+  "gerado_em": "2026-12-22T21:01:00.980Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -25,6 +25,70 @@
       "gazetadoparana.com.br",
       "blogpoliticamente.com.br"
     ],
+    "hashtags_monitoradas": {
+      "redes": [
+        "Instagram",
+        "Facebook",
+        "Threads",
+        "TikTok"
+      ],
+      "por_cidade": {
+        "Londrina": [
+          "#londrina",
+          "#londrinense",
+          "#londrinando",
+          "#londrinapr",
+          "#pequenalondres",
+          "#londrinaeregiao"
+        ],
+        "Cambé": [
+          "#cambe",
+          "#cambé",
+          "#cambepr"
+        ],
+        "Rolândia": [
+          "#rolandia",
+          "#rolândia",
+          "#rolandiapr"
+        ],
+        "Arapongas": [
+          "#arapongas",
+          "#arapongaspr"
+        ],
+        "Ibiporã": [
+          "#ibipora",
+          "#ibiporã",
+          "#ibiporapr"
+        ],
+        "Jataizinho": [
+          "#jataizinho",
+          "#jataizinhopr"
+        ],
+        "Bela Vista do Paraíso": [
+          "#belavistadoparaiso",
+          "#belavistadoparaisopr"
+        ]
+      },
+      "demandas_gerais": [
+        "#soslondrina",
+        "#denuncia",
+        "#reclamacao",
+        "#buraco",
+        "#faltadeagua",
+        "#sanepar",
+        "#copel",
+        "#saudepublica",
+        "#transportepublico",
+        "#iluminacaopublica",
+        "#segurancapublica",
+        "#esgoto",
+        "#lixo",
+        "#alagamento",
+        "#enchente",
+        "#transito"
+      ],
+      "observacao": "Varredura de hashtags nas redes da Meta (Instagram, Facebook, Threads) e no TikTok a cada coleta (#londrina, #londrinense, #londrinando e a hashtag-base de cada cidade sempre; as demais rotacionam entre coletas, para economizar cota); só entram posts com demanda de serviço público local, e as hashtags reais de cada post vão em palavras_chave do item, com o #."
+    },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
   "total": 44,
