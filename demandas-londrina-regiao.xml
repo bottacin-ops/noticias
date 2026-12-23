@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-22T21:01:00.980Z" total="44" total_ranking="34">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-23T09:50:25.452Z" total="45" total_ranking="34">
   <hashtags_monitoradas>
     <redes>Instagram, Facebook, Threads, TikTok</redes>
     <cidade nome="Londrina"><hashtag>#londrina</hashtag><hashtag>#londrinense</hashtag><hashtag>#londrinando</hashtag><hashtag>#londrinapr</hashtag><hashtag>#pequenalondres</hashtag><hashtag>#londrinaeregiao</hashtag></cidade>
@@ -15,10 +15,10 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>44</total>
+      <total>45</total>
       <favoravel contagem="0" percentual="0"/>
-      <neutro contagem="6" percentual="13.6"/>
-      <critico contagem="38" percentual="86.4"/>
+      <neutro contagem="7" percentual="15.6"/>
+      <critico contagem="38" percentual="84.4"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
@@ -44,6 +44,7 @@
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
       <fonte contagem="2">Threads</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
+      <fonte contagem="1">Instagram @jovem_magnata011</fonte>
       <fonte contagem="1">newclique.com.br</fonte>
       <fonte contagem="1">newslondrina.com.br</fonte>
       <fonte contagem="1">orlandogonzalez.com.br</fonte>
@@ -53,31 +54,32 @@
       <fonte contagem="1">tudoibipora.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="17">instagram</canal>
+      <canal contagem="18">instagram</canal>
       <canal contagem="11">noticias</canal>
       <canal contagem="10">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="2">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="26">Londrina</cidade>
+      <cidade contagem="27">Londrina</cidade>
       <cidade contagem="6">Ibiporã</cidade>
       <cidade contagem="5">Arapongas</cidade>
       <cidade contagem="4">Rolândia</cidade>
       <cidade contagem="3">Cambé</cidade>
     </cidades>
     <hashtags_palavras_chave>
-      <termo contagem="6">buracos</termo>
+      <termo contagem="7">buracos</termo>
+      <termo contagem="4">asfalto</termo>
       <termo contagem="4">drenagem</termo>
       <termo contagem="4">sanepar</termo>
       <termo contagem="4">ubs</termo>
       <termo contagem="3">alagamento</termo>
-      <termo contagem="3">asfalto</termo>
       <termo contagem="3">ministério público</termo>
       <termo contagem="3">tapa-buraco</termo>
       <termo contagem="2">ana rosa</termo>
       <termo contagem="2">buraco</termo>
       <termo contagem="2">cmtu</termo>
+      <termo contagem="2">crateras</termo>
       <termo contagem="2">espera</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
@@ -120,7 +122,6 @@
       <termo contagem="1">contaminação</termo>
       <termo contagem="1">copel</termo>
       <termo contagem="1">cratera</termo>
-      <termo contagem="1">crateras</termo>
       <termo contagem="1">descarte irregular</termo>
       <termo contagem="1">distrito industrial</termo>
       <termo contagem="1">enxurrada</termo>
@@ -149,6 +150,7 @@
       <termo contagem="1">loris sahyun</termo>
       <termo contagem="1">luminária apagada</termo>
       <termo contagem="1">manutenção urbana</termo>
+      <termo contagem="1">manutencao viaria</termo>
       <termo contagem="1">manutenção viária</termo>
       <termo contagem="1">mato alto</termo>
       <termo contagem="1">mau cheiro</termo>
@@ -166,6 +168,7 @@
       <termo contagem="1">pavimentação</termo>
       <termo contagem="1">pedestres</termo>
       <termo contagem="1">pev</termo>
+      <termo contagem="1">placa bem-vindo londrina</termo>
       <termo contagem="1">pneu</termo>
       <termo contagem="1">pneu estourado</termo>
       <termo contagem="1">poço</termo>
@@ -218,6 +221,7 @@
     </hashtags_palavras_chave>
     <perfis_destaque>
       <perfil contagem="2">Duarte News (@duarte_news)</perfil>
+      <perfil contagem="1">@jovem_magnata011</perfil>
       <perfil contagem="1">@marcfilh</perfil>
       <perfil contagem="1">Adriana Adami (@adrikadr)</perfil>
       <perfil contagem="1">Andre Luz (@andreluzoficial)</perfil>
@@ -287,9 +291,9 @@
       <registro id="arapongas-br369-buracos"><titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 44 registros coletados, o tema dominante no ranking é Obras e viário (12 de 34 itens do ranking), e Londrina concentra o maior volume (26 registros). A percepção predominante é crítico (86.4% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 45 registros coletados, o tema dominante no ranking é Obras e viário (12 de 34 itens do ranking), e Londrina concentra o maior volume (27 registros). A percepção predominante é crítico (84.4% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="12">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="26">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="27">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
       <urgencias_altas_abertas>26</urgencias_altas_abertas>
       <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
@@ -298,6 +302,41 @@
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-buracos-placa-bem-vindo</id>
+    <titulo>Crateras junto à placa de boas-vindas a Londrina viram crítica à manutenção viária</titulo>
+    <resumo>Reel publicado após o corte mostra homem diante de asfalto danificado com grandes buracos cheios de água, ao lado da placa &apos;Seja bem-vindo à nossa atual amada Londrina&apos;, em tom irônico de crítica à conservação viária. Bairro/via exata não informados no post (não verificado); post semelhante no Facebook no mesmo dia, no mesmo local da placa, reforça o sinal. Fora do ranking por falta de localização precisa.</resumo>
+    <data_publicacao>2026-12-22T23:11:36Z</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram @jovem_magnata011</fonte>
+    <autor>@jovem_magnata011</autor>
+    <url>https://www.instagram.com/reel/DhRM5nTtKw5/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Junto à placa de boas-vindas a Londrina; via/bairro não informados</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buracos/crateras na via</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>critico_ironico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>londrina-obras-viario-buracos</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buracos</palavra>
+      <palavra>crateras</palavra>
+      <palavra>asfalto</palavra>
+      <palavra>manutencao viaria</palavra>
+      <palavra>placa bem-vindo Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>Facebook Maicon Denis</nome><canal>facebook</canal><data>2026-12-22T10:33:14Z</data><url>https://www.facebook.com/permalink.php?story_fbid=pfbid0hUi42RHE3piPrmeuedGADCciSppazGQcwgbXGc5DinhkbqNag4jQeFBcRZye5XSBl&amp;id=61584786765960</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-repasse-entidades-idosos</id>
     <titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo>
