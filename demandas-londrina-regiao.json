@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-23T15:50:28.491Z",
+  "gerado_em": "2026-12-23T20:01:05.583Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -1083,13 +1083,14 @@
       }
     ],
     "cruzamento_respostas": {
-      "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato e o melhor desfecho do grupo vale para todos, sem apagar registro.",
+      "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
         "demandas_ranking": 42,
-        "resolvidas": 3,
+        "resolvidas": 1,
+        "cobranca_ativa": 3,
         "com_resposta": 6,
         "somente_indicacao": 2,
-        "sem_resposta_registrada": 31,
+        "sem_resposta_registrada": 30,
         "respostas_oficiais": 2,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 8
@@ -1113,7 +1114,7 @@
             "url": "https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina",
             "cluster_id": "londrina-transporte-repasse"
           },
-          "desfecho": "sem_resposta_registrada",
+          "desfecho": "cobranca_ativa",
           "respostas": [],
           "mesmo_fato": [
             {
@@ -1133,6 +1134,26 @@
               "url": "https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina",
               "cluster_id": "londrina-transporte-repasse",
               "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-acil-cobra-transporte-coletivo",
+              "titulo": "ACIL cobra solução urgente para o transporte coletivo de Londrina",
+              "data_publicacao": "2026-12-23T09:22:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina",
+              "cluster_id": "londrina-transporte-repasse",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
             }
           ]
         },
@@ -1156,7 +1177,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1178,7 +1200,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1198,7 +1221,7 @@
             "url": "https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "londrina-transporte-repasse-paralisacao-2026-12-22"
           },
-          "desfecho": "resolvida",
+          "desfecho": "cobranca_ativa",
           "respostas": [],
           "mesmo_fato": [
             {
@@ -1218,6 +1241,26 @@
               "url": "https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina",
               "cluster_id": "londrina-transporte-repasse",
               "motivo": "mesmo fato provável (termos em comum: paralisacao, repasse, londrisul)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-acil-cobra-transporte-coletivo",
+              "titulo": "ACIL cobra solução urgente para o transporte coletivo de Londrina",
+              "data_publicacao": "2026-12-23T09:22:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina",
+              "cluster_id": "londrina-transporte-repasse",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
             }
           ]
         },
@@ -1241,7 +1284,8 @@
           },
           "desfecho": "com_resposta",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1263,7 +1307,8 @@
           },
           "desfecho": "com_resposta",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1285,7 +1330,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1307,7 +1353,8 @@
           },
           "desfecho": "resolvida",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1329,7 +1376,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1351,7 +1399,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1373,7 +1422,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1395,7 +1445,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1417,7 +1468,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1439,7 +1491,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1461,7 +1514,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1483,7 +1537,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1505,7 +1560,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1547,7 +1603,8 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1569,7 +1626,8 @@
           },
           "desfecho": "com_resposta",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1591,7 +1649,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1613,7 +1672,8 @@
           },
           "desfecho": "com_resposta",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1635,7 +1695,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1657,7 +1718,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1679,7 +1741,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1701,7 +1764,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1723,7 +1787,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1745,7 +1810,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1767,7 +1833,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1789,7 +1856,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1811,7 +1879,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1833,7 +1902,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1855,7 +1925,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1897,7 +1968,8 @@
               "motivo": "mesma cidade e tema, local em comum: caic"
             }
           ],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1919,7 +1991,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1941,7 +2014,8 @@
           },
           "desfecho": "com_resposta",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1963,7 +2037,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -1985,7 +2060,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -2007,7 +2083,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -2027,7 +2104,7 @@
             "url": "https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina",
             "cluster_id": "londrina-transporte-repasse"
           },
-          "desfecho": "resolvida",
+          "desfecho": "cobranca_ativa",
           "respostas": [],
           "mesmo_fato": [
             {
@@ -2066,6 +2143,26 @@
               "cluster_id": "londrina-transporte-repasse-paralisacao-2026-12-22",
               "motivo": "mesmo fato provável (termos em comum: paralisacao, repasse, londrisul)"
             }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-acil-cobra-transporte-coletivo",
+              "titulo": "ACIL cobra solução urgente para o transporte coletivo de Londrina",
+              "data_publicacao": "2026-12-23T09:22:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina",
+              "cluster_id": "londrina-transporte-repasse",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
           ]
         },
         {
@@ -2088,7 +2185,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -2130,7 +2228,8 @@
               "motivo": "mesma cidade e tema, local em comum: estrada"
             }
           ],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -2152,7 +2251,8 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": []
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         }
       ],
       "respostas_sem_demanda_correspondente": [
@@ -3027,7 +3127,7 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 55 registros coletados, o tema dominante no ranking é Obras e viário (16 de 42 itens do ranking), e Londrina concentra o maior volume (35 registros). A percepção predominante é crítico (83.6% dos registros), com 29 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 3 demanda(s) do ranking consta(m) resolvida(s), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 31 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 55 registros coletados, o tema dominante no ranking é Obras e viário (16 de 42 itens do ranking), e Londrina concentra o maior volume (35 registros). A percepção predominante é crítico (83.6% dos registros), com 29 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 3 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 30 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
