@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-23T20:01:05.583Z",
+  "gerado_em": "2026-12-23T21:50:24.562Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -99,23 +99,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 55,
-  "total_ranking": 42,
+  "total": 57,
+  "total_ranking": 44,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 55,
+      "total": 57,
       "favoravel": {
         "contagem": 0,
         "percentual": 0
       },
       "neutro": {
         "contagem": 9,
-        "percentual": 16.4
+        "percentual": 15.8
       },
       "critico": {
-        "contagem": 46,
-        "percentual": 83.6
+        "contagem": 48,
+        "percentual": 84.2
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -125,67 +125,67 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 16,
-        "percentual_ranking": 38.1
+        "percentual_ranking": 36.4
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 16.7
+        "percentual_ranking": 15.9
+      },
+      {
+        "categoria": "limpeza_urbana",
+        "rotulo": "Limpeza urbana",
+        "contagem": 5,
+        "percentual_ranking": 11.4
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 4,
-        "percentual_ranking": 9.5
-      },
-      {
-        "categoria": "limpeza_urbana",
-        "rotulo": "Limpeza urbana",
-        "contagem": 4,
-        "percentual_ranking": 9.5
+        "percentual_ranking": 9.1
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
-        "contagem": 3,
-        "percentual_ranking": 7.1
+        "contagem": 4,
+        "percentual_ranking": 9.1
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 4.8
+        "percentual_ranking": 4.5
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 4.8
+        "percentual_ranking": 4.5
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 1,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       }
     ],
     "fontes": [
@@ -206,15 +206,19 @@
         "contagem": 4
       },
       {
+        "fonte": "taroba.com.br",
+        "contagem": 4
+      },
+      {
         "fonte": "gazetadoparana.com.br",
         "contagem": 3
       },
       {
-        "fonte": "taroba.com.br",
-        "contagem": 3
+        "fonte": "bonde.com.br",
+        "contagem": 2
       },
       {
-        "fonte": "bonde.com.br",
+        "fonte": "folhadelondrina.com.br",
         "contagem": 2
       },
       {
@@ -231,10 +235,6 @@
       },
       {
         "fonte": "cmibipora.pr.gov.br",
-        "contagem": 1
-      },
-      {
-        "fonte": "folhadelondrina.com.br",
         "contagem": 1
       },
       {
@@ -281,7 +281,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 21
+        "contagem": 23
       },
       {
         "canal": "instagram",
@@ -303,7 +303,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 35
+        "contagem": 37
       },
       {
         "cidade": "Arapongas",
@@ -340,6 +340,10 @@
         "contagem": 5
       },
       {
+        "termo": "paralisação",
+        "contagem": 4
+      },
+      {
         "termo": "sanepar",
         "contagem": 4
       },
@@ -364,15 +368,15 @@
         "contagem": 3
       },
       {
-        "termo": "paralisação",
-        "contagem": 3
-      },
-      {
         "termo": "tapa-buraco",
         "contagem": 3
       },
       {
         "termo": "ana rosa",
+        "contagem": 2
+      },
+      {
+        "termo": "câmara",
         "contagem": 2
       },
       {
@@ -397,6 +401,10 @@
       },
       {
         "termo": "iluminação pública",
+        "contagem": 2
+      },
+      {
+        "termo": "londrina",
         "contagem": 2
       },
       {
@@ -425,6 +433,10 @@
       },
       {
         "termo": "superlotação",
+        "contagem": 2
+      },
+      {
+        "termo": "taxa de lixo",
         "contagem": 2
       },
       {
@@ -536,10 +548,6 @@
         "contagem": 1
       },
       {
-        "termo": "câmara",
-        "contagem": 1
-      },
-      {
         "termo": "cambé",
         "contagem": 1
       },
@@ -617,6 +625,10 @@
       },
       {
         "termo": "falta de água",
+        "contagem": 1
+      },
+      {
+        "termo": "falta de pagamento",
         "contagem": 1
       },
       {
@@ -856,6 +868,10 @@
         "contagem": 1
       },
       {
+        "termo": "recurso",
+        "contagem": 1
+      },
+      {
         "termo": "religamento",
         "contagem": 1
       },
@@ -920,7 +936,15 @@
         "contagem": 1
       },
       {
+        "termo": "santa casa",
+        "contagem": 1
+      },
+      {
         "termo": "santos dumont",
+        "contagem": 1
+      },
+      {
+        "termo": "saúde",
         "contagem": 1
       },
       {
@@ -944,10 +968,6 @@
         "contagem": 1
       },
       {
-        "termo": "taxa de lixo",
-        "contagem": 1
-      },
-      {
         "termo": "terceirizadas",
         "contagem": 1
       },
@@ -965,6 +985,10 @@
       },
       {
         "termo": "varrição",
+        "contagem": 1
+      },
+      {
+        "termo": "vereadores",
         "contagem": 1
       },
       {
@@ -1085,12 +1109,12 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 42,
-        "resolvidas": 1,
-        "cobranca_ativa": 3,
+        "demandas_ranking": 44,
+        "resolvidas": 0,
+        "cobranca_ativa": 5,
         "com_resposta": 6,
         "somente_indicacao": 2,
-        "sem_resposta_registrada": 30,
+        "sem_resposta_registrada": 31,
         "respostas_oficiais": 2,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 8
@@ -1202,6 +1226,90 @@
           "respostas": [],
           "mesmo_fato": [],
           "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-santa-casa-paralisacao-pagamento",
+            "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
+            "data_publicacao": "2026-12-23",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "saude",
+            "canal": "noticias",
+            "fonte": "taroba.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
+            "cluster_id": "saude-londrina-santa-casa-pagamentos"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+            "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+            "data_publicacao": "2026-12-23",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "noticias",
+            "fonte": "folhadelondrina.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+            "cluster_id": "limpeza-londrina-taxa-lixo"
+          },
+          "desfecho": "cobranca_ativa",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-taxa-coleta-lixo",
+              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "newclique.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resolvido",
+              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -1351,10 +1459,48 @@
             "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "resolvida",
+          "desfecho": "cobranca_ativa",
           "respostas": [],
-          "mesmo_fato": [],
-          "cobrancas_ativas": []
+          "mesmo_fato": [
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -2578,7 +2724,7 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 34,
+      "total": 36,
       "itens": [
         {
           "id": "londrina-acil-cobra-transporte-coletivo",
@@ -2627,6 +2773,38 @@
           "tipo_sinal": "demanda_cidada_direta",
           "status": "aberto",
           "url": "https://portalverdade.com.br/funcionarias-terceirizadas-de-cambe-denunciam-atrasos-salariais-e-cobram-providencias/"
+        },
+        {
+          "id": "londrina-santa-casa-paralisacao-pagamento",
+          "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
+          "data_publicacao": "2026-12-23",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "canal": "noticias",
+          "fonte": "taroba.com.br",
+          "autor": null,
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5"
+        },
+        {
+          "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+          "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+          "data_publicacao": "2026-12-23",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "noticias",
+          "fonte": "folhadelondrina.com.br",
+          "autor": null,
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         },
         {
           "id": "londrina-repasse-entidades-idosos",
@@ -3127,19 +3305,19 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 55 registros coletados, o tema dominante no ranking é Obras e viário (16 de 42 itens do ranking), e Londrina concentra o maior volume (35 registros). A percepção predominante é crítico (83.6% dos registros), com 29 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 3 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 30 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 57 registros coletados, o tema dominante no ranking é Obras e viário (16 de 44 itens do ranking), e Londrina concentra o maior volume (37 registros). A percepção predominante é crítico (84.2% dos registros), com 30 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 31 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 16,
-        "percentual_ranking": 38.1
+        "percentual_ranking": 36.4
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 35
+        "contagem": 37
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 29,
+      "urgencias_altas_abertas": 30,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
         "contagem": 17
@@ -3242,6 +3420,95 @@
       "cluster_id": "servicos-cambe-terceirizadas-salarios",
       "incluir_no_ranking": true,
       "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-santa-casa-paralisacao-pagamento",
+      "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias (há cerca de 2 horas na leitura das 17h58 de 23/12/2026) relata paralisação de funcionários da Santa Casa de Londrina por falta de pagamento; detalhe além da manchete não visível nessa via. Fontes relacionadas relatam atrasos de honorários/salários persistindo em 22–23/12, mesmo após antecipação de R$ 1,5 milhão anunciada pela Prefeitura em 21/12.",
+      "data_publicacao": "2026-12-23",
+      "data_fato": "2026-12-23",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Santa Casa de Londrina",
+      "categoria": "saude",
+      "subcategoria": "pagamento_profissionais_saude",
+      "urgencia": "alta",
+      "sentimento": "critico",
+      "engajamento": null,
+      "palavras_chave": [
+        "Santa Casa",
+        "paralisação",
+        "falta de pagamento",
+        "saúde",
+        "Londrina"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "saude-londrina-santa-casa-pagamentos",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "vcviuisso.com.br",
+          "titulo": "Santa Casa de Londrina: salários atrasados persistem e Operação Hemostasia segue",
+          "canal": "noticias",
+          "data": "2026-12-23",
+          "url": "https://vcviuisso.com.br/noticia/santa-casa-de-londrina-salarios-atrasados-persistem-e-operacao-hemostasia-segue"
+        },
+        {
+          "nome": "edsonvalerio.com.br",
+          "titulo": "Denúncia fala em atrasos de pagamentos de 6 meses",
+          "canal": "noticias",
+          "data": "2026-12-22",
+          "url": "https://www.edsonvalerio.com.br/noticia/28568/maringa/parana/denuncia-fala-em-atrasos-de-pagamentos-de-6-meses.html"
+        }
+      ]
+    },
+    {
+      "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+      "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+      "resumo": "Manchete da Folha de Londrina exibida no Google Notícias (há cerca de 2 horas na leitura de 23/12/2026) indica que a votação da taxa de lixo travou após recurso de 11 vereadores; detalhe além da manchete não visível nessa via. Cobrança/desdobramento posterior ao fato salvo como resolvido (rejeição do aumento): a Justiça já havia suspendido o arquivamento do PL 282/2026, então o fato volta a aberto, sem conclusão confirmada posterior.",
+      "data_publicacao": "2026-12-23",
+      "data_fato": "2026-12-23",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "folhadelondrina.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa_coleta_lixo",
+      "urgencia": "media",
+      "sentimento": "critico",
+      "engajamento": null,
+      "palavras_chave": [
+        "taxa de lixo",
+        "Câmara",
+        "vereadores",
+        "recurso",
+        "Londrina"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "newclique.com.br",
+          "titulo": "Justiça manda desarquivar projeto que aumenta a Taxa de Coleta de Lixo em Londrina em até 200%",
+          "canal": "noticias",
+          "data": null,
+          "url": "https://www.newclique.com.br/post/justica-manda-desarquivar-projeto-que-aumenta-a-taxa-de-coleta-de-lixo-em-londrina-em-ate-200/"
+        }
+      ]
     },
     {
       "id": "londrina-buracos-placa-bem-vindo",
