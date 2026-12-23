@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-23T09:50:25.452Z" total="45" total_ranking="34">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-23T11:26:59.432Z" total="46" total_ranking="35">
+  <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
+  <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <hashtags_monitoradas>
     <redes>Instagram, Facebook, Threads, TikTok</redes>
     <cidade nome="Londrina"><hashtag>#londrina</hashtag><hashtag>#londrinense</hashtag><hashtag>#londrinando</hashtag><hashtag>#londrinapr</hashtag><hashtag>#pequenalondres</hashtag><hashtag>#londrinaeregiao</hashtag></cidade>
@@ -15,20 +17,20 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>45</total>
+      <total>46</total>
       <favoravel contagem="0" percentual="0"/>
-      <neutro contagem="7" percentual="15.6"/>
-      <critico contagem="38" percentual="84.4"/>
+      <neutro contagem="7" percentual="15.2"/>
+      <critico contagem="39" percentual="84.8"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="12" percentual_ranking="35.3">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="4" percentual_ranking="11.8">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="4" percentual_ranking="11.8">Limpeza urbana</tema>
-      <tema categoria="transporte" contagem="4" percentual_ranking="11.8">Transporte</tema>
-      <tema categoria="saude" contagem="3" percentual_ranking="8.8">Saúde</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="5.9">Iluminação</tema>
+      <tema categoria="obras_viario" contagem="12" percentual_ranking="34.3">Obras e viário</tema>
+      <tema categoria="transporte" contagem="5" percentual_ranking="14.3">Transporte</tema>
+      <tema categoria="agua_esgoto" contagem="4" percentual_ranking="11.4">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="4" percentual_ranking="11.4">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="3" percentual_ranking="8.6">Saúde</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="5.7">Iluminação</tema>
       <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.9">Assistência social</tema>
       <tema categoria="energia" contagem="1" percentual_ranking="2.9">Energia</tema>
       <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.9">Esporte e lazer</tema>
@@ -44,6 +46,7 @@
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
       <fonte contagem="2">Threads</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
+      <fonte contagem="1">folhadelondrina.com.br</fonte>
       <fonte contagem="1">Instagram @jovem_magnata011</fonte>
       <fonte contagem="1">newclique.com.br</fonte>
       <fonte contagem="1">newslondrina.com.br</fonte>
@@ -55,13 +58,13 @@
     </fontes>
     <canais>
       <canal contagem="18">instagram</canal>
-      <canal contagem="11">noticias</canal>
+      <canal contagem="12">noticias</canal>
       <canal contagem="10">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="2">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="27">Londrina</cidade>
+      <cidade contagem="28">Londrina</cidade>
       <cidade contagem="6">Ibiporã</cidade>
       <cidade contagem="5">Arapongas</cidade>
       <cidade contagem="4">Rolândia</cidade>
@@ -84,8 +87,10 @@
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">manutenção</termo>
+      <termo contagem="2">ônibus</termo>
       <termo contagem="2">segurança</termo>
       <termo contagem="2">superlotação</termo>
+      <termo contagem="2">transporte coletivo</termo>
       <termo contagem="2">transporte escolar</termo>
       <termo contagem="2">vazamento</termo>
       <termo contagem="1">acessibilidade</termo>
@@ -147,6 +152,7 @@
       <termo contagem="1">liminar</termo>
       <termo contagem="1">limpeza</termo>
       <termo contagem="1">lixo</termo>
+      <termo contagem="1">londrisul</termo>
       <termo contagem="1">loris sahyun</termo>
       <termo contagem="1">luminária apagada</termo>
       <termo contagem="1">manutenção urbana</termo>
@@ -164,7 +170,7 @@
       <termo contagem="1">motociclistas</termo>
       <termo contagem="1">motoristas</termo>
       <termo contagem="1">neurocirurgia</termo>
-      <termo contagem="1">ônibus</termo>
+      <termo contagem="1">paralisação</termo>
       <termo contagem="1">pavimentação</termo>
       <termo contagem="1">pedestres</termo>
       <termo contagem="1">pev</termo>
@@ -189,6 +195,7 @@
       <termo contagem="1">religamento</termo>
       <termo contagem="1">reparo emergencial</termo>
       <termo contagem="1">reparo insuficiente</termo>
+      <termo contagem="1">repasse</termo>
       <termo contagem="1">repasse atrasado</termo>
       <termo contagem="1">reposição salarial</termo>
       <termo contagem="1">resíduos</termo>
@@ -208,7 +215,6 @@
       <termo contagem="1">subsídio</termo>
       <termo contagem="1">tarifa</termo>
       <termo contagem="1">taxa de lixo</termo>
-      <termo contagem="1">transporte coletivo</termo>
       <termo contagem="1">traves</termo>
       <termo contagem="1">uber preso</termo>
       <termo contagem="1">urgência</termo>
@@ -291,9 +297,9 @@
       <registro id="arapongas-br369-buracos"><titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 45 registros coletados, o tema dominante no ranking é Obras e viário (12 de 34 itens do ranking), e Londrina concentra o maior volume (27 registros). A percepção predominante é crítico (84.4% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 46 registros coletados, o tema dominante no ranking é Obras e viário (12 de 35 itens do ranking), e Londrina concentra o maior volume (28 registros). A percepção predominante é crítico (84.8% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="12">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="27">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="28">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
       <urgencias_altas_abertas>26</urgencias_altas_abertas>
       <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
@@ -335,6 +341,44 @@
     </palavras_chave>
     <fontes_relacionadas>
       <fonte_relacionada><nome>Facebook Maicon Denis</nome><canal>facebook</canal><data>2026-12-22T10:33:14Z</data><url>https://www.facebook.com/permalink.php?story_fbid=pfbid0hUi42RHE3piPrmeuedGADCciSppazGQcwgbXGc5DinhkbqNag4jQeFBcRZye5XSBl&amp;id=61584786765960</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-paralisacao-transporte-repasse</id>
+    <titulo>Atraso em repasse causa paralisação pontual no transporte coletivo</titulo>
+    <resumo>Manchete da Folha de Londrina exibida no Google Notícias (14 horas antes da checagem de 23/12, sem trecho visível além do título) relata paralisação pontual do transporte coletivo por atraso em repasse. O mesmo fato foi noticiado por outros veículos locais: motoristas da Londrisul paralisaram na manhã de 22/12 e retornaram ao trabalho após acordo/promessa de pagamento da Prefeitura, com normalização no mesmo dia.</resumo>
+    <data_publicacao>2026-12-22</data_publicacao>
+    <data_fato>2026-12-22</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>folhadelondrina.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>transporte</categoria>
+    <subcategoria>paralisacao_transporte_coletivo_repasse</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resolvido</status>
+    <cluster_id>londrina-transporte-repasse-paralisacao-2026-12-22</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>transporte coletivo</palavra>
+      <palavra>paralisação</palavra>
+      <palavra>repasse</palavra>
+      <palavra>Londrisul</palavra>
+      <palavra>ônibus</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>portalverdade.com.br</nome><canal>noticias</canal><data>2026-12-22</data><url>https://portalverdade.com.br/motoristas-da-londrisul-aprovam-fim-da-paralisacao-apos-acordo-com-a-prefeitura/</url></fonte_relacionada>
+      <fonte_relacionada><nome>bonde.com.br</nome><canal>noticias</canal><data/><url>https://www.bonde.com.br/bondenews/londrina/motoristas-da-londrisul-retornam-ao-trabalho-nesta-quarta-feira</url></fonte_relacionada>
+      <fonte_relacionada><nome>temlondrina.com.br</nome><canal>noticias</canal><data/><url>https://temlondrina.com.br/motoristas-da-londrisul-voltam-ao-trabalho-apos-promessa-de-pagamento/</url></fonte_relacionada>
+      <fonte_relacionada><nome>diariodotransporte.com.br</nome><canal>noticias</canal><data>2026-12-22</data><url>https://diariodotransporte.com.br/2026/12/22/motoristas-de-onibus-paralisam-operacao-do-transporte-publico-de-londrina-pr-na-manha-desta-terca-feira-22/</url></fonte_relacionada>
     </fontes_relacionadas>
   </item>
   <item>

@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-23T09:50:25.452Z",
+  "gerado_em": "2026-12-23T11:26:59.432Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -25,6 +25,14 @@
       "gazetadoparana.com.br",
       "blogpoliticamente.com.br"
     ],
+    "google_noticias_folha": {
+      "url": "https://news.google.com/search?q=folha%20de%20londrina&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "observacao": "Busca do Google Notícias por 'folha de londrina' aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br."
+    },
+    "google_noticias_taroba": {
+      "url": "https://news.google.com/search?for=taroba+news+londrina&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "observacao": "Busca do Google Notícias por 'taroba news londrina' aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br."
+    },
     "hashtags_monitoradas": {
       "redes": [
         "Instagram",
@@ -91,23 +99,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 45,
-  "total_ranking": 34,
+  "total": 46,
+  "total_ranking": 35,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 45,
+      "total": 46,
       "favoravel": {
         "contagem": 0,
         "percentual": 0
       },
       "neutro": {
         "contagem": 7,
-        "percentual": 15.6
+        "percentual": 15.2
       },
       "critico": {
-        "contagem": 38,
-        "percentual": 84.4
+        "contagem": 39,
+        "percentual": 84.8
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -117,37 +125,37 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 12,
-        "percentual_ranking": 35.3
+        "percentual_ranking": 34.3
+      },
+      {
+        "categoria": "transporte",
+        "rotulo": "Transporte",
+        "contagem": 5,
+        "percentual_ranking": 14.3
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 4,
-        "percentual_ranking": 11.8
+        "percentual_ranking": 11.4
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 4,
-        "percentual_ranking": 11.8
-      },
-      {
-        "categoria": "transporte",
-        "rotulo": "Transporte",
-        "contagem": 4,
-        "percentual_ranking": 11.8
+        "percentual_ranking": 11.4
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 3,
-        "percentual_ranking": 8.8
+        "percentual_ranking": 8.6
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 5.9
+        "percentual_ranking": 5.7
       },
       {
         "categoria": "assistencia_social",
@@ -214,6 +222,10 @@
         "contagem": 1
       },
       {
+        "fonte": "folhadelondrina.com.br",
+        "contagem": 1
+      },
+      {
         "fonte": "Instagram @jovem_magnata011",
         "contagem": 1
       },
@@ -253,7 +265,7 @@
       },
       {
         "canal": "noticias",
-        "contagem": 11
+        "contagem": 12
       },
       {
         "canal": "site_oficial",
@@ -271,7 +283,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 27
+        "contagem": 28
       },
       {
         "cidade": "Ibiporã",
@@ -356,11 +368,19 @@
         "contagem": 2
       },
       {
+        "termo": "ônibus",
+        "contagem": 2
+      },
+      {
         "termo": "segurança",
         "contagem": 2
       },
       {
         "termo": "superlotação",
+        "contagem": 2
+      },
+      {
+        "termo": "transporte coletivo",
         "contagem": 2
       },
       {
@@ -608,6 +628,10 @@
         "contagem": 1
       },
       {
+        "termo": "londrisul",
+        "contagem": 1
+      },
+      {
         "termo": "loris sahyun",
         "contagem": 1
       },
@@ -676,7 +700,7 @@
         "contagem": 1
       },
       {
-        "termo": "ônibus",
+        "termo": "paralisação",
         "contagem": 1
       },
       {
@@ -776,6 +800,10 @@
         "contagem": 1
       },
       {
+        "termo": "repasse",
+        "contagem": 1
+      },
+      {
         "termo": "repasse atrasado",
         "contagem": 1
       },
@@ -849,10 +877,6 @@
       },
       {
         "termo": "taxa de lixo",
-        "contagem": 1
-      },
-      {
-        "termo": "transporte coletivo",
         "contagem": 1
       },
       {
@@ -1639,16 +1663,16 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 45 registros coletados, o tema dominante no ranking é Obras e viário (12 de 34 itens do ranking), e Londrina concentra o maior volume (27 registros). A percepção predominante é crítico (84.4% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 46 registros coletados, o tema dominante no ranking é Obras e viário (12 de 35 itens do ranking), e Londrina concentra o maior volume (28 registros). A percepção predominante é crítico (84.8% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 12,
-        "percentual_ranking": 35.3
+        "percentual_ranking": 34.3
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 27
+        "contagem": 28
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 26,
@@ -1700,6 +1724,68 @@
           "canal": "facebook",
           "data": "2026-12-22T10:33:14Z",
           "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0hUi42RHE3piPrmeuedGADCciSppazGQcwgbXGc5DinhkbqNag4jQeFBcRZye5XSBl&id=61584786765960"
+        }
+      ]
+    },
+    {
+      "id": "londrina-paralisacao-transporte-repasse",
+      "titulo": "Atraso em repasse causa paralisação pontual no transporte coletivo",
+      "resumo": "Manchete da Folha de Londrina exibida no Google Notícias (14 horas antes da checagem de 23/12, sem trecho visível além do título) relata paralisação pontual do transporte coletivo por atraso em repasse. O mesmo fato foi noticiado por outros veículos locais: motoristas da Londrisul paralisaram na manhã de 22/12 e retornaram ao trabalho após acordo/promessa de pagamento da Prefeitura, com normalização no mesmo dia.",
+      "data_publicacao": "2026-12-22",
+      "data_fato": "2026-12-22",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "folhadelondrina.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "transporte",
+      "subcategoria": "paralisacao_transporte_coletivo_repasse",
+      "urgencia": "alta",
+      "sentimento": "critico",
+      "engajamento": null,
+      "palavras_chave": [
+        "transporte coletivo",
+        "paralisação",
+        "repasse",
+        "Londrisul",
+        "ônibus"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "resolvido",
+      "cluster_id": "londrina-transporte-repasse-paralisacao-2026-12-22",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "portalverdade.com.br",
+          "titulo": "Motoristas da Londrisul aprovam fim da paralisação após acordo com a Prefeitura",
+          "canal": "noticias",
+          "data": "2026-12-22",
+          "url": "https://portalverdade.com.br/motoristas-da-londrisul-aprovam-fim-da-paralisacao-apos-acordo-com-a-prefeitura/"
+        },
+        {
+          "nome": "bonde.com.br",
+          "titulo": "Motoristas da Londrisul retornam ao trabalho nesta quarta-feira",
+          "canal": "noticias",
+          "data": null,
+          "url": "https://www.bonde.com.br/bondenews/londrina/motoristas-da-londrisul-retornam-ao-trabalho-nesta-quarta-feira"
+        },
+        {
+          "nome": "temlondrina.com.br",
+          "titulo": "Motoristas da Londrisul voltam ao trabalho após promessa de pagamento",
+          "canal": "noticias",
+          "data": null,
+          "url": "https://temlondrina.com.br/motoristas-da-londrisul-voltam-ao-trabalho-apos-promessa-de-pagamento/"
+        },
+        {
+          "nome": "diariodotransporte.com.br",
+          "titulo": "Motoristas de ônibus paralisam operação do transporte público de Londrina (PR) na manhã desta terça-feira (22)",
+          "canal": "noticias",
+          "data": "2026-12-22",
+          "url": "https://diariodotransporte.com.br/2026/12/22/motoristas-de-onibus-paralisam-operacao-do-transporte-publico-de-londrina-pr-na-manha-desta-terca-feira-22/"
         }
       ]
     },
