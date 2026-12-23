@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-23T11:26:59.432Z" total="46" total_ranking="35">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-23T15:50:28.491Z" total="55" total_ranking="42">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <hashtags_monitoradas>
@@ -17,25 +17,25 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>46</total>
+      <total>55</total>
       <favoravel contagem="0" percentual="0"/>
-      <neutro contagem="7" percentual="15.2"/>
-      <critico contagem="39" percentual="84.8"/>
+      <neutro contagem="9" percentual="16.4"/>
+      <critico contagem="46" percentual="83.6"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="12" percentual_ranking="34.3">Obras e viário</tema>
-      <tema categoria="transporte" contagem="5" percentual_ranking="14.3">Transporte</tema>
-      <tema categoria="agua_esgoto" contagem="4" percentual_ranking="11.4">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="4" percentual_ranking="11.4">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="3" percentual_ranking="8.6">Saúde</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="5.7">Iluminação</tema>
-      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.9">Assistência social</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="2.9">Energia</tema>
-      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.9">Esporte e lazer</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.9">Meio ambiente</tema>
-      <tema categoria="servicos_publicos" contagem="1" percentual_ranking="2.9">Serviços públicos</tema>
+      <tema categoria="obras_viario" contagem="16" percentual_ranking="38.1">Obras e viário</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="16.7">Transporte</tema>
+      <tema categoria="agua_esgoto" contagem="4" percentual_ranking="9.5">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="4" percentual_ranking="9.5">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="3" percentual_ranking="7.1">Saúde</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="4.8">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.8">Serviços públicos</tema>
+      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.4">Assistência social</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="2.4">Energia</tema>
+      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.4">Esporte e lazer</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.4">Meio ambiente</tema>
     </temas>
     <fontes>
       <fonte contagem="17">Instagram</fonte>
@@ -43,7 +43,10 @@
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">Facebook</fonte>
       <fonte contagem="3">gazetadoparana.com.br</fonte>
+      <fonte contagem="3">taroba.com.br</fonte>
+      <fonte contagem="2">bonde.com.br</fonte>
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
+      <fonte contagem="2">portalverdade.com.br</fonte>
       <fonte contagem="2">Threads</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
       <fonte contagem="1">folhadelondrina.com.br</fonte>
@@ -51,58 +54,70 @@
       <fonte contagem="1">newclique.com.br</fonte>
       <fonte contagem="1">newslondrina.com.br</fonte>
       <fonte contagem="1">orlandogonzalez.com.br</fonte>
+      <fonte contagem="1">pacocacomcebola.com.br</fonte>
       <fonte contagem="1">pontocardial.com.br</fonte>
+      <fonte contagem="1">portalblogdolago.com.br</fonte>
       <fonte contagem="1">portalrolandia.com.br</fonte>
       <fonte contagem="1">Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
       <fonte contagem="1">tudoibipora.com.br</fonte>
     </fontes>
     <canais>
+      <canal contagem="21">noticias</canal>
       <canal contagem="18">instagram</canal>
-      <canal contagem="12">noticias</canal>
       <canal contagem="10">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="2">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="28">Londrina</cidade>
+      <cidade contagem="35">Londrina</cidade>
+      <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="6">Ibiporã</cidade>
-      <cidade contagem="5">Arapongas</cidade>
+      <cidade contagem="4">Cambé</cidade>
       <cidade contagem="4">Rolândia</cidade>
-      <cidade contagem="3">Cambé</cidade>
     </cidades>
     <hashtags_palavras_chave>
       <termo contagem="7">buracos</termo>
-      <termo contagem="4">asfalto</termo>
-      <termo contagem="4">drenagem</termo>
+      <termo contagem="5">asfalto</termo>
+      <termo contagem="5">buraco</termo>
+      <termo contagem="5">drenagem</termo>
       <termo contagem="4">sanepar</termo>
+      <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
       <termo contagem="3">alagamento</termo>
+      <termo contagem="3">manutenção</termo>
       <termo contagem="3">ministério público</termo>
+      <termo contagem="3">paralisação</termo>
       <termo contagem="3">tapa-buraco</termo>
       <termo contagem="2">ana rosa</termo>
-      <termo contagem="2">buraco</termo>
       <termo contagem="2">cmtu</termo>
       <termo contagem="2">crateras</termo>
+      <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
-      <termo contagem="2">manutenção</termo>
+      <termo contagem="2">londrisul</termo>
       <termo contagem="2">ônibus</termo>
+      <termo contagem="2">pronto atendimento 18h</termo>
+      <termo contagem="2">recesso</termo>
+      <termo contagem="2">repasse</termo>
       <termo contagem="2">segurança</termo>
       <termo contagem="2">superlotação</termo>
-      <termo contagem="2">transporte coletivo</termo>
       <termo contagem="2">transporte escolar</termo>
       <termo contagem="2">vazamento</termo>
       <termo contagem="1">acessibilidade</termo>
       <termo contagem="1">acesso a bairros</termo>
       <termo contagem="1">acidente</termo>
+      <termo contagem="1">acil</termo>
       <termo contagem="1">acostamento</termo>
       <termo contagem="1">agepar</termo>
       <termo contagem="1">ana eliza iii</termo>
+      <termo contagem="1">ano novo</termo>
       <termo contagem="1">antt</termo>
+      <termo contagem="1">arapongas</termo>
       <termo contagem="1">asfaltamento</termo>
       <termo contagem="1">aterro</termo>
       <termo contagem="1">atolamento</termo>
+      <termo contagem="1">atraso salarial</termo>
       <termo contagem="1">auditoria</termo>
       <termo contagem="1">avenida das torres</termo>
       <termo contagem="1">avenida maracanã</termo>
@@ -110,10 +125,12 @@
       <termo contagem="1">avenida selmi</termo>
       <termo contagem="1">br-369</termo>
       <termo contagem="1">bueiro</termo>
+      <termo contagem="1">bueiro entupido</termo>
       <termo contagem="1">cafezal</termo>
       <termo contagem="1">caic</termo>
       <termo contagem="1">calçada</termo>
       <termo contagem="1">câmara</termo>
+      <termo contagem="1">cambé</termo>
       <termo contagem="1">campo de futebol</termo>
       <termo contagem="1">cascalho</termo>
       <termo contagem="1">cemitério</termo>
@@ -130,7 +147,7 @@
       <termo contagem="1">descarte irregular</termo>
       <termo contagem="1">distrito industrial</termo>
       <termo contagem="1">enxurrada</termo>
-      <termo contagem="1">escola</termo>
+      <termo contagem="1">estrada do limoeiro</termo>
       <termo contagem="1">estrada rural</termo>
       <termo contagem="1">falta de água</termo>
       <termo contagem="1">fechamento</termo>
@@ -140,6 +157,7 @@
       <termo contagem="1">grama alta</termo>
       <termo contagem="1">granja</termo>
       <termo contagem="1">greve</termo>
+      <termo contagem="1">horário especial</termo>
       <termo contagem="1">idosos</termo>
       <termo contagem="1">indicações</termo>
       <termo contagem="1">infiltração</termo>
@@ -147,12 +165,12 @@
       <termo contagem="1">iptu</termo>
       <termo contagem="1">jamile dequech</termo>
       <termo contagem="1">jardim campos verdes</termo>
+      <termo contagem="1">joão paz</termo>
       <termo contagem="1">justiça fiscal</termo>
       <termo contagem="1">licitação</termo>
       <termo contagem="1">liminar</termo>
       <termo contagem="1">limpeza</termo>
       <termo contagem="1">lixo</termo>
-      <termo contagem="1">londrisul</termo>
       <termo contagem="1">loris sahyun</termo>
       <termo contagem="1">luminária apagada</termo>
       <termo contagem="1">manutenção urbana</termo>
@@ -169,8 +187,8 @@
       <termo contagem="1">motiva paraná</termo>
       <termo contagem="1">motociclistas</termo>
       <termo contagem="1">motoristas</termo>
+      <termo contagem="1">natal</termo>
       <termo contagem="1">neurocirurgia</termo>
-      <termo contagem="1">paralisação</termo>
       <termo contagem="1">pavimentação</termo>
       <termo contagem="1">pedestres</termo>
       <termo contagem="1">pev</termo>
@@ -186,16 +204,14 @@
       <termo contagem="1">praça escura</termo>
       <termo contagem="1">procon</termo>
       <termo contagem="1">progov</termo>
-      <termo contagem="1">pronto atendimento 18h</termo>
       <termo contagem="1">prvias</termo>
       <termo contagem="1">queda de energia</termo>
       <termo contagem="1">rachadura</termo>
-      <termo contagem="1">recesso</termo>
+      <termo contagem="1">recapeamento</termo>
       <termo contagem="1">reclamações</termo>
       <termo contagem="1">religamento</termo>
       <termo contagem="1">reparo emergencial</termo>
       <termo contagem="1">reparo insuficiente</termo>
-      <termo contagem="1">repasse</termo>
       <termo contagem="1">repasse atrasado</termo>
       <termo contagem="1">reposição salarial</termo>
       <termo contagem="1">resíduos</termo>
@@ -210,11 +226,13 @@
       <termo contagem="1">ruas deterioradas</termo>
       <termo contagem="1">samae</termo>
       <termo contagem="1">santos dumont</termo>
+      <termo contagem="1">serviços municipais</termo>
       <termo contagem="1">servidores</termo>
       <termo contagem="1">sindserv</termo>
       <termo contagem="1">subsídio</termo>
       <termo contagem="1">tarifa</termo>
       <termo contagem="1">taxa de lixo</termo>
+      <termo contagem="1">terceirizadas</termo>
       <termo contagem="1">traves</termo>
       <termo contagem="1">uber preso</termo>
       <termo contagem="1">urgência</termo>
@@ -250,7 +268,152 @@
       <perfil contagem="1">Shop do Berna</perfil>
       <perfil contagem="1">Vander De Silvio Martins (@vanderdesilviomartins)</perfil>
     </perfis_destaque>
-    <gestao_oficial total="10">
+    <cruzamento_respostas>
+      <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato e o melhor desfecho do grupo vale para todos, sem apagar registro.</criterio>
+      <resumo demandas_ranking="42" resolvidas="3" com_resposta="6" somente_indicacao="2" sem_resposta_registrada="31" respostas_oficiais="2" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-acil-cobra-transporte-coletivo" cluster_id="londrina-transporte-repasse" status="aberto"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></demanda>
+        <mesmo_fato id="londrina-paralisacao-transporte-repasse-2026-12-22" cluster_id="londrina-transporte-repasse" status="nao_informado" motivo="mesmo fato (cluster da coleta)"><titulo>Paralisação pontual do transporte coletivo de Londrina por atraso em repasse</titulo><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina</url></mesmo_fato>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buraco-joao-paz-rudolf-keilhold" cluster_id="viario-londrina-joao-paz-rudolf-keilhold" status="aberto"><titulo>Buraco em rua recém-recapeada gera revolta no Conjunto João Paz, em Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/buraco-em-rua-recem-recapeada-gera-revolta-no-conjunto-joao-paz-em-londrina/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="cambe-terceirizadas-atraso-salarios" cluster_id="servicos-cambe-terceirizadas-salarios" status="aberto"><titulo>Funcionárias terceirizadas de Cambé denunciam atrasos salariais e cobram providências</titulo><cidade>Cambé</cidade><categoria>servicos_publicos</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarias-terceirizadas-de-cambe-denunciam-atrasos-salariais-e-cobram-providencias/</url></demanda>
+      </par>
+      <par desfecho="resolvida">
+        <demanda id="londrina-paralisacao-transporte-repasse" cluster_id="londrina-transporte-repasse-paralisacao-2026-12-22" status="resolvido"><titulo>Atraso em repasse causa paralisação pontual no transporte coletivo</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+        <mesmo_fato id="londrina-paralisacao-transporte-repasse-2026-12-22" cluster_id="londrina-transporte-repasse" status="nao_informado" motivo="mesmo fato provável (termos em comum: paralisacao, repasse, londrisul)"><titulo>Paralisação pontual do transporte coletivo de Londrina por atraso em repasse</titulo><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina</url></mesmo_fato>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-repasse-entidades-idosos" cluster_id="assistencia-londrina-idosos-repasse" status="resposta_anunciada"><titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo><cidade>Londrina</cidade><categoria>assistencia_social</categoria><fonte>gazetadoparana.com.br</fonte><url>https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas</url></demanda>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-subsidio-transporte-controle" cluster_id="transporte-londrina-subsidio" status="resposta_anunciada"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>orlandogonzalez.com.br</fonte><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-via-san-lake-recanto-salto" cluster_id="viario-londrina-san-lake" status="aberto"><titulo>Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhG_nLbtYfD/</url></demanda>
+      </par>
+      <par desfecho="resolvida">
+        <demanda id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-espera-transporte-publico" cluster_id="transporte-londrina-espera" status="aberto"><titulo>Longa espera pelo transporte público</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>Threads</fonte><url>https://www.threads.com/@vanderdesilviomartins/post/DhHCwUnFguB</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-crateras-avenida-das-torres" cluster_id="viario-londrina-avenida-torres" status="aberto"><titulo>Crateras na Avenida das Torres e danos a veículos</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhEEw6Ov-l-/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="rolandia-poco-bartira-contaminacao" cluster_id="agua-rolandia-bartira-poco" status="aberto"><titulo>Moradora pede fechamento de poço próximo a cemitério e aterro no Bartira</titulo><cidade>Rolândia</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhDLMsSvjS-/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="arapongas-rua-sovia-buracos" cluster_id="viario-arapongas-rua-sovia" status="aberto"><titulo>Rua Sovia com buracos profundos em área industrial</titulo><cidade>Arapongas</cidade><categoria>obras_viario</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/reel/1477111537302723/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="cambe-vazamento-ana-eliza-iii" cluster_id="agua-cambe-ana-eliza-iii" status="aberto"><titulo>Vazamento de água há cerca de um mês no Jardim Ana Eliza III</titulo><cidade>Cambé</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhDTvlBR-Th/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="cambe-vazamento-ana-rosa" cluster_id="agua-cambe-ana-rosa" status="aberto"><titulo>Vazamento persistente há aproximadamente 20 dias no Jardim Ana Rosa</titulo><cidade>Cambé</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhDqz3JBH0J/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buraco-rua-camilo-simoes" cluster_id="viario-londrina-camilo-simoes" status="aberto"><titulo>Buraco com água na Rua Camilo Simões</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhAtkuhRXNY/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buracos-tampa-bueiro" cluster_id="viario-londrina-bueiro" status="aberto"><titulo>Buracos e tampa de bueiro afundada em via movimentada</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhBaz-2hH8e/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="cambe-crateras-ana-rosa" cluster_id="viario-cambe-ana-rosa" status="aberto"><titulo>Crateras no asfalto do Jardim Ana Rosa</titulo><cidade>Cambé</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhAuiMlxfsW/</url></demanda>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="arapongas-pronto-atendimento-18h" cluster_id="saude-arapongas-pa18h-recesso" status="aberto"><titulo>Discussão sobre possível fechamento do Pronto Atendimento 18h no fim do ano</titulo><cidade>Arapongas</cidade><categoria>saude</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/permalink.php?story_fbid=pfbid02dcc4zgBpjFVQnALem8TSYggodkRMq1HPk9XKqcfg6qnWYwjiHjLNfERHupu5WNW1l&amp;id=61578972963687</url></demanda>
+        <resposta id="arapongas-pa18h-recesso-confirmado" cluster_id="saude-arapongas-pa18h-recesso" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><cidade>Arapongas</cidade><categoria>saude</categoria><fonte>portalblogdolago.com.br</fonte><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></resposta>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-medicamentos-ubs-medicos" cluster_id="saude-londrina-centrofarma-medicamentos" status="em_atendimento"><titulo>Falta de medicamentos, fechamento de UBS e falta de médicos</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>Threads</fonte><url>https://www.threads.com/@adrikadr/post/DhBOcptkSjy</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-espera-atendimento-especializado" cluster_id="saude-londrina-fila-especializada" status="aberto"><titulo>Espera prolongada por atendimento especializado</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dg-voZIAYNL/</url></demanda>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="rolandia-falta-agua-bairros" cluster_id="agua-rolandia-abastecimento" status="em_atendimento"><titulo>Falta de água recorrente em vários bairros</titulo><cidade>Rolândia</cidade><categoria>agua_esgoto</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/eric.fernandes.416800/posts/pfbid02LEhnnYpVHVTAjADskSzgSiHWSgURP6Gd7uf86BsKsqnXgp6TrxwLJhinUCSHaC2Al</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-vila-romana-coleta-lixo" cluster_id="limpeza-ibipora-vila-romana" status="aberto"><titulo>Vila Romana está há mais de uma semana sem coleta de lixo em Ibiporã</titulo><cidade>Ibiporã</cidade><categoria>limpeza_urbana</categoria><fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte><url>https://tudoibipora.com.br/vila-romana-esta-ha-mais-de-uma-semana-sem-coleta-de-lixo-em-ibipora/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-campo-futebol-manutencao" cluster_id="esporte-ibipora-campo" status="aberto"><titulo>Campo de futebol com corte parcial da grama e traves caídas/enferrujadas</titulo><cidade>Ibiporã</cidade><categoria>esporte_lazer</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg-x699S2Ac/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-rua-cafezal" cluster_id="viario-londrina-cafezal" status="aberto"><titulo>Rua deteriorada no Cafezal, com pedras entrando no quintal</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg_FMvQRET-/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="arapongas-ruas-residenciais-buracos" cluster_id="viario-arapongas-residencial" status="aberto"><titulo>Ruas residenciais com grandes buracos e cascalho exposto</titulo><cidade>Arapongas</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg-tLUgIxa1/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-avenida-maringa-drenagem" cluster_id="viario-londrina-avenida-maringa" status="aberto"><titulo>Avenida Maringá com asfalto deteriorado e acúmulo de água</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/reel/1002321389224399/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buracos-generalizados-uber" cluster_id="viario-londrina-generalizado" status="aberto"><titulo>Buracos generalizados e carro de aplicativo preso em cratera</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg8kkHrimkF/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="rolandia-mp-transporte-escolar-coletivo" cluster_id="transporte-rolandia-contratos" status="aberto"><titulo>MP investiga suspeita de fraude em contratos de transporte escolar e coletivo em Rolândia</titulo><cidade>Rolândia</cidade><categoria>transporte</categoria><fonte>gazetadoparana.com.br</fonte><url>https://gazetadoparana.com.br/publico/mp-investiga-suspeita-fraude-contratos-transporte-rolandia</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-ponto-onibus-miguel-petri" cluster_id="transporte-ibipora-miguel-petri" status="aberto"><titulo>Ponto de ônibus novo entregue sem calçada e com buraco no piso</titulo><cidade>Ibiporã</cidade><categoria>transporte</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg7drDER_K8/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-iluminacao-praca-cafe-sul-4" cluster_id="iluminacao-londrina-cafe-sul-4" status="aberto"><titulo>Iluminação apagada na Praça do Café Sul 4 e ruas próximas</titulo><cidade>Londrina</cidade><categoria>iluminacao</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg42_MKR15a/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-mato-alto-norte-shopping" cluster_id="limpeza-londrina-norte-shopping" status="aberto"><titulo>Mato alto no entorno do Londrina Norte Shopping</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dg5_yrsjtDm/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="arapongas-aricanduva-granja-odor" cluster_id="ambiente-arapongas-aricanduva-granja" status="aberto"><titulo>Protesto contra mau cheiro e moscas atribuídos a granja em Aricanduva</titulo><cidade>Arapongas</cidade><categoria>meio_ambiente</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg2Z9EJBFNs/</url></demanda>
+      </par>
+      <par desfecho="somente_indicacao">
+        <demanda id="ibipora-enxurradas-pontes-caic" cluster_id="drenagem-ibipora-enxurradas-caic" status="aberto"><titulo>Enxurradas comprometem pontes na zona rural e provocam alagamentos no CAIC e no centro de Ibiporã</titulo><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/enxurradas-comprometem-pontes-na-zona-rural-e-provocam-alagamentos-no-caic-e-no-centro-de-ibipora/</url></demanda>
+        <resposta id="ibipora-indicacoes-drenagem-educacao" cluster_id="drenagem-ibipora-indicacoes" tipo_sinal="proxy_legislativo" status="aberto" vinculo="provavel" motivo="mesma cidade e tema, local em comum: caic"><titulo>Câmara de Ibiporã aprova 12 indicações com demandas de drenagem, educação e mobilidade</titulo><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><fonte>cmibipora.pr.gov.br</fonte><url>https://www.cmibipora.pr.gov.br/imprensa/noticias/0/1/2026/3341</url></resposta>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-iluminacao-santos-dumont" cluster_id="iluminacao-ibipora-santos-dumont" status="aberto"><titulo>Comerciantes e moradores voltam a reclamar da falta de iluminação na Avenida Santos Dumont, em Ibiporã</titulo><cidade>Ibiporã</cidade><categoria>iluminacao</categoria><fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte><url>https://tudoibipora.com.br/comerciantes-e-moradores-voltam-a-reclamar-da-falta-de-iluminacao-na-avenida-santos-dumont-em-ibipora/</url></demanda>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-procon-copel-notificacao" cluster_id="energia-londrina-copel" status="em_atendimento"><titulo>Procon de Londrina e de mais 50 cidades do Paraná notificam a Copel</titulo><cidade>Londrina</cidade><categoria>energia</categoria><fonte>Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte><url>https://blog.londrina.pr.gov.br/?p=248953</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-servidores-reajuste-greve" cluster_id="servicos-londrina-servidores" status="aberto"><titulo>Servidores aprovam indicativo de greve após manutenção de reajuste para novembro de 2027</titulo><cidade>Londrina</cidade><categoria>servicos_publicos</categoria><fonte>newslondrina.com.br</fonte><url>https://newslondrina.com.br/noticia/tiago-amaral-mantem-reajuste-servidores-greve</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-mp-descarte-lixo" cluster_id="limpeza-londrina-descarte-irregular" status="aberto"><titulo>MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pontocardial.com.br</fonte><url>https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="arapongas-br369-buracos" cluster_id="viario-arapongas-br369" status="aberto"><titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo><cidade>Arapongas</cidade><categoria>obras_viario</categoria><fonte>gazetadoparana.com.br</fonte><url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url></demanda>
+      </par>
+      <par desfecho="resolvida">
+        <demanda id="londrina-paralisacao-transporte-repasse-2026-12-22" cluster_id="londrina-transporte-repasse" status="nao_informado"><titulo>Paralisação pontual do transporte coletivo de Londrina por atraso em repasse</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina</url></demanda>
+        <mesmo_fato id="londrina-acil-cobra-transporte-coletivo" cluster_id="londrina-transporte-repasse" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></mesmo_fato>
+        <mesmo_fato id="londrina-paralisacao-transporte-repasse" cluster_id="londrina-transporte-repasse-paralisacao-2026-12-22" status="resolvido" motivo="mesmo fato provável (termos em comum: paralisacao, repasse, londrisul)"><titulo>Atraso em repasse causa paralisação pontual no transporte coletivo</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buraco-perto-escola-taroba" cluster_id="viario-londrina-buraco-escola-taroba" status="aberto"><titulo>Buraco no asfalto preocupa motoristas perto de escola em Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipgFBVV95cUxPQVRUR0ZpWTNjVWFmQldiS1VRWWtLa2RIV0w4aUQ3V3VPb19NNVE5MV9WLXhhVkRzRHJyUDItYWRPTTItZTB3cFFTRWxNS3hDTDF5UDZ6ZXYyZTUxcm9QNDI2a19qSFAxem5YdXV4b2tWZDUtZ2RqTzlaZGhRVTRCc0hkb3NXUkFHX2xQanN4YVl1dEVJcWpocF9nTmJtQzVxZW96ckdB?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+      </par>
+      <par desfecho="somente_indicacao">
+        <demanda id="londrina-estrada-limoeiro-manutencao" cluster_id="viario-londrina-estrada-limoeiro" status="aberto"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+        <resposta id="londrina-estrada-cegonha-indicacao" cluster_id="viario-londrina-estrada-cegonha" tipo_sinal="proxy_legislativo" status="aberto" vinculo="provavel" motivo="mesma cidade e tema, local em comum: estrada"><titulo>Indicação nº 25417/2026 — manutenção da Estrada Rural da Cegonha (Patrimônio Selva)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/1/0/302447</url></resposta>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-bueiro-entupido-tres-anos" cluster_id="drenagem-londrina-bueiro-tres-anos" status="aberto"><titulo>Bueiro entupido há três anos provoca buraco em rua de Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+      </par>
+      <resposta_sem_demanda id="rolandia-avenida-selmi-reparos" cluster_id="viario-rolandia-avenida-selmi" tipo_sinal="resposta_oficial" status="em_atendimento"><titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo><cidade>Rolândia</cidade><categoria>obras_viario</categoria><fonte>portalrolandia.com.br</fonte><url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-avenida-geraldo-julio-alagamentos" cluster_id="drenagem-londrina-geraldo-julio" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Indicação nº 25490/2026 — estudos para conter alagamentos na Avenida Geraldo Júlio</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302545</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-iluminacao-mata-cafezal-iv" cluster_id="iluminacao-londrina-mata-cafezal-iv" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Indicação nº 25501/2026 — iluminação pública na Mata do Cafezal IV</titulo><cidade>Londrina</cidade><categoria>iluminacao</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302631</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-ubs-estrutura-pedido-informacao" cluster_id="saude-londrina-ubs-estrutura" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Pedido de Informação nº 746/2026 — condições estruturais das UBSs de Londrina</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Pedidos-de-Informacoes/2026/2/0/301833</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-iluminacao-campos-verdes" cluster_id="iluminacao-londrina-campos-verdes" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Iluminação em praça do Jardim Campos Verdes (indicação)</titulo><cidade>Londrina</cidade><categoria>iluminacao</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302553</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-tapa-buraco-inglaterra" cluster_id="viario-londrina-inglaterra" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Bairro Inglaterra (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
+      <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
+    </cruzamento_respostas>
+    <gestao_oficial total="11">
       <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
       <registro id="rolandia-avenida-selmi-reparos"><titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Rolândia</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalrolandia.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url></registro>
       <registro id="ibipora-indicacoes-drenagem-educacao"><titulo>Câmara de Ibiporã aprova 12 indicações com demandas de drenagem, educação e mobilidade</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cmibipora.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cmibipora.pr.gov.br/imprensa/noticias/0/1/2026/3341</url></registro>
@@ -262,9 +425,13 @@
       <registro id="londrina-tapa-buraco-inglaterra"><titulo>Tapa-buraco no Bairro Inglaterra (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538</url></registro>
       <registro id="londrina-tapa-buraco-jamile-dequech"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></registro>
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
+      <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="30">
+    <cobrancas_populacao total="34">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="londrina-acil-cobra-transporte-coletivo"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><data_publicacao>2026-12-23T09:22:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></registro>
+      <registro id="londrina-buraco-joao-paz-rudolf-keilhold"><titulo>Buraco em rua recém-recapeada gera revolta no Conjunto João Paz, em Londrina</titulo><data_publicacao>2026-12-23</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/buraco-em-rua-recem-recapeada-gera-revolta-no-conjunto-joao-paz-em-londrina/</url></registro>
+      <registro id="cambe-terceirizadas-atraso-salarios"><titulo>Funcionárias terceirizadas de Cambé denunciam atrasos salariais e cobram providências</titulo><data_publicacao>2026-12-23</data_publicacao><cidade>Cambé</cidade><categoria>servicos_publicos</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/funcionarias-terceirizadas-de-cambe-denunciam-atrasos-salariais-e-cobram-providencias/</url></registro>
       <registro id="londrina-repasse-entidades-idosos"><titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo><data_publicacao>2026-12-19</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>resposta_anunciada</status><url>https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas</url></registro>
       <registro id="londrina-subsidio-transporte-controle"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><data_publicacao>2026-12-18</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>orlandogonzalez.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>resposta_anunciada</status><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></registro>
       <registro id="londrina-via-san-lake-recanto-salto"><titulo>Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada</titulo><data_publicacao>2026-12-18</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Andre Luz (@andreluzoficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhG_nLbtYfD/</url></registro>
@@ -295,19 +462,119 @@
       <registro id="ibipora-iluminacao-santos-dumont"><titulo>Comerciantes e moradores voltam a reclamar da falta de iluminação na Avenida Santos Dumont, em Ibiporã</titulo><data_publicacao>2026-12-09</data_publicacao><cidade>Ibiporã</cidade><categoria>iluminacao</categoria><canal>noticias</canal><fonte>Portal Tudo Ibiporã (tudoibipora.com.br)</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://tudoibipora.com.br/comerciantes-e-moradores-voltam-a-reclamar-da-falta-de-iluminacao-na-avenida-santos-dumont-em-ibipora/</url></registro>
       <registro id="londrina-mp-descarte-lixo"><titulo>MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias</titulo><data_publicacao>2026-11-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>pontocardial.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias</url></registro>
       <registro id="arapongas-br369-buracos"><titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>gazetadoparana.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url></registro>
+      <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 46 registros coletados, o tema dominante no ranking é Obras e viário (12 de 35 itens do ranking), e Londrina concentra o maior volume (28 registros). A percepção predominante é crítico (84.8% dos registros), com 26 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
-      <tema_dominante categoria="obras_viario" contagem="12">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="28">Londrina</cidade_maior_registros>
+      <texto>Nos 55 registros coletados, o tema dominante no ranking é Obras e viário (16 de 42 itens do ranking), e Londrina concentra o maior volume (35 registros). A percepção predominante é crítico (83.6% dos registros), com 29 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 3 demanda(s) do ranking consta(m) resolvida(s), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 31 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <tema_dominante categoria="obras_viario" contagem="16">Obras e viário</tema_dominante>
+      <cidade_maior_registros contagem="35">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>26</urgencias_altas_abertas>
+      <urgencias_altas_abertas>29</urgencias_altas_abertas>
       <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-acil-cobra-transporte-coletivo</id>
+    <titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo>
+    <resumo>A ACIL cobrou em 23/12 solução imediata para a crise do transporte coletivo de Londrina, após a paralisação parcial dos ônibus em 22/12.</resumo>
+    <data_publicacao>2026-12-23T09:22:00-03:00</data_publicacao>
+    <data_fato>2026-12-23</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>pacocacomcebola.com.br</fonte>
+    <autor/>
+    <url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>transporte</categoria>
+    <subcategoria>crise do transporte coletivo</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>londrina-transporte-repasse</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>transporte coletivo</palavra>
+      <palavra>ACIL</palavra>
+      <palavra>paralisação</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buraco-joao-paz-rudolf-keilhold</id>
+    <titulo>Buraco em rua recém-recapeada gera revolta no Conjunto João Paz, em Londrina</titulo>
+    <resumo>Moradores do Conjunto João Paz denunciam buraco surgido em trecho da Rua Rudolf Keilhold, via recém-recapeada. Matéria datada de 23/12/2026, sem horário visível na página inicial.</resumo>
+    <data_publicacao>2026-12-23</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalverdade.com.br</fonte>
+    <autor/>
+    <url>https://portalverdade.com.br/buraco-em-rua-recem-recapeada-gera-revolta-no-conjunto-joao-paz-em-londrina/</url>
+    <cidade>Londrina</cidade>
+    <bairro>Conjunto João Paz</bairro>
+    <local_detalhe>Rua Rudolf Keilhold, zona norte</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buraco em via recapeada</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-joao-paz-rudolf-keilhold</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buraco</palavra>
+      <palavra>recapeamento</palavra>
+      <palavra>João Paz</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>cambe-terceirizadas-atraso-salarios</id>
+    <titulo>Funcionárias terceirizadas de Cambé denunciam atrasos salariais e cobram providências</titulo>
+    <resumo>Funcionárias terceirizadas que prestam serviços ao município de Cambé denunciam atrasos no pagamento de salários e cobram providências da administração municipal. Matéria datada de 23/12/2026, sem horário visível.</resumo>
+    <data_publicacao>2026-12-23</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalverdade.com.br</fonte>
+    <autor/>
+    <url>https://portalverdade.com.br/funcionarias-terceirizadas-de-cambe-denunciam-atrasos-salariais-e-cobram-providencias/</url>
+    <cidade>Cambé</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>servicos_publicos</categoria>
+    <subcategoria>atraso salarial de terceirizadas</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>servicos-cambe-terceirizadas-salarios</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>terceirizadas</palavra>
+      <palavra>atraso salarial</palavra>
+      <palavra>Cambé</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-buracos-placa-bem-vindo</id>
     <titulo>Crateras junto à placa de boas-vindas a Londrina viram crítica à manutenção viária</titulo>
@@ -1878,6 +2145,205 @@
       <palavra>tapa-buraco</palavra>
       <palavra>Rua Anita Pereira Corrêa</palavra>
       <palavra>Loris Sahyun</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-paralisacao-transporte-repasse-2026-12-22</id>
+    <titulo>Paralisação pontual do transporte coletivo de Londrina por atraso em repasse</titulo>
+    <resumo>Motoristas do transporte coletivo fizeram paralisação pontual de cerca de duas horas em Londrina em 22/12/2026, atribuída a atraso em repasse; manchete da Folha via Google Notícias (14 horas antes da checagem de 23/12 pela manhã) e registros do Bonde, Tem Londrina e Paçoca com Cebola (22/12 às 13h04) tratam do mesmo fato. Detalhe de bairro/autor não visível nas páginas checadas.</resumo>
+    <data_publicacao/>
+    <data_fato>2026-12-22</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>bonde.com.br</fonte>
+    <autor/>
+    <url>https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>transporte</categoria>
+    <subcategoria>paralisação do transporte coletivo / repasse</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>nao_informado</status>
+    <cluster_id>londrina-transporte-repasse</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>transporte coletivo</palavra>
+      <palavra>paralisação</palavra>
+      <palavra>repasse</palavra>
+      <palavra>Londrisul</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>temlondrina.com.br</nome><canal>noticias</canal><data/><url>https://temlondrina.com.br/motoristas-da-londrisul-voltam-ao-trabalho-apos-paralisacao/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-servicos-municipais-natal-ano-novo-2026</id>
+    <titulo>Horários dos serviços públicos de Londrina no Natal e Ano Novo</titulo>
+    <resumo>Contexto de funcionamento/horário especial dos serviços municipais de Londrina no Natal e Ano Novo, visto no Bonde e em manchete da Folha via Google Notícias (16 horas antes da checagem de 23/12 pela manhã), sem trecho visível no Google Notícias; não é demanda direta.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>bonde.com.br</fonte>
+    <autor/>
+    <url>https://www.bonde.com.br/bonde-news/natal-e-ano-novo-veja-os-horarios-dos-servicos-publicos-em-londrina</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>servicos_publicos</categoria>
+    <subcategoria>funcionamento de serviços no feriado</subcategoria>
+    <urgencia>baixa</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>contexto_prevencao</tipo_sinal>
+    <confianca>media</confianca>
+    <status>nao_informado</status>
+    <cluster_id>londrina-servicos-feriado</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>serviços municipais</palavra>
+      <palavra>Natal</palavra>
+      <palavra>Ano Novo</palavra>
+      <palavra>horário especial</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buraco-perto-escola-taroba</id>
+    <titulo>Buraco no asfalto preocupa motoristas perto de escola em Londrina</titulo>
+    <resumo>Manchete do Tarobá no Google Notícias (há 15 horas na leitura de 23/12, sem trecho além do título): buraco no asfalto perto de escola preocupa motoristas em Londrina; local exato não visível.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMipgFBVV95cUxPQVRUR0ZpWTNjVWFmQldiS1VRWWtLa2RIV0w4aUQ3V3VPb19NNVE5MV9WLXhhVkRzRHJyUDItYWRPTTItZTB3cFFTRWxNS3hDTDF5UDZ6ZXYyZTUxcm9QNDI2a19qSFAxem5YdXV4b2tWZDUtZ2RqTzlaZGhRVTRCc0hkb3NXUkFHX2xQanN4YVl1dEVJcWpocF9nTmJtQzVxZW96ckdB?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>perto de escola (não identificada na manchete)</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buraco no asfalto</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-buraco-escola-taroba</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buraco</palavra>
+      <palavra>asfalto</palavra>
+      <palavra>escola</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-estrada-limoeiro-manutencao</id>
+    <titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo>
+    <resumo>Manchete do Tarobá no Google Notícias (há 21 horas na leitura de 23/12, sem trecho além do título): associação cobra manutenção na Estrada do Limoeiro, em Londrina.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Estrada do Limoeiro</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>manutenção de estrada</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-estrada-limoeiro</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Estrada do Limoeiro</palavra>
+      <palavra>manutenção</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-bueiro-entupido-tres-anos</id>
+    <titulo>Bueiro entupido há três anos provoca buraco em rua de Londrina</titulo>
+    <resumo>Manchete do Tarobá no Google Notícias (ontem na leitura de 23/12, sem trecho além do título): bueiro entupido há três anos provoca buraco em rua de Londrina; rua não visível na manchete.</resumo>
+    <data_publicacao/>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>obras_viario</categoria>
+    <subcategoria>bueiro entupido e buraco</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>drenagem-londrina-bueiro-tres-anos</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>bueiro entupido</palavra>
+      <palavra>buraco</palavra>
+      <palavra>drenagem</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>arapongas-pa18h-recesso-confirmado</id>
+    <titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo>
+    <resumo>Desfecho cruzado: segundo informações da Prefeitura de Arapongas, os prontos atendimentos de 18 horas de Petrópolis, São Bento e Flamingos param no recesso (desde 19/12, retorno em 4/01/2027), enquanto UPA 24h, unidade 24h Alberto Esper Kallas e SAMU seguem abertos.</resumo>
+    <data_publicacao/>
+    <data_fato>2026-12-19</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalblogdolago.com.br</fonte>
+    <autor/>
+    <url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url>
+    <cidade>Arapongas</cidade>
+    <bairro/>
+    <local_detalhe>Prontos atendimentos 18h de Petrópolis, São Bento e Flamingos</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>fechamento temporário no recesso</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resposta_anunciada</status>
+    <cluster_id>saude-arapongas-pa18h-recesso</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>pronto atendimento 18h</palavra>
+      <palavra>recesso</palavra>
+      <palavra>Arapongas</palavra>
     </palavras_chave>
     <fontes_relacionadas>
 
