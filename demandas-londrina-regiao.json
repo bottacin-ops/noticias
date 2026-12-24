@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-24T09:50:06.248Z",
+  "gerado_em": "2026-12-24T15:50:19.489Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -32,6 +32,11 @@
     "google_noticias_taroba": {
       "url": "https://news.google.com/search?for=taroba+news+londrina&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
       "observacao": "Busca do Google Notícias por 'taroba news londrina' aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br."
+    },
+    "perfil_instagram_newslondrina": {
+      "handle": "@newslondrinaoficial",
+      "url": "https://www.instagram.com/newslondrinaoficial",
+      "observacao": "Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica."
     },
     "hashtags_monitoradas": {
       "redes": [
@@ -99,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 59,
+  "total": 61,
   "total_ranking": 46,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 59,
+      "total": 61,
       "favoravel": {
-        "contagem": 0,
-        "percentual": 0
+        "contagem": 1,
+        "percentual": 1.6
       },
       "neutro": {
-        "contagem": 9,
-        "percentual": 15.3
+        "contagem": 10,
+        "percentual": 16.4
       },
       "critico": {
         "contagem": 50,
-        "percentual": 84.7
+        "percentual": 82
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -214,6 +219,10 @@
         "contagem": 3
       },
       {
+        "fonte": "portalverdade.com.br",
+        "contagem": 3
+      },
+      {
         "fonte": "bonde.com.br",
         "contagem": 2
       },
@@ -222,11 +231,11 @@
         "contagem": 2
       },
       {
-        "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
+        "fonte": "pacocacomcebola.com.br",
         "contagem": 2
       },
       {
-        "fonte": "portalverdade.com.br",
+        "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
         "contagem": 2
       },
       {
@@ -258,10 +267,6 @@
         "contagem": 1
       },
       {
-        "fonte": "pacocacomcebola.com.br",
-        "contagem": 1
-      },
-      {
         "fonte": "pontocardial.com.br",
         "contagem": 1
       },
@@ -281,7 +286,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 25
+        "contagem": 27
       },
       {
         "canal": "instagram",
@@ -303,7 +308,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 38
+        "contagem": 40
       },
       {
         "cidade": "Ibiporã",
@@ -340,7 +345,15 @@
         "contagem": 5
       },
       {
+        "termo": "londrina",
+        "contagem": 4
+      },
+      {
         "termo": "paralisação",
+        "contagem": 4
+      },
+      {
+        "termo": "repasse",
         "contagem": 4
       },
       {
@@ -376,6 +389,10 @@
         "contagem": 2
       },
       {
+        "termo": "assistência social",
+        "contagem": 2
+      },
+      {
         "termo": "câmara",
         "contagem": 2
       },
@@ -408,10 +425,6 @@
         "contagem": 2
       },
       {
-        "termo": "londrina",
-        "contagem": 2
-      },
-      {
         "termo": "londrisul",
         "contagem": 2
       },
@@ -425,10 +438,6 @@
       },
       {
         "termo": "recesso",
-        "contagem": 2
-      },
-      {
-        "termo": "repasse",
         "contagem": 2
       },
       {
@@ -513,6 +522,10 @@
       },
       {
         "termo": "atolamento",
+        "contagem": 1
+      },
+      {
+        "termo": "atraso",
         "contagem": 1
       },
       {
@@ -612,6 +625,10 @@
         "contagem": 1
       },
       {
+        "termo": "conveniadas",
+        "contagem": 1
+      },
+      {
         "termo": "copel",
         "contagem": 1
       },
@@ -629,6 +646,10 @@
       },
       {
         "termo": "distrito industrial",
+        "contagem": 1
+      },
+      {
+        "termo": "entidades idosos",
         "contagem": 1
       },
       {
@@ -1134,14 +1155,14 @@
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
         "demandas_ranking": 46,
-        "resolvidas": 0,
+        "resolvidas": 1,
         "cobranca_ativa": 5,
-        "com_resposta": 6,
+        "com_resposta": 5,
         "somente_indicacao": 2,
         "sem_resposta_registrada": 33,
-        "respostas_oficiais": 2,
+        "respostas_oficiais": 4,
         "indicacoes": 9,
-        "respostas_sem_demanda_correspondente": 8
+        "respostas_sem_demanda_correspondente": 9
       },
       "pares": [
         {
@@ -1460,8 +1481,28 @@
             "url": "https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas",
             "cluster_id": "assistencia-londrina-idosos-repasse"
           },
-          "desfecho": "com_resposta",
-          "respostas": [],
+          "desfecho": "resolvida",
+          "respostas": [
+            {
+              "id": "londrina-repasse-entidades-idosos-regularizado",
+              "titulo": "Prefeitura de Londrina regulariza repasses a entidades que atendem idosos",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "assistencia_social",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "favoravel",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resolvido",
+              "url": "https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/",
+              "cluster_id": "assistencia-londrina-idosos-repasse",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [],
           "cobrancas_ativas": []
         },
@@ -2473,6 +2514,23 @@
       ],
       "respostas_sem_demanda_correspondente": [
         {
+          "id": "londrina-conveniadas-assistencia-repasse-novembro",
+          "titulo": "Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso",
+          "data_publicacao": "2026-12-23T20:31:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "canal": "noticias",
+          "fonte": "pacocacomcebola.com.br",
+          "autor": null,
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resolvido",
+          "url": "https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso",
+          "cluster_id": "assistencia-londrina-conveniadas-repasse"
+        },
+        {
           "id": "rolandia-avenida-selmi-reparos",
           "titulo": "Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento",
           "data_publicacao": "2026-12-17",
@@ -2612,8 +2670,40 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 11,
+      "total": 13,
       "itens": [
+        {
+          "id": "londrina-repasse-entidades-idosos-regularizado",
+          "titulo": "Prefeitura de Londrina regulariza repasses a entidades que atendem idosos",
+          "data_publicacao": "2026-12-24",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "canal": "noticias",
+          "fonte": "portalverdade.com.br",
+          "autor": null,
+          "sentimento": "favoravel",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resolvido",
+          "url": "https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/"
+        },
+        {
+          "id": "londrina-conveniadas-assistencia-repasse-novembro",
+          "titulo": "Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso",
+          "data_publicacao": "2026-12-23T20:31:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "canal": "noticias",
+          "fonte": "pacocacomcebola.com.br",
+          "autor": null,
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resolvido",
+          "url": "https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso"
+        },
         {
           "id": "rolandia-avenida-selmi-reparos",
           "titulo": "Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento",
@@ -3375,7 +3465,7 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 59 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (38 registros). A percepção predominante é crítico (84.7% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 61 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (40 registros). A percepção predominante é crítico (82% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
@@ -3384,7 +3474,7 @@
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 38
+        "contagem": 40
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 31,
@@ -3398,6 +3488,38 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-repasse-entidades-idosos-regularizado",
+      "titulo": "Prefeitura de Londrina regulariza repasses a entidades que atendem idosos",
+      "resumo": "Segundo o Portal Verdade, a Prefeitura regularizou repasses a entidades que atendem idosos; a Justiça obrigou o município a pagar R$ 939 mil referentes a novembro, que deveriam ter sido depositados até o dia 5. Desfecho cruzado com a demanda já salva sobre o repasse às entidades de idosos.",
+      "data_publicacao": "2026-12-24",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "portalverdade.com.br",
+      "autor": null,
+      "url": "https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "assistencia_social",
+      "subcategoria": "repasse_entidades_idosos",
+      "urgencia": "alta",
+      "sentimento": "positivo",
+      "engajamento": null,
+      "palavras_chave": [
+        "repasse",
+        "entidades idosos",
+        "assistência social",
+        "Londrina"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "resolvido",
+      "cluster_id": "assistencia-londrina-idosos-repasse",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
     {
       "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
       "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
@@ -3438,6 +3560,39 @@
           "url": "https://tudoibipora.com.br/ibipora-40o-sem-agua-nas-torneiras/"
         }
       ]
+    },
+    {
+      "id": "londrina-conveniadas-assistencia-repasse-novembro",
+      "titulo": "Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso",
+      "resumo": "Segundo o Paçoca com Cebola, entidades conveniadas da Assistência Social de Londrina receberam o repasse de novembro após atraso; havia relatos de insegurança financeira nas entidades, que esperavam o pagamento desde 5 de dezembro.",
+      "data_publicacao": "2026-12-23T20:31:00-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "pacocacomcebola.com.br",
+      "autor": null,
+      "url": "https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "assistencia_social",
+      "subcategoria": "repasse_conveniadas_assistencia_social",
+      "urgencia": "alta",
+      "sentimento": "misto",
+      "engajamento": null,
+      "palavras_chave": [
+        "repasse",
+        "conveniadas",
+        "assistência social",
+        "atraso",
+        "Londrina"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "resolvido",
+      "cluster_id": "assistencia-londrina-conveniadas-repasse",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
     },
     {
       "id": "londrina-acil-cobra-transporte-coletivo",

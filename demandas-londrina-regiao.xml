@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-24T09:50:06.248Z" total="59" total_ranking="46">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-24T15:50:19.489Z" total="61" total_ranking="46">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
+  <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
   <hashtags_monitoradas>
     <redes>Instagram, Facebook, Threads, TikTok</redes>
     <cidade nome="Londrina"><hashtag>#londrina</hashtag><hashtag>#londrinense</hashtag><hashtag>#londrinando</hashtag><hashtag>#londrinapr</hashtag><hashtag>#pequenalondres</hashtag><hashtag>#londrinaeregiao</hashtag></cidade>
@@ -17,10 +18,10 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>59</total>
-      <favoravel contagem="0" percentual="0"/>
-      <neutro contagem="9" percentual="15.3"/>
-      <critico contagem="50" percentual="84.7"/>
+      <total>61</total>
+      <favoravel contagem="1" percentual="1.6"/>
+      <neutro contagem="10" percentual="16.4"/>
+      <critico contagem="50" percentual="82"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
@@ -44,10 +45,11 @@
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">Facebook</fonte>
       <fonte contagem="3">gazetadoparana.com.br</fonte>
+      <fonte contagem="3">portalverdade.com.br</fonte>
       <fonte contagem="2">bonde.com.br</fonte>
       <fonte contagem="2">folhadelondrina.com.br</fonte>
+      <fonte contagem="2">pacocacomcebola.com.br</fonte>
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
-      <fonte contagem="2">portalverdade.com.br</fonte>
       <fonte contagem="2">Threads</fonte>
       <fonte contagem="2">tudoibipora.com.br</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
@@ -55,21 +57,20 @@
       <fonte contagem="1">newclique.com.br</fonte>
       <fonte contagem="1">newslondrina.com.br</fonte>
       <fonte contagem="1">orlandogonzalez.com.br</fonte>
-      <fonte contagem="1">pacocacomcebola.com.br</fonte>
       <fonte contagem="1">pontocardial.com.br</fonte>
       <fonte contagem="1">portalblogdolago.com.br</fonte>
       <fonte contagem="1">portalrolandia.com.br</fonte>
       <fonte contagem="1">Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
     </fontes>
     <canais>
-      <canal contagem="25">noticias</canal>
+      <canal contagem="27">noticias</canal>
       <canal contagem="18">instagram</canal>
       <canal contagem="10">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="2">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="38">Londrina</cidade>
+      <cidade contagem="40">Londrina</cidade>
       <cidade contagem="7">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Cambé</cidade>
@@ -80,7 +81,9 @@
       <termo contagem="6">buraco</termo>
       <termo contagem="5">asfalto</termo>
       <termo contagem="5">drenagem</termo>
+      <termo contagem="4">londrina</termo>
       <termo contagem="4">paralisação</termo>
+      <termo contagem="4">repasse</termo>
       <termo contagem="4">sanepar</termo>
       <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
@@ -89,6 +92,7 @@
       <termo contagem="3">ministério público</termo>
       <termo contagem="3">tapa-buraco</termo>
       <termo contagem="2">ana rosa</termo>
+      <termo contagem="2">assistência social</termo>
       <termo contagem="2">câmara</termo>
       <termo contagem="2">cmtu</termo>
       <termo contagem="2">crateras</termo>
@@ -97,12 +101,10 @@
       <termo contagem="2">falta de água</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
-      <termo contagem="2">londrina</termo>
       <termo contagem="2">londrisul</termo>
       <termo contagem="2">ônibus</termo>
       <termo contagem="2">pronto atendimento 18h</termo>
       <termo contagem="2">recesso</termo>
-      <termo contagem="2">repasse</termo>
       <termo contagem="2">samae</termo>
       <termo contagem="2">segurança</termo>
       <termo contagem="2">superlotação</termo>
@@ -124,6 +126,7 @@
       <termo contagem="1">asfaltamento</termo>
       <termo contagem="1">aterro</termo>
       <termo contagem="1">atolamento</termo>
+      <termo contagem="1">atraso</termo>
       <termo contagem="1">atraso salarial</termo>
       <termo contagem="1">auditoria</termo>
       <termo contagem="1">avenida das torres</termo>
@@ -148,11 +151,13 @@
       <termo contagem="1">coleta</termo>
       <termo contagem="1">coleta de lixo</termo>
       <termo contagem="1">contaminação</termo>
+      <termo contagem="1">conveniadas</termo>
       <termo contagem="1">copel</termo>
       <termo contagem="1">cratera</termo>
       <termo contagem="1">curva</termo>
       <termo contagem="1">descarte irregular</termo>
       <termo contagem="1">distrito industrial</termo>
+      <termo contagem="1">entidades idosos</termo>
       <termo contagem="1">enxurrada</termo>
       <termo contagem="1">estrada do limoeiro</termo>
       <termo contagem="1">estrada rural</termo>
@@ -282,7 +287,7 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="46" resolvidas="0" cobranca_ativa="5" com_resposta="6" somente_indicacao="2" sem_resposta_registrada="33" respostas_oficiais="2" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="46" resolvidas="1" cobranca_ativa="5" com_resposta="5" somente_indicacao="2" sem_resposta_registrada="33" respostas_oficiais="4" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></demanda>
       </par>
@@ -313,8 +318,9 @@
         <mesmo_fato id="londrina-paralisacao-transporte-repasse-2026-12-22" cluster_id="londrina-transporte-repasse" status="nao_informado" motivo="mesmo fato provável (termos em comum: paralisacao, repasse, londrisul)"><titulo>Paralisação pontual do transporte coletivo de Londrina por atraso em repasse</titulo><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina</url></mesmo_fato>
         <cobranca_ativa id="londrina-acil-cobra-transporte-coletivo" cluster_id="londrina-transporte-repasse" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></cobranca_ativa>
       </par>
-      <par desfecho="com_resposta">
+      <par desfecho="resolvida">
         <demanda id="londrina-repasse-entidades-idosos" cluster_id="assistencia-londrina-idosos-repasse" status="resposta_anunciada"><titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo><cidade>Londrina</cidade><categoria>assistencia_social</categoria><fonte>gazetadoparana.com.br</fonte><url>https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas</url></demanda>
+        <resposta id="londrina-repasse-entidades-idosos-regularizado" cluster_id="assistencia-londrina-idosos-repasse" tipo_sinal="resposta_oficial" status="resolvido" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeitura de Londrina regulariza repasses a entidades que atendem idosos</titulo><cidade>Londrina</cidade><categoria>assistencia_social</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/</url></resposta>
       </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-subsidio-transporte-controle" cluster_id="transporte-londrina-subsidio" status="resposta_anunciada"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>orlandogonzalez.com.br</fonte><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></demanda>
@@ -435,6 +441,7 @@
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-bueiro-entupido-tres-anos" cluster_id="drenagem-londrina-bueiro-tres-anos" status="aberto"><titulo>Bueiro entupido há três anos provoca buraco em rua de Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
       </par>
+      <resposta_sem_demanda id="londrina-conveniadas-assistencia-repasse-novembro" cluster_id="assistencia-londrina-conveniadas-repasse" tipo_sinal="resposta_oficial" status="resolvido"><titulo>Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso</titulo><cidade>Londrina</cidade><categoria>assistencia_social</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso</url></resposta_sem_demanda>
       <resposta_sem_demanda id="rolandia-avenida-selmi-reparos" cluster_id="viario-rolandia-avenida-selmi" tipo_sinal="resposta_oficial" status="em_atendimento"><titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo><cidade>Rolândia</cidade><categoria>obras_viario</categoria><fonte>portalrolandia.com.br</fonte><url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-avenida-geraldo-julio-alagamentos" cluster_id="drenagem-londrina-geraldo-julio" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Indicação nº 25490/2026 — estudos para conter alagamentos na Avenida Geraldo Júlio</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302545</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-iluminacao-mata-cafezal-iv" cluster_id="iluminacao-londrina-mata-cafezal-iv" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Indicação nº 25501/2026 — iluminação pública na Mata do Cafezal IV</titulo><cidade>Londrina</cidade><categoria>iluminacao</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302631</url></resposta_sem_demanda>
@@ -444,8 +451,10 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <gestao_oficial total="11">
+    <gestao_oficial total="13">
       <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
+      <registro id="londrina-repasse-entidades-idosos-regularizado"><titulo>Prefeitura de Londrina regulariza repasses a entidades que atendem idosos</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>favoravel</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resolvido</status><url>https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/</url></registro>
+      <registro id="londrina-conveniadas-assistencia-repasse-novembro"><titulo>Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso</titulo><data_publicacao>2026-12-23T20:31:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resolvido</status><url>https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso</url></registro>
       <registro id="rolandia-avenida-selmi-reparos"><titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Rolândia</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalrolandia.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url></registro>
       <registro id="ibipora-indicacoes-drenagem-educacao"><titulo>Câmara de Ibiporã aprova 12 indicações com demandas de drenagem, educação e mobilidade</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cmibipora.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cmibipora.pr.gov.br/imprensa/noticias/0/1/2026/3341</url></registro>
       <registro id="londrina-avenida-geraldo-julio-alagamentos"><titulo>Indicação nº 25490/2026 — estudos para conter alagamentos na Avenida Geraldo Júlio</titulo><data_publicacao>2026-12-10</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cml.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302545</url></registro>
@@ -498,9 +507,9 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 59 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (38 registros). A percepção predominante é crítico (84.7% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 61 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (40 registros). A percepção predominante é crítico (82% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="17">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="38">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="40">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
       <urgencias_altas_abertas>31</urgencias_altas_abertas>
       <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
@@ -509,6 +518,40 @@
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-repasse-entidades-idosos-regularizado</id>
+    <titulo>Prefeitura de Londrina regulariza repasses a entidades que atendem idosos</titulo>
+    <resumo>Segundo o Portal Verdade, a Prefeitura regularizou repasses a entidades que atendem idosos; a Justiça obrigou o município a pagar R$ 939 mil referentes a novembro, que deveriam ter sido depositados até o dia 5. Desfecho cruzado com a demanda já salva sobre o repasse às entidades de idosos.</resumo>
+    <data_publicacao>2026-12-24</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalverdade.com.br</fonte>
+    <autor/>
+    <url>https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>assistencia_social</categoria>
+    <subcategoria>repasse_entidades_idosos</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>positivo</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resolvido</status>
+    <cluster_id>assistencia-londrina-idosos-repasse</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>repasse</palavra>
+      <palavra>entidades idosos</palavra>
+      <palavra>assistência social</palavra>
+      <palavra>Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>ibipora-samae-interrupcao-abastecimento-2026-12-23</id>
     <titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo>
@@ -542,6 +585,41 @@
     </palavras_chave>
     <fontes_relacionadas>
       <fonte_relacionada><nome>tudoibipora.com.br</nome><canal>noticias</canal><data>2026-12-22</data><url>https://tudoibipora.com.br/ibipora-40o-sem-agua-nas-torneiras/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-conveniadas-assistencia-repasse-novembro</id>
+    <titulo>Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso</titulo>
+    <resumo>Segundo o Paçoca com Cebola, entidades conveniadas da Assistência Social de Londrina receberam o repasse de novembro após atraso; havia relatos de insegurança financeira nas entidades, que esperavam o pagamento desde 5 de dezembro.</resumo>
+    <data_publicacao>2026-12-23T20:31:00-03:00</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>pacocacomcebola.com.br</fonte>
+    <autor/>
+    <url>https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>assistencia_social</categoria>
+    <subcategoria>repasse_conveniadas_assistencia_social</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>misto</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resolvido</status>
+    <cluster_id>assistencia-londrina-conveniadas-repasse</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>repasse</palavra>
+      <palavra>conveniadas</palavra>
+      <palavra>assistência social</palavra>
+      <palavra>atraso</palavra>
+      <palavra>Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
     </fontes_relacionadas>
   </item>
   <item>
