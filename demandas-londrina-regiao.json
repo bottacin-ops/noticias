@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-24T15:50:19.489Z",
+  "gerado_em": "2026-12-24T21:50:16.753Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 61,
-  "total_ranking": 46,
+  "total": 63,
+  "total_ranking": 47,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 61,
+      "total": 63,
       "favoravel": {
         "contagem": 1,
         "percentual": 1.6
       },
       "neutro": {
-        "contagem": 10,
-        "percentual": 16.4
+        "contagem": 12,
+        "percentual": 19
       },
       "critico": {
         "contagem": 50,
-        "percentual": 82
+        "percentual": 79.4
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -129,32 +129,32 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 17,
-        "percentual_ranking": 37
+        "contagem": 18,
+        "percentual_ranking": 38.3
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 15.2
+        "percentual_ranking": 14.9
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 5,
-        "percentual_ranking": 10.9
+        "percentual_ranking": 10.6
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 10.9
+        "percentual_ranking": 10.6
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 4,
-        "percentual_ranking": 8.7
+        "percentual_ranking": 8.5
       },
       {
         "categoria": "iluminacao",
@@ -172,31 +172,31 @@
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 2.2
+        "percentual_ranking": 2.1
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 2.2
+        "percentual_ranking": 2.1
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 1,
-        "percentual_ranking": 2.2
+        "percentual_ranking": 2.1
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 2.2
+        "percentual_ranking": 2.1
       }
     ],
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 17
+        "contagem": 18
       },
       {
         "fonte": "taroba.com.br",
@@ -223,6 +223,10 @@
         "contagem": 3
       },
       {
+        "fonte": "Threads",
+        "contagem": 3
+      },
+      {
         "fonte": "bonde.com.br",
         "contagem": 2
       },
@@ -236,10 +240,6 @@
       },
       {
         "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
-        "contagem": 2
-      },
-      {
-        "fonte": "Threads",
         "contagem": 2
       },
       {
@@ -290,7 +290,7 @@
       },
       {
         "canal": "instagram",
-        "contagem": 18
+        "contagem": 19
       },
       {
         "canal": "site_oficial",
@@ -302,13 +302,13 @@
       },
       {
         "canal": "threads",
-        "contagem": 2
+        "contagem": 3
       }
     ],
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 40
+        "contagem": 42
       },
       {
         "cidade": "Ibiporã",
@@ -329,12 +329,12 @@
     ],
     "hashtags_palavras_chave": [
       {
-        "termo": "buracos",
+        "termo": "buraco",
         "contagem": 7
       },
       {
-        "termo": "buraco",
-        "contagem": 6
+        "termo": "buracos",
+        "contagem": 7
       },
       {
         "termo": "asfalto",
@@ -346,7 +346,7 @@
       },
       {
         "termo": "londrina",
-        "contagem": 4
+        "contagem": 5
       },
       {
         "termo": "paralisação",
@@ -373,6 +373,10 @@
         "contagem": 3
       },
       {
+        "termo": "falta de água",
+        "contagem": 3
+      },
+      {
         "termo": "manutenção",
         "contagem": 3
       },
@@ -383,6 +387,10 @@
       {
         "termo": "tapa-buraco",
         "contagem": 3
+      },
+      {
+        "termo": "abastecimento",
+        "contagem": 2
       },
       {
         "termo": "ana rosa",
@@ -410,10 +418,6 @@
       },
       {
         "termo": "espera",
-        "contagem": 2
-      },
-      {
-        "termo": "falta de água",
         "contagem": 2
       },
       {
@@ -463,10 +467,6 @@
       {
         "termo": "vazamento",
         "contagem": 2
-      },
-      {
-        "termo": "abastecimento",
-        "contagem": 1
       },
       {
         "termo": "acessibilidade",
@@ -829,6 +829,10 @@
         "contagem": 1
       },
       {
+        "termo": "nova olinda",
+        "contagem": 1
+      },
+      {
         "termo": "pavimentação",
         "contagem": 1
       },
@@ -965,6 +969,10 @@
         "contagem": 1
       },
       {
+        "termo": "rua omar mazei",
+        "contagem": 1
+      },
+      {
         "termo": "rua quebrada",
         "contagem": 1
       },
@@ -986,6 +994,10 @@
       },
       {
         "termo": "saúde",
+        "contagem": 1
+      },
+      {
+        "termo": "segurança viária",
         "contagem": 1
       },
       {
@@ -1083,6 +1095,10 @@
         "contagem": 1
       },
       {
+        "autor": "Áquilla (@ahbassaco)",
+        "contagem": 1
+      },
+      {
         "autor": "Carlos Galdeano (@carlosgaldeanotv)",
         "contagem": 1
       },
@@ -1123,6 +1139,10 @@
         "contagem": 1
       },
       {
+        "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+        "contagem": 1
+      },
+      {
         "autor": "Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti",
         "contagem": 1
       },
@@ -1154,17 +1174,40 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 46,
+        "demandas_ranking": 47,
         "resolvidas": 1,
         "cobranca_ativa": 5,
         "com_resposta": 5,
         "somente_indicacao": 2,
-        "sem_resposta_registrada": 33,
+        "sem_resposta_registrada": 34,
         "respostas_oficiais": 4,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 9
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-buraco-rua-omar-mazei-nova-olinda",
+            "titulo": "Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei",
+            "data_publicacao": "2026-12-24",
+            "cidade": "Londrina",
+            "bairro": "Nova Olinda",
+            "categoria": "obras_viario",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+            "sentimento": "neutro",
+            "urgencia": "media",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/",
+            "cluster_id": "viario-londrina-omar-mazei-nova-olinda"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
@@ -2884,8 +2927,40 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 36,
+      "total": 38,
       "itens": [
+        {
+          "id": "londrina-falta-agua-recorrente-threads-2026-12-24",
+          "titulo": "Moradora relata falta de água recorrente em Londrina",
+          "data_publicacao": "2026-12-24T17:46:21-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "canal": "threads",
+          "fonte": "Threads",
+          "autor": "Áquilla (@ahbassaco)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.threads.com/@ahbassaco/post/DhWF_iamrIx"
+        },
+        {
+          "id": "londrina-buraco-rua-omar-mazei-nova-olinda",
+          "titulo": "Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei",
+          "data_publicacao": "2026-12-24",
+          "cidade": "Londrina",
+          "bairro": "Nova Olinda",
+          "categoria": "obras_viario",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/"
+        },
         {
           "id": "londrina-acil-cobra-transporte-coletivo",
           "titulo": "ACIL cobra solução urgente para o transporte coletivo de Londrina",
@@ -3465,22 +3540,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 61 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (40 registros). A percepção predominante é crítico (82% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 63 registros coletados, o tema dominante no ranking é Obras e viário (18 de 47 itens do ranking), e Londrina concentra o maior volume (42 registros). A percepção predominante é crítico (79.4% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (18 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 34 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 17,
-        "percentual_ranking": 37
+        "contagem": 18,
+        "percentual_ranking": 38.3
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 40
+        "contagem": 42
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 31,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 17
+        "contagem": 18
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -3488,6 +3563,37 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-falta-agua-recorrente-threads-2026-12-24",
+      "titulo": "Moradora relata falta de água recorrente em Londrina",
+      "resumo": "Alegação não verificada: post no Threads em 24/12 às 17h46 reclama de nova falta de água em Londrina, indicando recorrência; bairro e abrangência não informados no trecho acessível.",
+      "data_publicacao": "2026-12-24T17:46:21-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "threads",
+      "fonte": "Threads",
+      "autor": "Áquilla (@ahbassaco)",
+      "url": "https://www.threads.com/@ahbassaco/post/DhWF_iamrIx",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta de água",
+      "urgencia": "media",
+      "sentimento": "insatisfacao",
+      "engajamento": null,
+      "palavras_chave": [
+        "falta de água",
+        "abastecimento",
+        "Londrina"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "baixa",
+      "status": "aberto",
+      "cluster_id": "agua-londrina-falta-recorrente-2026-12-24",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-repasse-entidades-idosos-regularizado",
       "titulo": "Prefeitura de Londrina regulariza repasses a entidades que atendem idosos",
@@ -3518,6 +3624,38 @@
       "status": "resolvido",
       "cluster_id": "assistencia-londrina-idosos-repasse",
       "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-buraco-rua-omar-mazei-nova-olinda",
+      "titulo": "Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei",
+      "resumo": "Post do perfil @newslondrinaoficial relata buraco na Rua Omar Mazei, no Nova Olinda, colocando motoristas e pedestres em risco; moradores pedem providências antes de um acidente grave.",
+      "data_publicacao": "2026-12-24",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+      "url": "https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/",
+      "cidade": "Londrina",
+      "bairro": "Nova Olinda",
+      "local_detalhe": "Rua Omar Mazei",
+      "categoria": "obras_viario",
+      "subcategoria": "buraco em via",
+      "urgencia": "media",
+      "sentimento": "preocupacao",
+      "engajamento": null,
+      "palavras_chave": [
+        "buraco",
+        "Nova Olinda",
+        "Rua Omar Mazei",
+        "segurança viária"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-omar-mazei-nova-olinda",
+      "incluir_no_ranking": true,
       "fontes_relacionadas": []
     },
     {

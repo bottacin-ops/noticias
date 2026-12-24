@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-24T15:50:19.489Z" total="61" total_ranking="46">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-24T21:50:16.753Z" total="63" total_ranking="47">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -18,39 +18,39 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>61</total>
+      <total>63</total>
       <favoravel contagem="1" percentual="1.6"/>
-      <neutro contagem="10" percentual="16.4"/>
-      <critico contagem="50" percentual="82"/>
+      <neutro contagem="12" percentual="19"/>
+      <critico contagem="50" percentual="79.4"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="17" percentual_ranking="37">Obras e viário</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="15.2">Transporte</tema>
-      <tema categoria="agua_esgoto" contagem="5" percentual_ranking="10.9">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10.9">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="4" percentual_ranking="8.7">Saúde</tema>
+      <tema categoria="obras_viario" contagem="18" percentual_ranking="38.3">Obras e viário</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="14.9">Transporte</tema>
+      <tema categoria="agua_esgoto" contagem="5" percentual_ranking="10.6">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10.6">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="4" percentual_ranking="8.5">Saúde</tema>
       <tema categoria="iluminacao" contagem="2" percentual_ranking="4.3">Iluminação</tema>
       <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.3">Serviços públicos</tema>
-      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.2">Assistência social</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="2.2">Energia</tema>
-      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.2">Esporte e lazer</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.2">Meio ambiente</tema>
+      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.1">Assistência social</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="2.1">Energia</tema>
+      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.1">Esporte e lazer</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.1">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="17">Instagram</fonte>
+      <fonte contagem="18">Instagram</fonte>
       <fonte contagem="5">taroba.com.br</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">Facebook</fonte>
       <fonte contagem="3">gazetadoparana.com.br</fonte>
       <fonte contagem="3">portalverdade.com.br</fonte>
+      <fonte contagem="3">Threads</fonte>
       <fonte contagem="2">bonde.com.br</fonte>
       <fonte contagem="2">folhadelondrina.com.br</fonte>
       <fonte contagem="2">pacocacomcebola.com.br</fonte>
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
-      <fonte contagem="2">Threads</fonte>
       <fonte contagem="2">tudoibipora.com.br</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
       <fonte contagem="1">Instagram @jovem_magnata011</fonte>
@@ -64,33 +64,35 @@
     </fontes>
     <canais>
       <canal contagem="27">noticias</canal>
-      <canal contagem="18">instagram</canal>
+      <canal contagem="19">instagram</canal>
       <canal contagem="10">site_oficial</canal>
       <canal contagem="4">facebook</canal>
-      <canal contagem="2">threads</canal>
+      <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="40">Londrina</cidade>
+      <cidade contagem="42">Londrina</cidade>
       <cidade contagem="7">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Cambé</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
     <hashtags_palavras_chave>
+      <termo contagem="7">buraco</termo>
       <termo contagem="7">buracos</termo>
-      <termo contagem="6">buraco</termo>
       <termo contagem="5">asfalto</termo>
       <termo contagem="5">drenagem</termo>
-      <termo contagem="4">londrina</termo>
+      <termo contagem="5">londrina</termo>
       <termo contagem="4">paralisação</termo>
       <termo contagem="4">repasse</termo>
       <termo contagem="4">sanepar</termo>
       <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
       <termo contagem="3">alagamento</termo>
+      <termo contagem="3">falta de água</termo>
       <termo contagem="3">manutenção</termo>
       <termo contagem="3">ministério público</termo>
       <termo contagem="3">tapa-buraco</termo>
+      <termo contagem="2">abastecimento</termo>
       <termo contagem="2">ana rosa</termo>
       <termo contagem="2">assistência social</termo>
       <termo contagem="2">câmara</termo>
@@ -98,7 +100,6 @@
       <termo contagem="2">crateras</termo>
       <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
-      <termo contagem="2">falta de água</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">londrisul</termo>
@@ -111,7 +112,6 @@
       <termo contagem="2">taxa de lixo</termo>
       <termo contagem="2">transporte escolar</termo>
       <termo contagem="2">vazamento</termo>
-      <termo contagem="1">abastecimento</termo>
       <termo contagem="1">acessibilidade</termo>
       <termo contagem="1">acesso a bairros</termo>
       <termo contagem="1">acidente</termo>
@@ -202,6 +202,7 @@
       <termo contagem="1">motoristas</termo>
       <termo contagem="1">natal</termo>
       <termo contagem="1">neurocirurgia</termo>
+      <termo contagem="1">nova olinda</termo>
       <termo contagem="1">pavimentação</termo>
       <termo contagem="1">pedestres</termo>
       <termo contagem="1">pev</termo>
@@ -236,12 +237,14 @@
       <termo contagem="1">rua canadá</termo>
       <termo contagem="1">rua estados unidos</termo>
       <termo contagem="1">rua luís da costa manso</termo>
+      <termo contagem="1">rua omar mazei</termo>
       <termo contagem="1">rua quebrada</termo>
       <termo contagem="1">rua sovia</termo>
       <termo contagem="1">ruas deterioradas</termo>
       <termo contagem="1">santa casa</termo>
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde</termo>
+      <termo contagem="1">segurança viária</termo>
       <termo contagem="1">serviços municipais</termo>
       <termo contagem="1">servidores</termo>
       <termo contagem="1">sindserv</termo>
@@ -267,6 +270,7 @@
       <perfil contagem="1">Adriana Adami (@adrikadr)</perfil>
       <perfil contagem="1">Andre Luz (@andreluzoficial)</perfil>
       <perfil contagem="1">Antonio Souza (@oantonio_souza)</perfil>
+      <perfil contagem="1">Áquilla (@ahbassaco)</perfil>
       <perfil contagem="1">Carlos Galdeano (@carlosgaldeanotv)</perfil>
       <perfil contagem="1">Chiara Camargo (@chiaracamargo_)</perfil>
       <perfil contagem="1">Duarte News (@duarte_news), relato de morador</perfil>
@@ -277,6 +281,7 @@
       <perfil contagem="1">Maicon Denis (@maicondenis.oficial)</perfil>
       <perfil contagem="1">Mariadelourdes Beraldo (@beraldomariadelourdes)</perfil>
       <perfil contagem="1">Modo Chef (@mariano_modochef)</perfil>
+      <perfil contagem="1">News Londrina | Maurão (@newslondrinaoficial)</perfil>
       <perfil contagem="1">Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</perfil>
       <perfil contagem="1">Rafael Couto Piza</perfil>
       <perfil contagem="1">Repórter do Direito do Consumidor Paulo</perfil>
@@ -287,7 +292,10 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="46" resolvidas="1" cobranca_ativa="5" com_resposta="5" somente_indicacao="2" sem_resposta_registrada="33" respostas_oficiais="4" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
+      <resumo demandas_ranking="47" resolvidas="1" cobranca_ativa="5" com_resposta="5" somente_indicacao="2" sem_resposta_registrada="34" respostas_oficiais="4" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buraco-rua-omar-mazei-nova-olinda" cluster_id="viario-londrina-omar-mazei-nova-olinda" status="aberto"><titulo>Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/</url></demanda>
+      </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></demanda>
       </par>
@@ -467,8 +475,10 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="36">
+    <cobrancas_populacao total="38">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="londrina-falta-agua-recorrente-threads-2026-12-24"><titulo>Moradora relata falta de água recorrente em Londrina</titulo><data_publicacao>2026-12-24T17:46:21-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>threads</canal><fonte>Threads</fonte><autor>Áquilla (@ahbassaco)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url></registro>
+      <registro id="londrina-buraco-rua-omar-mazei-nova-olinda"><titulo>Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>News Londrina | Maurão (@newslondrinaoficial)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/</url></registro>
       <registro id="londrina-acil-cobra-transporte-coletivo"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><data_publicacao>2026-12-23T09:22:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></registro>
       <registro id="londrina-buraco-joao-paz-rudolf-keilhold"><titulo>Buraco em rua recém-recapeada gera revolta no Conjunto João Paz, em Londrina</titulo><data_publicacao>2026-12-23</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/buraco-em-rua-recem-recapeada-gera-revolta-no-conjunto-joao-paz-em-londrina/</url></registro>
       <registro id="cambe-terceirizadas-atraso-salarios"><titulo>Funcionárias terceirizadas de Cambé denunciam atrasos salariais e cobram providências</titulo><data_publicacao>2026-12-23</data_publicacao><cidade>Cambé</cidade><categoria>servicos_publicos</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/funcionarias-terceirizadas-de-cambe-denunciam-atrasos-salariais-e-cobram-providencias/</url></registro>
@@ -507,17 +517,50 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 61 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (40 registros). A percepção predominante é crítico (82% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
-      <tema_dominante categoria="obras_viario" contagem="17">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="40">Londrina</cidade_maior_registros>
+      <texto>Nos 63 registros coletados, o tema dominante no ranking é Obras e viário (18 de 47 itens do ranking), e Londrina concentra o maior volume (42 registros). A percepção predominante é crítico (79.4% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (18 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 34 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <tema_dominante categoria="obras_viario" contagem="18">Obras e viário</tema_dominante>
+      <cidade_maior_registros contagem="42">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
       <urgencias_altas_abertas>31</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
+      <fonte_maior_repercussao contagem="18">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-falta-agua-recorrente-threads-2026-12-24</id>
+    <titulo>Moradora relata falta de água recorrente em Londrina</titulo>
+    <resumo>Alegação não verificada: post no Threads em 24/12 às 17h46 reclama de nova falta de água em Londrina, indicando recorrência; bairro e abrangência não informados no trecho acessível.</resumo>
+    <data_publicacao>2026-12-24T17:46:21-03:00</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>threads</canal>
+    <fonte>Threads</fonte>
+    <autor>Áquilla (@ahbassaco)</autor>
+    <url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta de água</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>insatisfacao</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-londrina-falta-recorrente-2026-12-24</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>abastecimento</palavra>
+      <palavra>Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-repasse-entidades-idosos-regularizado</id>
     <titulo>Prefeitura de Londrina regulariza repasses a entidades que atendem idosos</titulo>
@@ -547,6 +590,40 @@
       <palavra>entidades idosos</palavra>
       <palavra>assistência social</palavra>
       <palavra>Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buraco-rua-omar-mazei-nova-olinda</id>
+    <titulo>Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei</titulo>
+    <resumo>Post do perfil @newslondrinaoficial relata buraco na Rua Omar Mazei, no Nova Olinda, colocando motoristas e pedestres em risco; moradores pedem providências antes de um acidente grave.</resumo>
+    <data_publicacao>2026-12-24</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>News Londrina | Maurão (@newslondrinaoficial)</autor>
+    <url>https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/</url>
+    <cidade>Londrina</cidade>
+    <bairro>Nova Olinda</bairro>
+    <local_detalhe>Rua Omar Mazei</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buraco em via</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>preocupacao</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-omar-mazei-nova-olinda</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buraco</palavra>
+      <palavra>Nova Olinda</palavra>
+      <palavra>Rua Omar Mazei</palavra>
+      <palavra>segurança viária</palavra>
     </palavras_chave>
     <fontes_relacionadas>
 
