@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-23T21:50:24.562Z",
+  "gerado_em": "2026-12-24T09:50:06.248Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -99,23 +99,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 57,
-  "total_ranking": 44,
+  "total": 59,
+  "total_ranking": 46,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 57,
+      "total": 59,
       "favoravel": {
         "contagem": 0,
         "percentual": 0
       },
       "neutro": {
         "contagem": 9,
-        "percentual": 15.8
+        "percentual": 15.3
       },
       "critico": {
-        "contagem": 48,
-        "percentual": 84.2
+        "contagem": 50,
+        "percentual": 84.7
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -124,74 +124,78 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 16,
-        "percentual_ranking": 36.4
+        "contagem": 17,
+        "percentual_ranking": 37
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 15.9
+        "percentual_ranking": 15.2
+      },
+      {
+        "categoria": "agua_esgoto",
+        "rotulo": "Água e esgoto",
+        "contagem": 5,
+        "percentual_ranking": 10.9
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 11.4
-      },
-      {
-        "categoria": "agua_esgoto",
-        "rotulo": "Água e esgoto",
-        "contagem": 4,
-        "percentual_ranking": 9.1
+        "percentual_ranking": 10.9
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 4,
-        "percentual_ranking": 9.1
+        "percentual_ranking": 8.7
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 4.5
+        "percentual_ranking": 4.3
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 4.5
+        "percentual_ranking": 4.3
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 1,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       }
     ],
     "fontes": [
       {
         "fonte": "Instagram",
         "contagem": 17
+      },
+      {
+        "fonte": "taroba.com.br",
+        "contagem": 5
       },
       {
         "fonte": "Câmara Municipal de Londrina (cml.pr.gov.br)",
@@ -203,10 +207,6 @@
       },
       {
         "fonte": "Facebook",
-        "contagem": 4
-      },
-      {
-        "fonte": "taroba.com.br",
         "contagem": 4
       },
       {
@@ -231,6 +231,10 @@
       },
       {
         "fonte": "Threads",
+        "contagem": 2
+      },
+      {
+        "fonte": "tudoibipora.com.br",
         "contagem": 2
       },
       {
@@ -272,16 +276,12 @@
       {
         "fonte": "Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)",
         "contagem": 1
-      },
-      {
-        "fonte": "tudoibipora.com.br",
-        "contagem": 1
       }
     ],
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 23
+        "contagem": 25
       },
       {
         "canal": "instagram",
@@ -303,14 +303,14 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 37
-      },
-      {
-        "cidade": "Arapongas",
-        "contagem": 6
+        "contagem": 38
       },
       {
         "cidade": "Ibiporã",
+        "contagem": 7
+      },
+      {
+        "cidade": "Arapongas",
         "contagem": 6
       },
       {
@@ -328,11 +328,11 @@
         "contagem": 7
       },
       {
-        "termo": "asfalto",
-        "contagem": 5
+        "termo": "buraco",
+        "contagem": 6
       },
       {
-        "termo": "buraco",
+        "termo": "asfalto",
         "contagem": 5
       },
       {
@@ -396,6 +396,10 @@
         "contagem": 2
       },
       {
+        "termo": "falta de água",
+        "contagem": 2
+      },
+      {
         "termo": "iluminação",
         "contagem": 2
       },
@@ -428,6 +432,10 @@
         "contagem": 2
       },
       {
+        "termo": "samae",
+        "contagem": 2
+      },
+      {
         "termo": "segurança",
         "contagem": 2
       },
@@ -446,6 +454,10 @@
       {
         "termo": "vazamento",
         "contagem": 2
+      },
+      {
+        "termo": "abastecimento",
+        "contagem": 1
       },
       {
         "termo": "acessibilidade",
@@ -469,6 +481,10 @@
       },
       {
         "termo": "agepar",
+        "contagem": 1
+      },
+      {
+        "termo": "água",
         "contagem": 1
       },
       {
@@ -604,6 +620,10 @@
         "contagem": 1
       },
       {
+        "termo": "curva",
+        "contagem": 1
+      },
+      {
         "termo": "descarte irregular",
         "contagem": 1
       },
@@ -621,10 +641,6 @@
       },
       {
         "termo": "estrada rural",
-        "contagem": 1
-      },
-      {
-        "termo": "falta de água",
         "contagem": 1
       },
       {
@@ -764,6 +780,10 @@
         "contagem": 1
       },
       {
+        "termo": "moradores",
+        "contagem": 1
+      },
+      {
         "termo": "moscas",
         "contagem": 1
       },
@@ -892,6 +912,10 @@
         "contagem": 1
       },
       {
+        "termo": "reservatórios",
+        "contagem": 1
+      },
+      {
         "termo": "resíduos",
         "contagem": 1
       },
@@ -929,10 +953,6 @@
       },
       {
         "termo": "ruas deterioradas",
-        "contagem": 1
-      },
-      {
-        "termo": "samae",
         "contagem": 1
       },
       {
@@ -989,6 +1009,10 @@
       },
       {
         "termo": "vereadores",
+        "contagem": 1
+      },
+      {
+        "termo": "via",
         "contagem": 1
       },
       {
@@ -1109,17 +1133,40 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 44,
+        "demandas_ranking": 46,
         "resolvidas": 0,
         "cobranca_ativa": 5,
         "com_resposta": 6,
         "somente_indicacao": 2,
-        "sem_resposta_registrada": 31,
+        "sem_resposta_registrada": 33,
         "respostas_oficiais": 2,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
+            "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
+            "data_publicacao": "2026-12-23T20:50:51-03:00",
+            "cidade": "Ibiporã",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "noticias",
+            "fonte": "tudoibipora.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
+            "cluster_id": "agua-ibipora-samae-abastecimento"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-acil-cobra-transporte-coletivo",
@@ -1310,6 +1357,29 @@
               "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
             }
           ]
+        },
+        {
+          "demanda": {
+            "id": "londrina-buraco-curva-seis-meses-taroba",
+            "titulo": "Buraco em curva há seis meses preocupa moradores em Londrina",
+            "data_publicacao": "2026-12-23",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "obras_viario",
+            "canal": "noticias",
+            "fonte": "taroba.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+            "cluster_id": "viario-londrina-buraco-curva-seis-meses"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -3305,19 +3375,19 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 57 registros coletados, o tema dominante no ranking é Obras e viário (16 de 44 itens do ranking), e Londrina concentra o maior volume (37 registros). A percepção predominante é crítico (84.2% dos registros), com 30 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 31 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 59 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (38 registros). A percepção predominante é crítico (84.7% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 16,
-        "percentual_ranking": 36.4
+        "contagem": 17,
+        "percentual_ranking": 37
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 37
+        "contagem": 38
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 30,
+      "urgencias_altas_abertas": 31,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
         "contagem": 17
@@ -3328,6 +3398,47 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
+      "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
+      "resumo": "Na noite de 23/12, o Samae interrompeu o abastecimento de Ibiporã alegando alto consumo e reservatórios em níveis críticos, com previsão de retorno a partir das 6h de 24/12. Moradores reclamam que os avisos chegam em cima da hora, com relatos de problemas na zona sul desde a interrupção anterior; a reportagem questiona a capacidade de tratamento, sem ampliação de vazão desde 2019, e aguarda posicionamento do Samae e da Prefeitura.",
+      "data_publicacao": "2026-12-23T20:50:51-03:00",
+      "data_fato": "2026-12-23",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "tudoibipora.com.br",
+      "autor": null,
+      "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
+      "cidade": "Ibiporã",
+      "bairro": null,
+      "local_detalhe": "Zona sul com relatos de problemas; comunicado não informou bairros atingidos",
+      "categoria": "agua_esgoto",
+      "subcategoria": "interrupcao_abastecimento",
+      "urgencia": "alta",
+      "sentimento": "critico",
+      "engajamento": null,
+      "palavras_chave": [
+        "água",
+        "Samae",
+        "abastecimento",
+        "falta de água",
+        "reservatórios"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "alta",
+      "status": "aberto",
+      "cluster_id": "agua-ibipora-samae-abastecimento",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "tudoibipora.com.br",
+          "titulo": "Ibiporã 40º, sem água nas torneiras",
+          "canal": "noticias",
+          "data": "2026-12-22",
+          "url": "https://tudoibipora.com.br/ibipora-40o-sem-agua-nas-torneiras/"
+        }
+      ]
+    },
     {
       "id": "londrina-acil-cobra-transporte-coletivo",
       "titulo": "ACIL cobra solução urgente para o transporte coletivo de Londrina",
@@ -3509,6 +3620,38 @@
           "url": "https://www.newclique.com.br/post/justica-manda-desarquivar-projeto-que-aumenta-a-taxa-de-coleta-de-lixo-em-londrina-em-ate-200/"
         }
       ]
+    },
+    {
+      "id": "londrina-buraco-curva-seis-meses-taroba",
+      "titulo": "Buraco em curva há seis meses preocupa moradores em Londrina",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias como publicada há cerca de 10 horas na coleta das 6h de 24/12: buraco em curva há seis meses preocupa moradores em Londrina. Só título, fonte e horário estavam visíveis; bairro e demais detalhes não apareciam, por isso não foram presumidos.",
+      "data_publicacao": "2026-12-23",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "obras_viario",
+      "subcategoria": "buraco_via",
+      "urgencia": "media",
+      "sentimento": "critico",
+      "engajamento": null,
+      "palavras_chave": [
+        "buraco",
+        "curva",
+        "moradores",
+        "via"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-buraco-curva-seis-meses",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
     },
     {
       "id": "londrina-buracos-placa-bem-vindo",

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-23T21:50:24.562Z" total="57" total_ranking="44">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-24T09:50:06.248Z" total="59" total_ranking="46">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <hashtags_monitoradas>
@@ -17,38 +17,39 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>57</total>
+      <total>59</total>
       <favoravel contagem="0" percentual="0"/>
-      <neutro contagem="9" percentual="15.8"/>
-      <critico contagem="48" percentual="84.2"/>
+      <neutro contagem="9" percentual="15.3"/>
+      <critico contagem="50" percentual="84.7"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="16" percentual_ranking="36.4">Obras e viário</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="15.9">Transporte</tema>
-      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="11.4">Limpeza urbana</tema>
-      <tema categoria="agua_esgoto" contagem="4" percentual_ranking="9.1">Água e esgoto</tema>
-      <tema categoria="saude" contagem="4" percentual_ranking="9.1">Saúde</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="4.5">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.5">Serviços públicos</tema>
-      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.3">Assistência social</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="2.3">Energia</tema>
-      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.3">Esporte e lazer</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.3">Meio ambiente</tema>
+      <tema categoria="obras_viario" contagem="17" percentual_ranking="37">Obras e viário</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="15.2">Transporte</tema>
+      <tema categoria="agua_esgoto" contagem="5" percentual_ranking="10.9">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10.9">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="4" percentual_ranking="8.7">Saúde</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="4.3">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.3">Serviços públicos</tema>
+      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.2">Assistência social</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="2.2">Energia</tema>
+      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.2">Esporte e lazer</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.2">Meio ambiente</tema>
     </temas>
     <fontes>
       <fonte contagem="17">Instagram</fonte>
+      <fonte contagem="5">taroba.com.br</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">Facebook</fonte>
-      <fonte contagem="4">taroba.com.br</fonte>
       <fonte contagem="3">gazetadoparana.com.br</fonte>
       <fonte contagem="2">bonde.com.br</fonte>
       <fonte contagem="2">folhadelondrina.com.br</fonte>
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
       <fonte contagem="2">portalverdade.com.br</fonte>
       <fonte contagem="2">Threads</fonte>
+      <fonte contagem="2">tudoibipora.com.br</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
       <fonte contagem="1">Instagram @jovem_magnata011</fonte>
       <fonte contagem="1">newclique.com.br</fonte>
@@ -59,26 +60,25 @@
       <fonte contagem="1">portalblogdolago.com.br</fonte>
       <fonte contagem="1">portalrolandia.com.br</fonte>
       <fonte contagem="1">Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
-      <fonte contagem="1">tudoibipora.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="23">noticias</canal>
+      <canal contagem="25">noticias</canal>
       <canal contagem="18">instagram</canal>
       <canal contagem="10">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="2">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="37">Londrina</cidade>
+      <cidade contagem="38">Londrina</cidade>
+      <cidade contagem="7">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
-      <cidade contagem="6">Ibiporã</cidade>
       <cidade contagem="4">Cambé</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
     <hashtags_palavras_chave>
       <termo contagem="7">buracos</termo>
+      <termo contagem="6">buraco</termo>
       <termo contagem="5">asfalto</termo>
-      <termo contagem="5">buraco</termo>
       <termo contagem="5">drenagem</termo>
       <termo contagem="4">paralisação</termo>
       <termo contagem="4">sanepar</termo>
@@ -94,6 +94,7 @@
       <termo contagem="2">crateras</termo>
       <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
+      <termo contagem="2">falta de água</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">londrina</termo>
@@ -102,17 +103,20 @@
       <termo contagem="2">pronto atendimento 18h</termo>
       <termo contagem="2">recesso</termo>
       <termo contagem="2">repasse</termo>
+      <termo contagem="2">samae</termo>
       <termo contagem="2">segurança</termo>
       <termo contagem="2">superlotação</termo>
       <termo contagem="2">taxa de lixo</termo>
       <termo contagem="2">transporte escolar</termo>
       <termo contagem="2">vazamento</termo>
+      <termo contagem="1">abastecimento</termo>
       <termo contagem="1">acessibilidade</termo>
       <termo contagem="1">acesso a bairros</termo>
       <termo contagem="1">acidente</termo>
       <termo contagem="1">acil</termo>
       <termo contagem="1">acostamento</termo>
       <termo contagem="1">agepar</termo>
+      <termo contagem="1">água</termo>
       <termo contagem="1">ana eliza iii</termo>
       <termo contagem="1">ano novo</termo>
       <termo contagem="1">antt</termo>
@@ -146,12 +150,12 @@
       <termo contagem="1">contaminação</termo>
       <termo contagem="1">copel</termo>
       <termo contagem="1">cratera</termo>
+      <termo contagem="1">curva</termo>
       <termo contagem="1">descarte irregular</termo>
       <termo contagem="1">distrito industrial</termo>
       <termo contagem="1">enxurrada</termo>
       <termo contagem="1">estrada do limoeiro</termo>
       <termo contagem="1">estrada rural</termo>
-      <termo contagem="1">falta de água</termo>
       <termo contagem="1">falta de pagamento</termo>
       <termo contagem="1">fechamento</termo>
       <termo contagem="1">fila</termo>
@@ -186,6 +190,7 @@
       <termo contagem="1">miguel petri</termo>
       <termo contagem="1">mobilidade urbana</termo>
       <termo contagem="1">moradia</termo>
+      <termo contagem="1">moradores</termo>
       <termo contagem="1">moscas</termo>
       <termo contagem="1">motiva paraná</termo>
       <termo contagem="1">motociclistas</termo>
@@ -218,6 +223,7 @@
       <termo contagem="1">reparo insuficiente</termo>
       <termo contagem="1">repasse atrasado</termo>
       <termo contagem="1">reposição salarial</termo>
+      <termo contagem="1">reservatórios</termo>
       <termo contagem="1">resíduos</termo>
       <termo contagem="1">rio bandeirantes</termo>
       <termo contagem="1">rua anita pereira corrêa</termo>
@@ -228,7 +234,6 @@
       <termo contagem="1">rua quebrada</termo>
       <termo contagem="1">rua sovia</termo>
       <termo contagem="1">ruas deterioradas</termo>
-      <termo contagem="1">samae</termo>
       <termo contagem="1">santa casa</termo>
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde</termo>
@@ -243,6 +248,7 @@
       <termo contagem="1">urgência</termo>
       <termo contagem="1">varrição</termo>
       <termo contagem="1">vereadores</termo>
+      <termo contagem="1">via</termo>
       <termo contagem="1">vigilância sanitária</termo>
       <termo contagem="1">vila romana</termo>
       <termo contagem="1">zona norte</termo>
@@ -276,7 +282,10 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="44" resolvidas="0" cobranca_ativa="5" com_resposta="6" somente_indicacao="2" sem_resposta_registrada="31" respostas_oficiais="2" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="46" resolvidas="0" cobranca_ativa="5" com_resposta="6" somente_indicacao="2" sem_resposta_registrada="33" respostas_oficiais="2" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></demanda>
+      </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-acil-cobra-transporte-coletivo" cluster_id="londrina-transporte-repasse" status="aberto"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></demanda>
         <mesmo_fato id="londrina-paralisacao-transporte-repasse-2026-12-22" cluster_id="londrina-transporte-repasse" status="nao_informado" motivo="mesmo fato (cluster da coleta)"><titulo>Paralisação pontual do transporte coletivo de Londrina por atraso em repasse</titulo><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina</url></mesmo_fato>
@@ -295,6 +304,9 @@
         <demanda id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
         <mesmo_fato id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></mesmo_fato>
         <cobranca_ativa id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-buraco-curva-seis-meses-taroba" cluster_id="viario-londrina-buraco-curva-seis-meses" status="aberto"><titulo>Buraco em curva há seis meses preocupa moradores em Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
       </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-paralisacao-transporte-repasse" cluster_id="londrina-transporte-repasse-paralisacao-2026-12-22" status="resolvido"><titulo>Atraso em repasse causa paralisação pontual no transporte coletivo</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
@@ -486,17 +498,52 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 57 registros coletados, o tema dominante no ranking é Obras e viário (16 de 44 itens do ranking), e Londrina concentra o maior volume (37 registros). A percepção predominante é crítico (84.2% dos registros), com 30 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 31 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
-      <tema_dominante categoria="obras_viario" contagem="16">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="37">Londrina</cidade_maior_registros>
+      <texto>Nos 59 registros coletados, o tema dominante no ranking é Obras e viário (17 de 46 itens do ranking), e Londrina concentra o maior volume (38 registros). A percepção predominante é crítico (84.7% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (17 registros). No cruzamento com respostas, 0 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 33 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <tema_dominante categoria="obras_viario" contagem="17">Obras e viário</tema_dominante>
+      <cidade_maior_registros contagem="38">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>30</urgencias_altas_abertas>
+      <urgencias_altas_abertas>31</urgencias_altas_abertas>
       <fonte_maior_repercussao contagem="17">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>ibipora-samae-interrupcao-abastecimento-2026-12-23</id>
+    <titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo>
+    <resumo>Na noite de 23/12, o Samae interrompeu o abastecimento de Ibiporã alegando alto consumo e reservatórios em níveis críticos, com previsão de retorno a partir das 6h de 24/12. Moradores reclamam que os avisos chegam em cima da hora, com relatos de problemas na zona sul desde a interrupção anterior; a reportagem questiona a capacidade de tratamento, sem ampliação de vazão desde 2019, e aguarda posicionamento do Samae e da Prefeitura.</resumo>
+    <data_publicacao>2026-12-23T20:50:51-03:00</data_publicacao>
+    <data_fato>2026-12-23</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>tudoibipora.com.br</fonte>
+    <autor/>
+    <url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe>Zona sul com relatos de problemas; comunicado não informou bairros atingidos</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>interrupcao_abastecimento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-ibipora-samae-abastecimento</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>água</palavra>
+      <palavra>Samae</palavra>
+      <palavra>abastecimento</palavra>
+      <palavra>falta de água</palavra>
+      <palavra>reservatórios</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>tudoibipora.com.br</nome><canal>noticias</canal><data>2026-12-22</data><url>https://tudoibipora.com.br/ibipora-40o-sem-agua-nas-torneiras/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-acil-cobra-transporte-coletivo</id>
     <titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo>
@@ -665,6 +712,40 @@
     </palavras_chave>
     <fontes_relacionadas>
       <fonte_relacionada><nome>newclique.com.br</nome><canal>noticias</canal><data/><url>https://www.newclique.com.br/post/justica-manda-desarquivar-projeto-que-aumenta-a-taxa-de-coleta-de-lixo-em-londrina-em-ate-200/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-buraco-curva-seis-meses-taroba</id>
+    <titulo>Buraco em curva há seis meses preocupa moradores em Londrina</titulo>
+    <resumo>Manchete do Tarobá exibida no Google Notícias como publicada há cerca de 10 horas na coleta das 6h de 24/12: buraco em curva há seis meses preocupa moradores em Londrina. Só título, fonte e horário estavam visíveis; bairro e demais detalhes não apareciam, por isso não foram presumidos.</resumo>
+    <data_publicacao>2026-12-23</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buraco_via</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>critico</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-buraco-curva-seis-meses</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buraco</palavra>
+      <palavra>curva</palavra>
+      <palavra>moradores</palavra>
+      <palavra>via</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
     </fontes_relacionadas>
   </item>
   <item>
