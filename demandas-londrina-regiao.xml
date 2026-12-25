@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-25T09:50:16.358Z" total="66" total_ranking="49">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-25T15:50:10.488Z" total="67" total_ranking="50">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -18,28 +18,28 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>66</total>
+      <total>67</total>
       <favoravel contagem="1" percentual="1.5"/>
-      <neutro contagem="13" percentual="19.7"/>
-      <critico contagem="52" percentual="78.8"/>
+      <neutro contagem="13" percentual="19.4"/>
+      <critico contagem="53" percentual="79.1"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="18" percentual_ranking="36.7">Obras e viário</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="14.3">Transporte</tema>
-      <tema categoria="agua_esgoto" contagem="6" percentual_ranking="12.2">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10.2">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="5" percentual_ranking="10.2">Saúde</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="4.1">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.1">Serviços públicos</tema>
+      <tema categoria="obras_viario" contagem="19" percentual_ranking="38">Obras e viário</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="14">Transporte</tema>
+      <tema categoria="agua_esgoto" contagem="6" percentual_ranking="12">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="5" percentual_ranking="10">Saúde</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="4">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4">Serviços públicos</tema>
       <tema categoria="assistencia_social" contagem="1" percentual_ranking="2">Assistência social</tema>
       <tema categoria="energia" contagem="1" percentual_ranking="2">Energia</tema>
       <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2">Esporte e lazer</tema>
       <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="19">Instagram</fonte>
+      <fonte contagem="20">Instagram</fonte>
       <fonte contagem="5">taroba.com.br</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
@@ -65,21 +65,21 @@
     </fontes>
     <canais>
       <canal contagem="28">noticias</canal>
-      <canal contagem="20">instagram</canal>
+      <canal contagem="21">instagram</canal>
       <canal contagem="11">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="45">Londrina</cidade>
+      <cidade contagem="46">Londrina</cidade>
       <cidade contagem="7">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Cambé</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
     <hashtags_palavras_chave>
+      <termo contagem="8">buracos</termo>
       <termo contagem="7">buraco</termo>
-      <termo contagem="7">buracos</termo>
       <termo contagem="6">sanepar</termo>
       <termo contagem="5">asfalto</termo>
       <termo contagem="5">drenagem</termo>
@@ -178,6 +178,7 @@
       <termo contagem="1">grama alta</termo>
       <termo contagem="1">granja</termo>
       <termo contagem="1">horário especial</termo>
+      <termo contagem="1">hu</termo>
       <termo contagem="1">idosos</termo>
       <termo contagem="1">indicações</termo>
       <termo contagem="1">infiltração</termo>
@@ -220,6 +221,7 @@
       <termo contagem="1">placa bem-vindo londrina</termo>
       <termo contagem="1">pneu</termo>
       <termo contagem="1">pneu estourado</termo>
+      <termo contagem="1">pneus estourados</termo>
       <termo contagem="1">poço</termo>
       <termo contagem="1">ponte</termo>
       <termo contagem="1">ponto de ônibus</termo>
@@ -252,6 +254,7 @@
       <termo contagem="1">rua omar mazei</termo>
       <termo contagem="1">rua quebrada</termo>
       <termo contagem="1">rua sovia</termo>
+      <termo contagem="1">rua vasco da gama</termo>
       <termo contagem="1">ruas deterioradas</termo>
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde</termo>
@@ -271,6 +274,7 @@
       <termo contagem="1">via</termo>
       <termo contagem="1">vigilância sanitária</termo>
       <termo contagem="1">vila romana</termo>
+      <termo contagem="1">zona leste</termo>
       <termo contagem="1">zona rural</termo>
     </hashtags_palavras_chave>
     <perfis_destaque>
@@ -282,6 +286,7 @@
       <perfil contagem="1">Andre Luz (@andreluzoficial)</perfil>
       <perfil contagem="1">Antonio Souza (@oantonio_souza)</perfil>
       <perfil contagem="1">Áquilla (@ahbassaco)</perfil>
+      <perfil contagem="1">Buracos em Londrina (@buracosemlondrina)</perfil>
       <perfil contagem="1">Carlos Galdeano (@carlosgaldeanotv)</perfil>
       <perfil contagem="1">Chiara Camargo (@chiaracamargo_)</perfil>
       <perfil contagem="1">Duarte News (@duarte_news), relato de morador</perfil>
@@ -304,7 +309,11 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="49" resolvidas="1" cobranca_ativa="5" com_resposta="6" somente_indicacao="2" sem_resposta_registrada="35" respostas_oficiais="5" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
+      <resumo demandas_ranking="50" resolvidas="1" cobranca_ativa="5" com_resposta="6" somente_indicacao="3" sem_resposta_registrada="35" respostas_oficiais="5" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <par desfecho="somente_indicacao">
+        <demanda id="londrina-buracos-rua-vasco-da-gama" cluster_id="viario-londrina-vasco-da-gama" status="aberto"><titulo>Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhX7amPJEtg/</url></demanda>
+        <resposta id="londrina-tapa-buraco-inglaterra" cluster_id="viario-londrina-inglaterra" tipo_sinal="proxy_legislativo" status="aberto" vinculo="provavel" motivo="mesma cidade e tema, local em comum: proximo"><titulo>Tapa-buraco no Bairro Inglaterra (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538</url></resposta>
+      </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-falta-agua-vespera-natal-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Falta de água em vários bairros de Londrina na véspera de Natal</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhWIlPCR39I/</url></demanda>
         <resposta id="londrina-sanepar-medidas-onda-calor-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>sanepar.com.br</fonte><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></resposta>
@@ -476,7 +485,6 @@
       <resposta_sem_demanda id="londrina-iluminacao-mata-cafezal-iv" cluster_id="iluminacao-londrina-mata-cafezal-iv" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Indicação nº 25501/2026 — iluminação pública na Mata do Cafezal IV</titulo><cidade>Londrina</cidade><categoria>iluminacao</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302631</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-ubs-estrutura-pedido-informacao" cluster_id="saude-londrina-ubs-estrutura" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Pedido de Informação nº 746/2026 — condições estruturais das UBSs de Londrina</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>cml.pr.gov.br</fonte><url>https://www.cml.pr.gov.br/proposicoes/Pedidos-de-Informacoes/2026/2/0/301833</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-iluminacao-campos-verdes" cluster_id="iluminacao-londrina-campos-verdes" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Iluminação em praça do Jardim Campos Verdes (indicação)</titulo><cidade>Londrina</cidade><categoria>iluminacao</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/3/0/302553</url></resposta_sem_demanda>
-      <resposta_sem_demanda id="londrina-tapa-buraco-inglaterra" cluster_id="viario-londrina-inglaterra" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Bairro Inglaterra (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
@@ -497,8 +505,9 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="39">
+    <cobrancas_populacao total="40">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="londrina-buracos-rua-vasco-da-gama"><titulo>Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão</titulo><data_publicacao>2026-12-25T10:52:25-03:00</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Buracos em Londrina (@buracosemlondrina)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/DhX7amPJEtg/</url></registro>
       <registro id="londrina-falta-agua-recorrente-threads-2026-12-24"><titulo>Moradora relata falta de água recorrente em Londrina</titulo><data_publicacao>2026-12-24T17:46:21-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>threads</canal><fonte>Threads</fonte><autor>Áquilla (@ahbassaco)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url></registro>
       <registro id="londrina-buraco-rua-omar-mazei-nova-olinda"><titulo>Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>News Londrina | Maurão (@newslondrinaoficial)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/</url></registro>
       <registro id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor>Redação Portal Verdade</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></registro>
@@ -540,17 +549,52 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 66 registros coletados, o tema dominante no ranking é Obras e viário (18 de 49 itens do ranking), e Londrina concentra o maior volume (45 registros). A percepção predominante é crítico (78.8% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (19 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
-      <tema_dominante categoria="obras_viario" contagem="18">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="45">Londrina</cidade_maior_registros>
+      <texto>Nos 67 registros coletados, o tema dominante no ranking é Obras e viário (19 de 50 itens do ranking), e Londrina concentra o maior volume (46 registros). A percepção predominante é crítico (79.1% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (20 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 3 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <tema_dominante categoria="obras_viario" contagem="19">Obras e viário</tema_dominante>
+      <cidade_maior_registros contagem="46">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
       <urgencias_altas_abertas>33</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="19">Instagram</fonte_maior_repercussao>
+      <fonte_maior_repercussao contagem="20">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-buracos-rua-vasco-da-gama</id>
+    <titulo>Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão</titulo>
+    <resumo>Perfil de denúncias relata diversos buracos na Rua Vasco da Gama, zona leste de Londrina, próximo ao HU, e afirma que um cidadão teve dois pneus estourados. Alegação do post, sem confirmação oficial localizada nesta coleta.</resumo>
+    <data_publicacao>2026-12-25T10:52:25-03:00</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Buracos em Londrina (@buracosemlondrina)</autor>
+    <url>https://www.instagram.com/p/DhX7amPJEtg/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Rua Vasco da Gama, zona leste, próximo ao HU</local_detalhe>
+    <categoria>obras_viario</categoria>
+    <subcategoria>buracos na via</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>1 curtida, 0 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-vasco-da-gama</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>buracos</palavra>
+      <palavra>Rua Vasco da Gama</palavra>
+      <palavra>zona leste</palavra>
+      <palavra>HU</palavra>
+      <palavra>pneus estourados</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-falta-agua-vespera-natal-2026-12-24</id>
     <titulo>Falta de água em vários bairros de Londrina na véspera de Natal</titulo>

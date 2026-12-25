@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-25T09:50:16.358Z",
+  "gerado_em": "2026-12-25T15:50:10.488Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 66,
-  "total_ranking": 49,
+  "total": 67,
+  "total_ranking": 50,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 66,
+      "total": 67,
       "favoravel": {
         "contagem": 1,
         "percentual": 1.5
       },
       "neutro": {
         "contagem": 13,
-        "percentual": 19.7
+        "percentual": 19.4
       },
       "critico": {
-        "contagem": 52,
-        "percentual": 78.8
+        "contagem": 53,
+        "percentual": 79.1
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -129,44 +129,44 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 18,
-        "percentual_ranking": 36.7
+        "contagem": 19,
+        "percentual_ranking": 38
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 14.3
+        "percentual_ranking": 14
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 6,
-        "percentual_ranking": 12.2
+        "percentual_ranking": 12
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 10.2
+        "percentual_ranking": 10
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 10.2
+        "percentual_ranking": 10
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 4.1
+        "percentual_ranking": 4
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 4.1
+        "percentual_ranking": 4
       },
       {
         "categoria": "assistencia_social",
@@ -196,7 +196,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 19
+        "contagem": 20
       },
       {
         "fonte": "taroba.com.br",
@@ -294,7 +294,7 @@
       },
       {
         "canal": "instagram",
-        "contagem": 20
+        "contagem": 21
       },
       {
         "canal": "site_oficial",
@@ -312,7 +312,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 45
+        "contagem": 46
       },
       {
         "cidade": "Ibiporã",
@@ -333,11 +333,11 @@
     ],
     "hashtags_palavras_chave": [
       {
-        "termo": "buraco",
-        "contagem": 7
+        "termo": "buracos",
+        "contagem": 8
       },
       {
-        "termo": "buracos",
+        "termo": "buraco",
         "contagem": 7
       },
       {
@@ -733,6 +733,10 @@
         "contagem": 1
       },
       {
+        "termo": "hu",
+        "contagem": 1
+      },
+      {
         "termo": "idosos",
         "contagem": 1
       },
@@ -901,6 +905,10 @@
         "contagem": 1
       },
       {
+        "termo": "pneus estourados",
+        "contagem": 1
+      },
+      {
         "termo": "poço",
         "contagem": 1
       },
@@ -1029,6 +1037,10 @@
         "contagem": 1
       },
       {
+        "termo": "rua vasco da gama",
+        "contagem": 1
+      },
+      {
         "termo": "ruas deterioradas",
         "contagem": 1
       },
@@ -1105,6 +1117,10 @@
         "contagem": 1
       },
       {
+        "termo": "zona leste",
+        "contagem": 1
+      },
+      {
         "termo": "zona rural",
         "contagem": 1
       }
@@ -1140,6 +1156,10 @@
       },
       {
         "autor": "Áquilla (@ahbassaco)",
+        "contagem": 1
+      },
+      {
+        "autor": "Buracos em Londrina (@buracosemlondrina)",
         "contagem": 1
       },
       {
@@ -1222,17 +1242,60 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 49,
+        "demandas_ranking": 50,
         "resolvidas": 1,
         "cobranca_ativa": 5,
         "com_resposta": 6,
-        "somente_indicacao": 2,
+        "somente_indicacao": 3,
         "sem_resposta_registrada": 35,
         "respostas_oficiais": 5,
         "indicacoes": 9,
-        "respostas_sem_demanda_correspondente": 9
+        "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-buracos-rua-vasco-da-gama",
+            "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
+            "data_publicacao": "2026-12-25T10:52:25-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "obras_viario",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Buracos em Londrina (@buracosemlondrina)",
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/p/DhX7amPJEtg/",
+            "cluster_id": "viario-londrina-vasco-da-gama"
+          },
+          "desfecho": "somente_indicacao",
+          "respostas": [
+            {
+              "id": "londrina-tapa-buraco-inglaterra",
+              "titulo": "Tapa-buraco no Bairro Inglaterra (indicação)",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": "Bairro Inglaterra",
+              "categoria": "obras_viario",
+              "canal": "site_oficial",
+              "fonte": "Câmara Municipal de Londrina (cml.pr.gov.br)",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538",
+              "cluster_id": "viario-londrina-inglaterra",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, local em comum: proximo"
+            }
+          ],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-falta-agua-vespera-natal-2026-12-24",
@@ -2811,23 +2874,6 @@
           "cluster_id": "iluminacao-londrina-campos-verdes"
         },
         {
-          "id": "londrina-tapa-buraco-inglaterra",
-          "titulo": "Tapa-buraco no Bairro Inglaterra (indicação)",
-          "data_publicacao": null,
-          "cidade": "Londrina",
-          "bairro": "Bairro Inglaterra",
-          "categoria": "obras_viario",
-          "canal": "site_oficial",
-          "fonte": "Câmara Municipal de Londrina (cml.pr.gov.br)",
-          "autor": null,
-          "sentimento": "neutro",
-          "urgencia": "media",
-          "tipo_sinal": "proxy_legislativo",
-          "status": "aberto",
-          "url": "https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/6/0/302538",
-          "cluster_id": "viario-londrina-inglaterra"
-        },
-        {
           "id": "londrina-tapa-buraco-jamile-dequech",
           "titulo": "Tapa-buraco no Conjunto Jamile Dequech (indicação)",
           "data_publicacao": null,
@@ -3095,8 +3141,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 39,
+      "total": 40,
       "itens": [
+        {
+          "id": "londrina-buracos-rua-vasco-da-gama",
+          "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
+          "data_publicacao": "2026-12-25T10:52:25-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Buracos em Londrina (@buracosemlondrina)",
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/p/DhX7amPJEtg/"
+        },
         {
           "id": "londrina-falta-agua-recorrente-threads-2026-12-24",
           "titulo": "Moradora relata falta de água recorrente em Londrina",
@@ -3724,22 +3786,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 66 registros coletados, o tema dominante no ranking é Obras e viário (18 de 49 itens do ranking), e Londrina concentra o maior volume (45 registros). A percepção predominante é crítico (78.8% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (19 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 67 registros coletados, o tema dominante no ranking é Obras e viário (19 de 50 itens do ranking), e Londrina concentra o maior volume (46 registros). A percepção predominante é crítico (79.1% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (20 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 3 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 18,
-        "percentual_ranking": 36.7
+        "contagem": 19,
+        "percentual_ranking": 38
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 45
+        "contagem": 46
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 33,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 19
+        "contagem": 20
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -3747,6 +3809,39 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-buracos-rua-vasco-da-gama",
+      "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
+      "resumo": "Perfil de denúncias relata diversos buracos na Rua Vasco da Gama, zona leste de Londrina, próximo ao HU, e afirma que um cidadão teve dois pneus estourados. Alegação do post, sem confirmação oficial localizada nesta coleta.",
+      "data_publicacao": "2026-12-25T10:52:25-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Buracos em Londrina (@buracosemlondrina)",
+      "url": "https://www.instagram.com/p/DhX7amPJEtg/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Rua Vasco da Gama, zona leste, próximo ao HU",
+      "categoria": "obras_viario",
+      "subcategoria": "buracos na via",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": "1 curtida, 0 comentários",
+      "palavras_chave": [
+        "buracos",
+        "Rua Vasco da Gama",
+        "zona leste",
+        "HU",
+        "pneus estourados"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-vasco-da-gama",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-falta-agua-vespera-natal-2026-12-24",
       "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
