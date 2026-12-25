@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-25T15:50:10.488Z",
+  "gerado_em": "2026-12-25T21:50:15.403Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 67,
-  "total_ranking": 50,
+  "total": 68,
+  "total_ranking": 51,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 67,
+      "total": 68,
       "favoravel": {
         "contagem": 1,
         "percentual": 1.5
       },
       "neutro": {
         "contagem": 13,
-        "percentual": 19.4
+        "percentual": 19.1
       },
       "critico": {
-        "contagem": 53,
-        "percentual": 79.1
+        "contagem": 54,
+        "percentual": 79.4
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,43 +130,43 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 38
+        "percentual_ranking": 37.3
+      },
+      {
+        "categoria": "agua_esgoto",
+        "rotulo": "Água e esgoto",
+        "contagem": 7,
+        "percentual_ranking": 13.7
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 14
-      },
-      {
-        "categoria": "agua_esgoto",
-        "rotulo": "Água e esgoto",
-        "contagem": 6,
-        "percentual_ranking": 12
+        "percentual_ranking": 13.7
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 10
+        "percentual_ranking": 9.8
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 10
+        "percentual_ranking": 9.8
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 4
+        "percentual_ranking": 3.9
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 4
+        "percentual_ranking": 3.9
       },
       {
         "categoria": "assistencia_social",
@@ -196,7 +196,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 20
+        "contagem": 21
       },
       {
         "fonte": "taroba.com.br",
@@ -294,7 +294,7 @@
       },
       {
         "canal": "instagram",
-        "contagem": 21
+        "contagem": 22
       },
       {
         "canal": "site_oficial",
@@ -312,7 +312,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 46
+        "contagem": 47
       },
       {
         "cidade": "Ibiporã",
@@ -337,11 +337,15 @@
         "contagem": 8
       },
       {
+        "termo": "sanepar",
+        "contagem": 8
+      },
+      {
         "termo": "buraco",
         "contagem": 7
       },
       {
-        "termo": "sanepar",
+        "termo": "londrina",
         "contagem": 6
       },
       {
@@ -353,12 +357,8 @@
         "contagem": 5
       },
       {
-        "termo": "londrina",
-        "contagem": 5
-      },
-      {
         "termo": "falta de água",
-        "contagem": 4
+        "contagem": 5
       },
       {
         "termo": "paralisação",
@@ -377,6 +377,10 @@
         "contagem": 4
       },
       {
+        "termo": "abastecimento",
+        "contagem": 3
+      },
+      {
         "termo": "alagamento",
         "contagem": 3
       },
@@ -389,12 +393,12 @@
         "contagem": 3
       },
       {
-        "termo": "tapa-buraco",
+        "termo": "natal",
         "contagem": 3
       },
       {
-        "termo": "abastecimento",
-        "contagem": 2
+        "termo": "tapa-buraco",
+        "contagem": 3
       },
       {
         "termo": "ana rosa",
@@ -705,6 +709,10 @@
         "contagem": 1
       },
       {
+        "termo": "faltadagua",
+        "contagem": 1
+      },
+      {
         "termo": "fechamento",
         "contagem": 1
       },
@@ -797,6 +805,10 @@
         "contagem": 1
       },
       {
+        "termo": "maicondenis",
+        "contagem": 1
+      },
+      {
         "termo": "manobra emergencial",
         "contagem": 1
       },
@@ -862,10 +874,6 @@
       },
       {
         "termo": "motoristas",
-        "contagem": 1
-      },
-      {
-        "termo": "natal",
         "contagem": 1
       },
       {
@@ -1191,6 +1199,10 @@
         "contagem": 1
       },
       {
+        "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+        "contagem": 1
+      },
+      {
         "autor": "Mariadelourdes Beraldo (@beraldomariadelourdes)",
         "contagem": 1
       },
@@ -1242,10 +1254,10 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 50,
+        "demandas_ranking": 51,
         "resolvidas": 1,
         "cobranca_ativa": 5,
-        "com_resposta": 6,
+        "com_resposta": 7,
         "somente_indicacao": 3,
         "sem_resposta_registrada": 35,
         "respostas_oficiais": 5,
@@ -1253,6 +1265,68 @@
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-falta-agua-natal-continua-2026-12-25",
+            "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+            "data_publicacao": "2026-12-25T13:04:36-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+            "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+              "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "site_oficial",
+              "fonte": "sanepar.com.br",
+              "autor": "Sanepar",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+              "data_publicacao": "2026-12-24T18:10:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-buracos-rua-vasco-da-gama",
@@ -1336,7 +1410,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-natal-continua-2026-12-25",
+              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+              "data_publicacao": "2026-12-25T13:04:36-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -3786,22 +3879,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 67 registros coletados, o tema dominante no ranking é Obras e viário (19 de 50 itens do ranking), e Londrina concentra o maior volume (46 registros). A percepção predominante é crítico (79.1% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (20 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 3 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 68 registros coletados, o tema dominante no ranking é Obras e viário (19 de 51 itens do ranking), e Londrina concentra o maior volume (47 registros). A percepção predominante é crítico (79.4% dos registros), com 34 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (21 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 7 com resposta ou atendimento registrado, 3 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 38
+        "percentual_ranking": 37.3
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 46
+        "contagem": 47
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 33,
+      "urgencias_altas_abertas": 34,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 20
+        "contagem": 21
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -3809,6 +3902,51 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-falta-agua-natal-continua-2026-12-25",
+      "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+      "resumo": "Post de 25/12 relata que moradores de diversos bairros de Londrina continuavam sem abastecimento no dia de Natal, após a falta de água da véspera, e cobra da Sanepar quais bairros estão afetados e quando a água volta. Segundo o post, a nota da Sanepar de 24/12 cita capacidade máxima e queda de pressão pelo calor, sem listar bairros nem previsão de normalização; os bairros afetados não foram confirmados na fonte.",
+      "data_publicacao": "2026-12-25T13:04:36-03:00",
+      "data_fato": "2026-12-25",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+      "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta de água / abastecimento",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "20 curtidas e 2 comentários na leitura da coleta",
+      "palavras_chave": [
+        "falta de água",
+        "Sanepar",
+        "abastecimento",
+        "Natal",
+        "#londrina",
+        "#sanepar",
+        "#faltadagua",
+        "#natal",
+        "#maicondenis"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "temlondrina.com.br",
+          "titulo": "Moradores de Londrina enfrentam falta de água em pleno Natal",
+          "canal": "noticias",
+          "data": "2026-12-25",
+          "url": "https://temlondrina.com.br/cidade/moradores-de-londrina-enfrentam-falta-de-agua-em-pleno-natal/"
+        }
+      ]
+    },
     {
       "id": "londrina-buracos-rua-vasco-da-gama",
       "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
