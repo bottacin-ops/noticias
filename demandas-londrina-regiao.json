@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-24T21:50:16.753Z",
+  "gerado_em": "2026-12-25T09:50:16.358Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 63,
-  "total_ranking": 47,
+  "total": 66,
+  "total_ranking": 49,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 63,
+      "total": 66,
       "favoravel": {
         "contagem": 1,
-        "percentual": 1.6
+        "percentual": 1.5
       },
       "neutro": {
-        "contagem": 12,
-        "percentual": 19
+        "contagem": 13,
+        "percentual": 19.7
       },
       "critico": {
-        "contagem": 50,
-        "percentual": 79.4
+        "contagem": 52,
+        "percentual": 78.8
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,73 +130,73 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 18,
-        "percentual_ranking": 38.3
+        "percentual_ranking": 36.7
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 14.9
+        "percentual_ranking": 14.3
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 5,
-        "percentual_ranking": 10.6
+        "contagem": 6,
+        "percentual_ranking": 12.2
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 10.6
+        "percentual_ranking": 10.2
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
-        "contagem": 4,
-        "percentual_ranking": 8.5
+        "contagem": 5,
+        "percentual_ranking": 10.2
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 4.3
+        "percentual_ranking": 4.1
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 4.3
+        "percentual_ranking": 4.1
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 2.1
+        "percentual_ranking": 2
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 2.1
+        "percentual_ranking": 2
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 1,
-        "percentual_ranking": 2.1
+        "percentual_ranking": 2
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 2.1
+        "percentual_ranking": 2
       }
     ],
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 18
+        "contagem": 19
       },
       {
         "fonte": "taroba.com.br",
@@ -215,11 +215,11 @@
         "contagem": 4
       },
       {
-        "fonte": "gazetadoparana.com.br",
-        "contagem": 3
+        "fonte": "portalverdade.com.br",
+        "contagem": 4
       },
       {
-        "fonte": "portalverdade.com.br",
+        "fonte": "gazetadoparana.com.br",
         "contagem": 3
       },
       {
@@ -281,20 +281,24 @@
       {
         "fonte": "Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)",
         "contagem": 1
+      },
+      {
+        "fonte": "sanepar.com.br",
+        "contagem": 1
       }
     ],
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 27
+        "contagem": 28
       },
       {
         "canal": "instagram",
-        "contagem": 19
+        "contagem": 20
       },
       {
         "canal": "site_oficial",
-        "contagem": 10
+        "contagem": 11
       },
       {
         "canal": "facebook",
@@ -308,7 +312,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 42
+        "contagem": 45
       },
       {
         "cidade": "Ibiporã",
@@ -337,6 +341,10 @@
         "contagem": 7
       },
       {
+        "termo": "sanepar",
+        "contagem": 6
+      },
+      {
         "termo": "asfalto",
         "contagem": 5
       },
@@ -349,15 +357,15 @@
         "contagem": 5
       },
       {
+        "termo": "falta de água",
+        "contagem": 4
+      },
+      {
         "termo": "paralisação",
         "contagem": 4
       },
       {
         "termo": "repasse",
-        "contagem": 4
-      },
-      {
-        "termo": "sanepar",
         "contagem": 4
       },
       {
@@ -370,10 +378,6 @@
       },
       {
         "termo": "alagamento",
-        "contagem": 3
-      },
-      {
-        "termo": "falta de água",
         "contagem": 3
       },
       {
@@ -421,6 +425,10 @@
         "contagem": 2
       },
       {
+        "termo": "greve",
+        "contagem": 2
+      },
+      {
         "termo": "iluminação",
         "contagem": 2
       },
@@ -449,6 +457,10 @@
         "contagem": 2
       },
       {
+        "termo": "santa casa",
+        "contagem": 2
+      },
+      {
         "termo": "segurança",
         "contagem": 2
       },
@@ -467,6 +479,18 @@
       {
         "termo": "vazamento",
         "contagem": 2
+      },
+      {
+        "termo": "zona norte",
+        "contagem": 2
+      },
+      {
+        "termo": "zona sul",
+        "contagem": 2
+      },
+      {
+        "termo": "13º",
+        "contagem": 1
       },
       {
         "termo": "acessibilidade",
@@ -517,6 +541,10 @@
         "contagem": 1
       },
       {
+        "termo": "assembleia",
+        "contagem": 1
+      },
+      {
         "termo": "aterro",
         "contagem": 1
       },
@@ -526,6 +554,10 @@
       },
       {
         "termo": "atraso",
+        "contagem": 1
+      },
+      {
+        "termo": "atraso de salários",
         "contagem": 1
       },
       {
@@ -578,6 +610,10 @@
       },
       {
         "termo": "cambé",
+        "contagem": 1
+      },
+      {
+        "termo": "caminhões-pipa",
         "contagem": 1
       },
       {
@@ -693,10 +729,6 @@
         "contagem": 1
       },
       {
-        "termo": "greve",
-        "contagem": 1
-      },
-      {
         "termo": "horário especial",
         "contagem": 1
       },
@@ -758,6 +790,14 @@
       },
       {
         "termo": "luminária apagada",
+        "contagem": 1
+      },
+      {
+        "termo": "manobra emergencial",
+        "contagem": 1
+      },
+      {
+        "termo": "manobras operacionais",
         "contagem": 1
       },
       {
@@ -833,6 +873,10 @@
         "contagem": 1
       },
       {
+        "termo": "onda de calor",
+        "contagem": 1
+      },
+      {
         "termo": "pavimentação",
         "contagem": 1
       },
@@ -882,6 +926,10 @@
       },
       {
         "termo": "praça escura",
+        "contagem": 1
+      },
+      {
+        "termo": "pressão da rede",
         "contagem": 1
       },
       {
@@ -985,10 +1033,6 @@
         "contagem": 1
       },
       {
-        "termo": "santa casa",
-        "contagem": 1
-      },
-      {
         "termo": "santos dumont",
         "contagem": 1
       },
@@ -1045,6 +1089,10 @@
         "contagem": 1
       },
       {
+        "termo": "véspera de natal",
+        "contagem": 1
+      },
+      {
         "termo": "via",
         "contagem": 1
       },
@@ -1057,21 +1105,17 @@
         "contagem": 1
       },
       {
-        "termo": "zona norte",
-        "contagem": 1
-      },
-      {
         "termo": "zona rural",
-        "contagem": 1
-      },
-      {
-        "termo": "zona sul",
         "contagem": 1
       }
     ],
     "perfis_destaque": [
       {
         "autor": "Duarte News (@duarte_news)",
+        "contagem": 2
+      },
+      {
+        "autor": "Maicon Denis (@maicondenis.oficial)",
         "contagem": 2
       },
       {
@@ -1127,10 +1171,6 @@
         "contagem": 1
       },
       {
-        "autor": "Maicon Denis (@maicondenis.oficial)",
-        "contagem": 1
-      },
-      {
         "autor": "Mariadelourdes Beraldo (@beraldomariadelourdes)",
         "contagem": 1
       },
@@ -1151,6 +1191,10 @@
         "contagem": 1
       },
       {
+        "autor": "Redação Portal Verdade",
+        "contagem": 1
+      },
+      {
         "autor": "Repórter do Direito do Consumidor Paulo",
         "contagem": 1
       },
@@ -1160,6 +1204,10 @@
       },
       {
         "autor": "RTV Cidades (@rtvcidades)",
+        "contagem": 1
+      },
+      {
+        "autor": "Sanepar",
         "contagem": 1
       },
       {
@@ -1174,17 +1222,60 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 47,
+        "demandas_ranking": 49,
         "resolvidas": 1,
         "cobranca_ativa": 5,
-        "com_resposta": 5,
+        "com_resposta": 6,
         "somente_indicacao": 2,
-        "sem_resposta_registrada": 34,
-        "respostas_oficiais": 4,
+        "sem_resposta_registrada": 35,
+        "respostas_oficiais": 5,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 9
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+            "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+            "data_publicacao": "2026-12-24T18:10:28-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Maicon Denis (@maicondenis.oficial)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+            "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+              "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "site_oficial",
+              "fonte": "sanepar.com.br",
+              "autor": "Sanepar",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-buraco-rua-omar-mazei-nova-olinda",
@@ -1206,6 +1297,48 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
+            "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
+            "data_publicacao": "2026-12-24",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "saude",
+            "canal": "noticias",
+            "fonte": "portalverdade.com.br",
+            "autor": "Redação Portal Verdade",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
+            "cluster_id": "saude-londrina-santa-casa-pagamentos"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-santa-casa-paralisacao-pagamento",
+              "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -1358,7 +1491,26 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
+              "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Redação Portal Verdade",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -2713,7 +2865,7 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 13,
+      "total": 14,
       "itens": [
         {
           "id": "londrina-repasse-entidades-idosos-regularizado",
@@ -2730,6 +2882,22 @@
           "tipo_sinal": "resposta_oficial",
           "status": "resolvido",
           "url": "https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/"
+        },
+        {
+          "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+          "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+          "data_publicacao": "2026-12-24",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "canal": "site_oficial",
+          "fonte": "sanepar.com.br",
+          "autor": "Sanepar",
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "em_atendimento",
+          "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana"
         },
         {
           "id": "londrina-conveniadas-assistencia-repasse-novembro",
@@ -2927,7 +3095,7 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 38,
+      "total": 39,
       "itens": [
         {
           "id": "londrina-falta-agua-recorrente-threads-2026-12-24",
@@ -2960,6 +3128,22 @@
           "tipo_sinal": "demanda_cidada_direta",
           "status": "aberto",
           "url": "https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/"
+        },
+        {
+          "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
+          "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
+          "data_publicacao": "2026-12-24",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "canal": "noticias",
+          "fonte": "portalverdade.com.br",
+          "autor": "Redação Portal Verdade",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/"
         },
         {
           "id": "londrina-acil-cobra-transporte-coletivo",
@@ -3540,22 +3724,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 63 registros coletados, o tema dominante no ranking é Obras e viário (18 de 47 itens do ranking), e Londrina concentra o maior volume (42 registros). A percepção predominante é crítico (79.4% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (18 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 34 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 66 registros coletados, o tema dominante no ranking é Obras e viário (18 de 49 itens do ranking), e Londrina concentra o maior volume (45 registros). A percepção predominante é crítico (78.8% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (19 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 18,
-        "percentual_ranking": 38.3
+        "percentual_ranking": 36.7
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 42
+        "contagem": 45
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 31,
+      "urgencias_altas_abertas": 33,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 18
+        "contagem": 19
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -3563,6 +3747,76 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+      "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+      "resumo": "Moradores das zonas norte e sul de Londrina relataram falta de água na véspera de Natal (24/12), com calor de cerca de 36°C. Maicon Denis disse ter recebido muitas mensagens de moradores sem água e não ter encontrado aviso oficial da Prefeitura ou da Sanepar naquele momento. À noite, a vereadora Jessicão cobrou prefeito e diretores da Sanepar pelo restabelecimento imediato (2,5 mil curtidas e 140 comentários no Instagram), o vereador Sidnei Matias exibiu SMS da Sanepar das 20h08 avisando de manobra emergencial na rede com possível falta de água a partir das 16h59 de 24/12, e relatos em comentários citaram bairros como São Jorge, Jardim Alemanha, Residencial do Café, Vista Bela, Jardim Padovani, Maria Cecília e Jardim São Marcos. Sem confirmação de normalização até a coleta.",
+      "data_publicacao": "2026-12-24T18:10:28-03:00",
+      "data_fato": "2026-12-24",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Maicon Denis (@maicondenis.oficial)",
+      "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Zonas norte e sul; bairros citados em comentários incluem São Jorge, Vista Bela, Jardim Padovani e Maria Cecília",
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta de água / abastecimento Sanepar",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "70 curtidas no post principal; post relacionado da vereadora Jessicão com 2,5 mil curtidas e 140 comentários",
+      "palavras_chave": [
+        "falta de água",
+        "Sanepar",
+        "véspera de Natal",
+        "zona norte",
+        "zona sul",
+        "manobra emergencial"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "alta",
+      "status": "aberto",
+      "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "Instagram — Vereadora Jessicão (@vereadorajessicao)",
+          "titulo": "Cobrança pelo restabelecimento da água em bairros de Londrina na véspera de Natal",
+          "canal": "instagram",
+          "data": "2026-12-24T23:33:06-03:00",
+          "url": "https://www.instagram.com/reel/DhWtfnpBoiT/"
+        },
+        {
+          "nome": "Instagram — Sidnei Matias (@sidneimatiasvereador)",
+          "titulo": "SMS da Sanepar sobre manobra emergencial e possível falta de água em 24/12",
+          "canal": "instagram",
+          "data": "2026-12-24T20:35:17-03:00",
+          "url": "https://www.instagram.com/reel/DhWZQQUxoun/"
+        },
+        {
+          "nome": "Instagram — @acidentesemlondrinaa",
+          "titulo": "Vários bairros da Zona Norte sem água na véspera de Natal",
+          "canal": "instagram",
+          "data": "2026-12-24T21:54:35-03:00",
+          "url": "https://www.instagram.com/reel/DhWiKgNK8r_/"
+        },
+        {
+          "nome": "Facebook — Tiago Moreira",
+          "titulo": "Crítica à falta de água na Zona Norte de Londrina na véspera de Natal",
+          "canal": "facebook",
+          "data": "2026-12-24T20:54:52-03:00",
+          "url": "https://www.facebook.com/moreira.tiago.1/posts/pfbid08iZeM9Cti4xdskXaEDAuFH2M9x58y3J2DETvHPJUL5Zcgq1hidtpLXtA9m8M3nJAl"
+        },
+        {
+          "nome": "Threads — @ahbassaco (já salvo)",
+          "titulo": "Moradora relata falta de água recorrente em Londrina",
+          "canal": "threads",
+          "data": "2026-12-24T17:46:21-03:00",
+          "url": "https://www.threads.com/@ahbassaco/post/DhWF_iamrIx"
+        }
+      ]
+    },
     {
       "id": "londrina-falta-agua-recorrente-threads-2026-12-24",
       "titulo": "Moradora relata falta de água recorrente em Londrina",
@@ -3655,6 +3909,72 @@
       "confianca": "media",
       "status": "aberto",
       "cluster_id": "viario-londrina-omar-mazei-nova-olinda",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+      "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+      "resumo": "Em comunicado de 24/12/2026, a Sanepar afirmou operar com capacidade máxima de produção em todo o Paraná, com consumo muito acima do esperado pela onda de calor, redução de pressão na rede e dificuldade de chegada da água a locais mais distantes. A companhia disse adotar manobras operacionais e enviar caminhões-pipa a áreas estratégicas e unidades prioritárias como postos de saúde e hospitais, orientando consumo racional. O comunicado é estadual e não confirma normalização do abastecimento nos bairros de Londrina sem água na véspera de Natal.",
+      "data_publicacao": "2026-12-24",
+      "data_fato": "2026-12-24",
+      "periodo": "principal",
+      "canal": "site_oficial",
+      "fonte": "sanepar.com.br",
+      "autor": "Sanepar",
+      "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Comunicado estadual aplicado ao episódio de falta de água em Londrina",
+      "categoria": "agua_esgoto",
+      "subcategoria": "resposta oficial Sanepar / abastecimento",
+      "urgencia": "alta",
+      "sentimento": "neutro",
+      "engajamento": null,
+      "palavras_chave": [
+        "Sanepar",
+        "onda de calor",
+        "manobras operacionais",
+        "caminhões-pipa",
+        "pressão da rede"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "alta",
+      "status": "em_atendimento",
+      "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
+      "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
+      "resumo": "Atualização do fato já salvo da paralisação por falta de pagamento na Santa Casa de Londrina: matéria do Portal Verdade datada de 24/12/2026 (sem horário visível) relata protesto de funcionários contra atraso de salários e do 13º e convocação de assembleia para segunda-feira (28) para discutir greve. Não foi localizada confirmação de pagamento ou resolução até a coleta.",
+      "data_publicacao": "2026-12-24",
+      "data_fato": "2026-12-24",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "portalverdade.com.br",
+      "autor": "Redação Portal Verdade",
+      "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Santa Casa de Londrina",
+      "categoria": "saude",
+      "subcategoria": "atraso salarial hospital / risco de greve",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "Santa Casa",
+        "atraso de salários",
+        "13º",
+        "assembleia",
+        "greve"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "saude-londrina-santa-casa-pagamentos",
       "incluir_no_ranking": true,
       "fontes_relacionadas": []
     },

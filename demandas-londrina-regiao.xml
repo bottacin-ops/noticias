@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-24T21:50:16.753Z" total="63" total_ranking="47">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-25T09:50:16.358Z" total="66" total_ranking="49">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -18,34 +18,34 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>63</total>
-      <favoravel contagem="1" percentual="1.6"/>
-      <neutro contagem="12" percentual="19"/>
-      <critico contagem="50" percentual="79.4"/>
+      <total>66</total>
+      <favoravel contagem="1" percentual="1.5"/>
+      <neutro contagem="13" percentual="19.7"/>
+      <critico contagem="52" percentual="78.8"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="18" percentual_ranking="38.3">Obras e viário</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="14.9">Transporte</tema>
-      <tema categoria="agua_esgoto" contagem="5" percentual_ranking="10.6">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10.6">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="4" percentual_ranking="8.5">Saúde</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="4.3">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.3">Serviços públicos</tema>
-      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2.1">Assistência social</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="2.1">Energia</tema>
-      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2.1">Esporte e lazer</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2.1">Meio ambiente</tema>
+      <tema categoria="obras_viario" contagem="18" percentual_ranking="36.7">Obras e viário</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="14.3">Transporte</tema>
+      <tema categoria="agua_esgoto" contagem="6" percentual_ranking="12.2">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="10.2">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="5" percentual_ranking="10.2">Saúde</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="4.1">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="4.1">Serviços públicos</tema>
+      <tema categoria="assistencia_social" contagem="1" percentual_ranking="2">Assistência social</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="2">Energia</tema>
+      <tema categoria="esporte_lazer" contagem="1" percentual_ranking="2">Esporte e lazer</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="2">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="18">Instagram</fonte>
+      <fonte contagem="19">Instagram</fonte>
       <fonte contagem="5">taroba.com.br</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">Facebook</fonte>
+      <fonte contagem="4">portalverdade.com.br</fonte>
       <fonte contagem="3">gazetadoparana.com.br</fonte>
-      <fonte contagem="3">portalverdade.com.br</fonte>
       <fonte contagem="3">Threads</fonte>
       <fonte contagem="2">bonde.com.br</fonte>
       <fonte contagem="2">folhadelondrina.com.br</fonte>
@@ -61,16 +61,17 @@
       <fonte contagem="1">portalblogdolago.com.br</fonte>
       <fonte contagem="1">portalrolandia.com.br</fonte>
       <fonte contagem="1">Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
+      <fonte contagem="1">sanepar.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="27">noticias</canal>
-      <canal contagem="19">instagram</canal>
-      <canal contagem="10">site_oficial</canal>
+      <canal contagem="28">noticias</canal>
+      <canal contagem="20">instagram</canal>
+      <canal contagem="11">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="42">Londrina</cidade>
+      <cidade contagem="45">Londrina</cidade>
       <cidade contagem="7">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Cambé</cidade>
@@ -79,16 +80,16 @@
     <hashtags_palavras_chave>
       <termo contagem="7">buraco</termo>
       <termo contagem="7">buracos</termo>
+      <termo contagem="6">sanepar</termo>
       <termo contagem="5">asfalto</termo>
       <termo contagem="5">drenagem</termo>
       <termo contagem="5">londrina</termo>
+      <termo contagem="4">falta de água</termo>
       <termo contagem="4">paralisação</termo>
       <termo contagem="4">repasse</termo>
-      <termo contagem="4">sanepar</termo>
       <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
       <termo contagem="3">alagamento</termo>
-      <termo contagem="3">falta de água</termo>
       <termo contagem="3">manutenção</termo>
       <termo contagem="3">ministério público</termo>
       <termo contagem="3">tapa-buraco</termo>
@@ -100,6 +101,7 @@
       <termo contagem="2">crateras</termo>
       <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
+      <termo contagem="2">greve</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">londrisul</termo>
@@ -107,11 +109,15 @@
       <termo contagem="2">pronto atendimento 18h</termo>
       <termo contagem="2">recesso</termo>
       <termo contagem="2">samae</termo>
+      <termo contagem="2">santa casa</termo>
       <termo contagem="2">segurança</termo>
       <termo contagem="2">superlotação</termo>
       <termo contagem="2">taxa de lixo</termo>
       <termo contagem="2">transporte escolar</termo>
       <termo contagem="2">vazamento</termo>
+      <termo contagem="2">zona norte</termo>
+      <termo contagem="2">zona sul</termo>
+      <termo contagem="1">13º</termo>
       <termo contagem="1">acessibilidade</termo>
       <termo contagem="1">acesso a bairros</termo>
       <termo contagem="1">acidente</termo>
@@ -124,9 +130,11 @@
       <termo contagem="1">antt</termo>
       <termo contagem="1">arapongas</termo>
       <termo contagem="1">asfaltamento</termo>
+      <termo contagem="1">assembleia</termo>
       <termo contagem="1">aterro</termo>
       <termo contagem="1">atolamento</termo>
       <termo contagem="1">atraso</termo>
+      <termo contagem="1">atraso de salários</termo>
       <termo contagem="1">atraso salarial</termo>
       <termo contagem="1">auditoria</termo>
       <termo contagem="1">avenida das torres</termo>
@@ -140,6 +148,7 @@
       <termo contagem="1">caic</termo>
       <termo contagem="1">calçada</termo>
       <termo contagem="1">cambé</termo>
+      <termo contagem="1">caminhões-pipa</termo>
       <termo contagem="1">campo de futebol</termo>
       <termo contagem="1">cascalho</termo>
       <termo contagem="1">cemitério</termo>
@@ -168,7 +177,6 @@
       <termo contagem="1">goteira</termo>
       <termo contagem="1">grama alta</termo>
       <termo contagem="1">granja</termo>
-      <termo contagem="1">greve</termo>
       <termo contagem="1">horário especial</termo>
       <termo contagem="1">idosos</termo>
       <termo contagem="1">indicações</termo>
@@ -185,6 +193,8 @@
       <termo contagem="1">lixo</termo>
       <termo contagem="1">loris sahyun</termo>
       <termo contagem="1">luminária apagada</termo>
+      <termo contagem="1">manobra emergencial</termo>
+      <termo contagem="1">manobras operacionais</termo>
       <termo contagem="1">manutenção urbana</termo>
       <termo contagem="1">manutencao viaria</termo>
       <termo contagem="1">manutenção viária</termo>
@@ -203,6 +213,7 @@
       <termo contagem="1">natal</termo>
       <termo contagem="1">neurocirurgia</termo>
       <termo contagem="1">nova olinda</termo>
+      <termo contagem="1">onda de calor</termo>
       <termo contagem="1">pavimentação</termo>
       <termo contagem="1">pedestres</termo>
       <termo contagem="1">pev</termo>
@@ -216,6 +227,7 @@
       <termo contagem="1">posto portelão</termo>
       <termo contagem="1">praça</termo>
       <termo contagem="1">praça escura</termo>
+      <termo contagem="1">pressão da rede</termo>
       <termo contagem="1">procon</termo>
       <termo contagem="1">progov</termo>
       <termo contagem="1">prvias</termo>
@@ -241,7 +253,6 @@
       <termo contagem="1">rua quebrada</termo>
       <termo contagem="1">rua sovia</termo>
       <termo contagem="1">ruas deterioradas</termo>
-      <termo contagem="1">santa casa</termo>
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde</termo>
       <termo contagem="1">segurança viária</termo>
@@ -256,15 +267,15 @@
       <termo contagem="1">urgência</termo>
       <termo contagem="1">varrição</termo>
       <termo contagem="1">vereadores</termo>
+      <termo contagem="1">véspera de natal</termo>
       <termo contagem="1">via</termo>
       <termo contagem="1">vigilância sanitária</termo>
       <termo contagem="1">vila romana</termo>
-      <termo contagem="1">zona norte</termo>
       <termo contagem="1">zona rural</termo>
-      <termo contagem="1">zona sul</termo>
     </hashtags_palavras_chave>
     <perfis_destaque>
       <perfil contagem="2">Duarte News (@duarte_news)</perfil>
+      <perfil contagem="2">Maicon Denis (@maicondenis.oficial)</perfil>
       <perfil contagem="1">@jovem_magnata011</perfil>
       <perfil contagem="1">@marcfilh</perfil>
       <perfil contagem="1">Adriana Adami (@adrikadr)</perfil>
@@ -278,23 +289,32 @@
       <perfil contagem="1">Felipe Macedo/Macedão TV (@emacedao)</perfil>
       <perfil contagem="1">Janete (@janete_em_londrina)</perfil>
       <perfil contagem="1">José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes</perfil>
-      <perfil contagem="1">Maicon Denis (@maicondenis.oficial)</perfil>
       <perfil contagem="1">Mariadelourdes Beraldo (@beraldomariadelourdes)</perfil>
       <perfil contagem="1">Modo Chef (@mariano_modochef)</perfil>
       <perfil contagem="1">News Londrina | Maurão (@newslondrinaoficial)</perfil>
       <perfil contagem="1">Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</perfil>
       <perfil contagem="1">Rafael Couto Piza</perfil>
+      <perfil contagem="1">Redação Portal Verdade</perfil>
       <perfil contagem="1">Repórter do Direito do Consumidor Paulo</perfil>
       <perfil contagem="1">Roberto Fu (@robertofu_oficial)</perfil>
       <perfil contagem="1">RTV Cidades (@rtvcidades)</perfil>
+      <perfil contagem="1">Sanepar</perfil>
       <perfil contagem="1">Shop do Berna</perfil>
       <perfil contagem="1">Vander De Silvio Martins (@vanderdesilviomartins)</perfil>
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="47" resolvidas="1" cobranca_ativa="5" com_resposta="5" somente_indicacao="2" sem_resposta_registrada="34" respostas_oficiais="4" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
+      <resumo demandas_ranking="49" resolvidas="1" cobranca_ativa="5" com_resposta="6" somente_indicacao="2" sem_resposta_registrada="35" respostas_oficiais="5" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-falta-agua-vespera-natal-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Falta de água em vários bairros de Londrina na véspera de Natal</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhWIlPCR39I/</url></demanda>
+        <resposta id="londrina-sanepar-medidas-onda-calor-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>sanepar.com.br</fonte><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></resposta>
+      </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-buraco-rua-omar-mazei-nova-olinda" cluster_id="viario-londrina-omar-mazei-nova-olinda" status="aberto"><titulo>Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></demanda>
+        <mesmo_fato id="londrina-santa-casa-paralisacao-pagamento" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5</url></mesmo_fato>
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></demanda>
@@ -312,6 +332,7 @@
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-santa-casa-paralisacao-pagamento" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5</url></demanda>
+        <mesmo_fato id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></mesmo_fato>
       </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
@@ -459,9 +480,10 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <gestao_oficial total="13">
+    <gestao_oficial total="14">
       <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
       <registro id="londrina-repasse-entidades-idosos-regularizado"><titulo>Prefeitura de Londrina regulariza repasses a entidades que atendem idosos</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>favoravel</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resolvido</status><url>https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/</url></registro>
+      <registro id="londrina-sanepar-medidas-onda-calor-2026-12-24"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>site_oficial</canal><fonte>sanepar.com.br</fonte><autor>Sanepar</autor><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></registro>
       <registro id="londrina-conveniadas-assistencia-repasse-novembro"><titulo>Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso</titulo><data_publicacao>2026-12-23T20:31:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resolvido</status><url>https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso</url></registro>
       <registro id="rolandia-avenida-selmi-reparos"><titulo>Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento</titulo><data_publicacao>2026-12-17</data_publicacao><cidade>Rolândia</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalrolandia.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://portalrolandia.com.br/prefeitura-de-rolandia-realiza-reparos-emergenciais-na-avenida-selmi-enquanto-licitacao-para-obra-definitiva-esta-em-andamento/</url></registro>
       <registro id="ibipora-indicacoes-drenagem-educacao"><titulo>Câmara de Ibiporã aprova 12 indicações com demandas de drenagem, educação e mobilidade</titulo><data_publicacao>2026-12-14</data_publicacao><cidade>Ibiporã</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>cmibipora.pr.gov.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cmibipora.pr.gov.br/imprensa/noticias/0/1/2026/3341</url></registro>
@@ -475,10 +497,11 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="38">
+    <cobrancas_populacao total="39">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
       <registro id="londrina-falta-agua-recorrente-threads-2026-12-24"><titulo>Moradora relata falta de água recorrente em Londrina</titulo><data_publicacao>2026-12-24T17:46:21-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>threads</canal><fonte>Threads</fonte><autor>Áquilla (@ahbassaco)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url></registro>
       <registro id="londrina-buraco-rua-omar-mazei-nova-olinda"><titulo>Moradores do Nova Olinda pedem segurança por buraco na Rua Omar Mazei</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>News Londrina | Maurão (@newslondrinaoficial)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/newslondrinaoficial/reel/DhVzCzIORM5/</url></registro>
+      <registro id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor>Redação Portal Verdade</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></registro>
       <registro id="londrina-acil-cobra-transporte-coletivo"><titulo>ACIL cobra solução urgente para o transporte coletivo de Londrina</titulo><data_publicacao>2026-12-23T09:22:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina</url></registro>
       <registro id="londrina-buraco-joao-paz-rudolf-keilhold"><titulo>Buraco em rua recém-recapeada gera revolta no Conjunto João Paz, em Londrina</titulo><data_publicacao>2026-12-23</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/buraco-em-rua-recem-recapeada-gera-revolta-no-conjunto-joao-paz-em-londrina/</url></registro>
       <registro id="cambe-terceirizadas-atraso-salarios"><titulo>Funcionárias terceirizadas de Cambé denunciam atrasos salariais e cobram providências</titulo><data_publicacao>2026-12-23</data_publicacao><cidade>Cambé</cidade><categoria>servicos_publicos</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/funcionarias-terceirizadas-de-cambe-denunciam-atrasos-salariais-e-cobram-providencias/</url></registro>
@@ -517,17 +540,57 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 63 registros coletados, o tema dominante no ranking é Obras e viário (18 de 47 itens do ranking), e Londrina concentra o maior volume (42 registros). A percepção predominante é crítico (79.4% dos registros), com 31 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (18 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 5 com resposta ou atendimento registrado, 2 só com indicação de vereador e 34 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 66 registros coletados, o tema dominante no ranking é Obras e viário (18 de 49 itens do ranking), e Londrina concentra o maior volume (45 registros). A percepção predominante é crítico (78.8% dos registros), com 33 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (19 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 6 com resposta ou atendimento registrado, 2 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="18">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="42">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="45">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>31</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="18">Instagram</fonte_maior_repercussao>
+      <urgencias_altas_abertas>33</urgencias_altas_abertas>
+      <fonte_maior_repercussao contagem="19">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-falta-agua-vespera-natal-2026-12-24</id>
+    <titulo>Falta de água em vários bairros de Londrina na véspera de Natal</titulo>
+    <resumo>Moradores das zonas norte e sul de Londrina relataram falta de água na véspera de Natal (24/12), com calor de cerca de 36°C. Maicon Denis disse ter recebido muitas mensagens de moradores sem água e não ter encontrado aviso oficial da Prefeitura ou da Sanepar naquele momento. À noite, a vereadora Jessicão cobrou prefeito e diretores da Sanepar pelo restabelecimento imediato (2,5 mil curtidas e 140 comentários no Instagram), o vereador Sidnei Matias exibiu SMS da Sanepar das 20h08 avisando de manobra emergencial na rede com possível falta de água a partir das 16h59 de 24/12, e relatos em comentários citaram bairros como São Jorge, Jardim Alemanha, Residencial do Café, Vista Bela, Jardim Padovani, Maria Cecília e Jardim São Marcos. Sem confirmação de normalização até a coleta.</resumo>
+    <data_publicacao>2026-12-24T18:10:28-03:00</data_publicacao>
+    <data_fato>2026-12-24</data_fato>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Maicon Denis (@maicondenis.oficial)</autor>
+    <url>https://www.instagram.com/reel/DhWIlPCR39I/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Zonas norte e sul; bairros citados em comentários incluem São Jorge, Vista Bela, Jardim Padovani e Maria Cecília</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta de água / abastecimento Sanepar</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>70 curtidas no post principal; post relacionado da vereadora Jessicão com 2,5 mil curtidas e 140 comentários</engajamento>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-londrina-falta-vespera-natal-2026-12-24</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>Sanepar</palavra>
+      <palavra>véspera de Natal</palavra>
+      <palavra>zona norte</palavra>
+      <palavra>zona sul</palavra>
+      <palavra>manobra emergencial</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>Instagram — Vereadora Jessicão (@vereadorajessicao)</nome><canal>instagram</canal><data>2026-12-24T23:33:06-03:00</data><url>https://www.instagram.com/reel/DhWtfnpBoiT/</url></fonte_relacionada>
+      <fonte_relacionada><nome>Instagram — Sidnei Matias (@sidneimatiasvereador)</nome><canal>instagram</canal><data>2026-12-24T20:35:17-03:00</data><url>https://www.instagram.com/reel/DhWZQQUxoun/</url></fonte_relacionada>
+      <fonte_relacionada><nome>Instagram — @acidentesemlondrinaa</nome><canal>instagram</canal><data>2026-12-24T21:54:35-03:00</data><url>https://www.instagram.com/reel/DhWiKgNK8r_/</url></fonte_relacionada>
+      <fonte_relacionada><nome>Facebook — Tiago Moreira</nome><canal>facebook</canal><data>2026-12-24T20:54:52-03:00</data><url>https://www.facebook.com/moreira.tiago.1/posts/pfbid08iZeM9Cti4xdskXaEDAuFH2M9x58y3J2DETvHPJUL5Zcgq1hidtpLXtA9m8M3nJAl</url></fonte_relacionada>
+      <fonte_relacionada><nome>Threads — @ahbassaco (já salvo)</nome><canal>threads</canal><data>2026-12-24T17:46:21-03:00</data><url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-falta-agua-recorrente-threads-2026-12-24</id>
     <titulo>Moradora relata falta de água recorrente em Londrina</titulo>
@@ -624,6 +687,76 @@
       <palavra>Nova Olinda</palavra>
       <palavra>Rua Omar Mazei</palavra>
       <palavra>segurança viária</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-sanepar-medidas-onda-calor-2026-12-24</id>
+    <titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo>
+    <resumo>Em comunicado de 24/12/2026, a Sanepar afirmou operar com capacidade máxima de produção em todo o Paraná, com consumo muito acima do esperado pela onda de calor, redução de pressão na rede e dificuldade de chegada da água a locais mais distantes. A companhia disse adotar manobras operacionais e enviar caminhões-pipa a áreas estratégicas e unidades prioritárias como postos de saúde e hospitais, orientando consumo racional. O comunicado é estadual e não confirma normalização do abastecimento nos bairros de Londrina sem água na véspera de Natal.</resumo>
+    <data_publicacao>2026-12-24</data_publicacao>
+    <data_fato>2026-12-24</data_fato>
+    <periodo>principal</periodo>
+    <canal>site_oficial</canal>
+    <fonte>sanepar.com.br</fonte>
+    <autor>Sanepar</autor>
+    <url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Comunicado estadual aplicado ao episódio de falta de água em Londrina</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>resposta oficial Sanepar / abastecimento</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>agua-londrina-falta-vespera-natal-2026-12-24</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Sanepar</palavra>
+      <palavra>onda de calor</palavra>
+      <palavra>manobras operacionais</palavra>
+      <palavra>caminhões-pipa</palavra>
+      <palavra>pressão da rede</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-santa-casa-protesto-assembleia-greve-2026-12-24</id>
+    <titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo>
+    <resumo>Atualização do fato já salvo da paralisação por falta de pagamento na Santa Casa de Londrina: matéria do Portal Verdade datada de 24/12/2026 (sem horário visível) relata protesto de funcionários contra atraso de salários e do 13º e convocação de assembleia para segunda-feira (28) para discutir greve. Não foi localizada confirmação de pagamento ou resolução até a coleta.</resumo>
+    <data_publicacao>2026-12-24</data_publicacao>
+    <data_fato>2026-12-24</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalverdade.com.br</fonte>
+    <autor>Redação Portal Verdade</autor>
+    <url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Santa Casa de Londrina</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>atraso salarial hospital / risco de greve</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-londrina-santa-casa-pagamentos</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Santa Casa</palavra>
+      <palavra>atraso de salários</palavra>
+      <palavra>13º</palavra>
+      <palavra>assembleia</palavra>
+      <palavra>greve</palavra>
     </palavras_chave>
     <fontes_relacionadas>
 
