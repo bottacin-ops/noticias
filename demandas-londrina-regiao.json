@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-26T15:50:07.146Z",
+  "gerado_em": "2026-12-26T21:50:13.223Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 71,
-  "total_ranking": 54,
+  "total": 73,
+  "total_ranking": 56,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 71,
+      "total": 73,
       "favoravel": {
         "contagem": 1,
         "percentual": 1.4
       },
       "neutro": {
         "contagem": 13,
-        "percentual": 18.3
+        "percentual": 17.8
       },
       "critico": {
-        "contagem": 57,
-        "percentual": 80.3
+        "contagem": 59,
+        "percentual": 80.8
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,67 +130,67 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 35.2
+        "percentual_ranking": 33.9
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 10,
-        "percentual_ranking": 18.5
+        "contagem": 11,
+        "percentual_ranking": 19.6
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 13
+        "percentual_ranking": 12.5
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 9.3
+        "percentual_ranking": 8.9
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 9.3
+        "percentual_ranking": 8.9
+      },
+      {
+        "categoria": "esporte_lazer",
+        "rotulo": "Esporte e lazer",
+        "contagem": 2,
+        "percentual_ranking": 3.6
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 3.7
+        "percentual_ranking": 3.6
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 3.7
+        "percentual_ranking": 3.6
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 1.9
+        "percentual_ranking": 1.8
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 1.9
-      },
-      {
-        "categoria": "esporte_lazer",
-        "rotulo": "Esporte e lazer",
-        "contagem": 1,
-        "percentual_ranking": 1.9
+        "percentual_ranking": 1.8
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 1.9
+        "percentual_ranking": 1.8
       }
     ],
     "fontes": [
@@ -223,6 +223,10 @@
         "contagem": 4
       },
       {
+        "fonte": "pacocacomcebola.com.br",
+        "contagem": 3
+      },
+      {
         "fonte": "Threads",
         "contagem": 3
       },
@@ -235,10 +239,6 @@
         "contagem": 2
       },
       {
-        "fonte": "pacocacomcebola.com.br",
-        "contagem": 2
-      },
-      {
         "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
         "contagem": 2
       },
@@ -248,6 +248,10 @@
       },
       {
         "fonte": "cmibipora.pr.gov.br",
+        "contagem": 1
+      },
+      {
+        "fonte": "estacaosul.com.br",
         "contagem": 1
       },
       {
@@ -290,7 +294,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 29
+        "contagem": 31
       },
       {
         "canal": "instagram",
@@ -312,11 +316,11 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 50
+        "contagem": 51
       },
       {
         "cidade": "Ibiporã",
-        "contagem": 7
+        "contagem": 8
       },
       {
         "cidade": "Arapongas",
@@ -337,15 +341,15 @@
         "contagem": 12
       },
       {
-        "termo": "buracos",
-        "contagem": 8
+        "termo": "londrina",
+        "contagem": 10
       },
       {
         "termo": "falta de água",
-        "contagem": 8
+        "contagem": 9
       },
       {
-        "termo": "londrina",
+        "termo": "buracos",
         "contagem": 8
       },
       {
@@ -354,7 +358,7 @@
       },
       {
         "termo": "natal",
-        "contagem": 6
+        "contagem": 7
       },
       {
         "termo": "asfalto",
@@ -363,6 +367,10 @@
       {
         "termo": "drenagem",
         "contagem": 5
+      },
+      {
+        "termo": "abastecimento",
+        "contagem": 4
       },
       {
         "termo": "paralisação",
@@ -381,10 +389,6 @@
         "contagem": 4
       },
       {
-        "termo": "abastecimento",
-        "contagem": 3
-      },
-      {
         "termo": "alagamento",
         "contagem": 3
       },
@@ -394,6 +398,10 @@
       },
       {
         "termo": "ministério público",
+        "contagem": 3
+      },
+      {
+        "termo": "samae",
         "contagem": 3
       },
       {
@@ -470,10 +478,6 @@
       },
       {
         "termo": "recesso",
-        "contagem": 2
-      },
-      {
-        "termo": "samae",
         "contagem": 2
       },
       {
@@ -709,6 +713,10 @@
         "contagem": 1
       },
       {
+        "termo": "esporte",
+        "contagem": 1
+      },
+      {
         "termo": "estrada do limoeiro",
         "contagem": 1
       },
@@ -722,6 +730,10 @@
       },
       {
         "termo": "fechamento",
+        "contagem": 1
+      },
+      {
+        "termo": "feipe",
         "contagem": 1
       },
       {
@@ -750,6 +762,14 @@
       },
       {
         "termo": "hu",
+        "contagem": 1
+      },
+      {
+        "termo": "ibipora",
+        "contagem": 1
+      },
+      {
+        "termo": "ibiporã",
         "contagem": 1
       },
       {
@@ -866,6 +886,10 @@
       },
       {
         "termo": "mobilidade urbana",
+        "contagem": 1
+      },
+      {
+        "termo": "modalidades esportivas",
         "contagem": 1
       },
       {
@@ -994,6 +1018,10 @@
       },
       {
         "termo": "recurso",
+        "contagem": 1
+      },
+      {
+        "termo": "recursos",
         "contagem": 1
       },
       {
@@ -1282,17 +1310,82 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 54,
+        "demandas_ranking": 56,
         "resolvidas": 1,
         "cobranca_ativa": 5,
         "com_resposta": 10,
         "somente_indicacao": 3,
-        "sem_resposta_registrada": 35,
+        "sem_resposta_registrada": 37,
         "respostas_oficiais": 5,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-modalidades-feipe-natal-sem-recursos-2026-12-26",
+            "titulo": "Modalidades esportivas de Londrina, com projetos pelo FEIPE, passaram o Natal à mingua",
+            "data_publicacao": "2026-12-26T13:34:00-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "esporte_lazer",
+            "canal": "noticias",
+            "fonte": "pacocacomcebola.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://www.pacocacomcebola.com.br/londrina/modalidades-esportivas-de-londrina-com-projetos-pelo-feipe-passaram-o-natal-a-mingua/",
+            "cluster_id": "esporte-londrina-feipe-recursos"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
+            "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
+            "data_publicacao": "2026-12-26T12:35:39-03:00",
+            "cidade": "Ibiporã",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "noticias",
+            "fonte": "estacaosul.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
+            "cluster_id": "agua-ibipora-samae-abastecimento"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
+              "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
+              "data_publicacao": "2026-12-23T20:50:51-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
@@ -2001,7 +2094,26 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
+              "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
+              "data_publicacao": "2026-12-26T12:35:39-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "estacaosul.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -4411,19 +4523,19 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 71 registros coletados, o tema dominante no ranking é Obras e viário (19 de 54 itens do ranking), e Londrina concentra o maior volume (50 registros). A percepção predominante é crítico (80.3% dos registros), com 37 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 35 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 73 registros coletados, o tema dominante no ranking é Obras e viário (19 de 56 itens do ranking), e Londrina concentra o maior volume (51 registros). A percepção predominante é crítico (80.8% dos registros), com 38 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 37 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 35.2
+        "percentual_ranking": 33.9
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 50
+        "contagem": 51
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 37,
+      "urgencias_altas_abertas": 38,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
         "contagem": 23
@@ -4434,6 +4546,82 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-modalidades-feipe-natal-sem-recursos-2026-12-26",
+      "titulo": "Modalidades esportivas de Londrina, com projetos pelo FEIPE, passaram o Natal à mingua",
+      "resumo": "Matéria do Paçoca com Cebola publicada em 26/12/2026 às 13h34 relata que modalidades esportivas de Londrina com projetos pelo Fundo Especial de Incentivo a Projetos Esportivos (FEIPE) passaram o Natal sem recursos ('à mingua'), configurando demanda de financiamento público ao esporte local. Detalhes além do título e do trecho visível não foram confirmados nesta coleta.",
+      "data_publicacao": "2026-12-26T13:34:00-03:00",
+      "data_fato": "2026-12-25",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "pacocacomcebola.com.br",
+      "autor": null,
+      "url": "https://www.pacocacomcebola.com.br/londrina/modalidades-esportivas-de-londrina-com-projetos-pelo-feipe-passaram-o-natal-a-mingua/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "esporte_lazer",
+      "subcategoria": "financiamento público ao esporte (FEIPE)",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "Londrina",
+        "FEIPE",
+        "esporte",
+        "modalidades esportivas",
+        "recursos",
+        "#londrina"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "esporte-londrina-feipe-recursos",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
+      "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
+      "resumo": "Matéria publicada em 26/12/2026 às 12h35 relata que, em Ibiporã, a água vai e volta nas torneiras, com oscilações no fornecimento há cerca de 15 dias, afetando famílias no Natal. O Samae de Ibiporã afirmou que o calor elevou a demanda a quase 1,5 milhão de litros por hora, contra capacidade de produção de 900 mil litros por hora, e garantiu que na noite de sexta-feira (25) todos os bairros estavam abastecidos. Como os relatos de oscilação seguem na matéria, o fato permanece aberto no mesmo cluster da interrupção do Samae já salva.",
+      "data_publicacao": "2026-12-26T12:35:39-03:00",
+      "data_fato": "2026-12-25",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "estacaosul.com.br",
+      "autor": null,
+      "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
+      "cidade": "Ibiporã",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta de água / oscilação de abastecimento",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "Ibiporã",
+        "Samae",
+        "falta de água",
+        "abastecimento",
+        "Natal",
+        "#ibipora"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "agua-ibipora-samae-abastecimento",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "radiowebparanaensederiubonitopr.suamidia.net",
+          "titulo": "Em meio a recordes de calor e festas de fim de ano, milhares de paranaenses ficam sem água por dias",
+          "canal": "noticias",
+          "data": "2026-12-26",
+          "url": "https://radiowebparanaensederiubonitopr.suamidia.net/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias"
+        }
+      ]
+    },
     {
       "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
       "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
