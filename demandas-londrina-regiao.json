@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-27T09:50:09.251Z",
+  "gerado_em": "2026-12-27T15:50:15.829Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 74,
-  "total_ranking": 57,
+  "total": 79,
+  "total_ranking": 59,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 74,
+      "total": 79,
       "favoravel": {
-        "contagem": 1,
-        "percentual": 1.4
+        "contagem": 2,
+        "percentual": 2.5
       },
       "neutro": {
-        "contagem": 13,
-        "percentual": 17.6
+        "contagem": 15,
+        "percentual": 19
       },
       "critico": {
-        "contagem": 60,
-        "percentual": 81.1
+        "contagem": 62,
+        "percentual": 78.5
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,73 +130,73 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 33.3
+        "percentual_ranking": 32.2
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 12,
-        "percentual_ranking": 21.1
+        "contagem": 13,
+        "percentual_ranking": 22
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 12.3
+        "percentual_ranking": 11.9
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
-        "contagem": 5,
-        "percentual_ranking": 8.8
+        "contagem": 6,
+        "percentual_ranking": 10.2
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 8.8
+        "percentual_ranking": 8.5
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 3.5
+        "percentual_ranking": 3.4
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 3.5
+        "percentual_ranking": 3.4
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 3.5
+        "percentual_ranking": 3.4
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 1.8
+        "percentual_ranking": 1.7
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 1.8
+        "percentual_ranking": 1.7
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 1.8
+        "percentual_ranking": 1.7
       }
     ],
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 23
+        "contagem": 24
       },
       {
         "fonte": "taroba.com.br",
@@ -215,7 +215,15 @@
         "contagem": 4
       },
       {
+        "fonte": "folhadelondrina.com.br",
+        "contagem": 4
+      },
+      {
         "fonte": "gazetadoparana.com.br",
+        "contagem": 4
+      },
+      {
+        "fonte": "pacocacomcebola.com.br",
         "contagem": 4
       },
       {
@@ -223,7 +231,7 @@
         "contagem": 4
       },
       {
-        "fonte": "pacocacomcebola.com.br",
+        "fonte": "bonde.com.br",
         "contagem": 3
       },
       {
@@ -233,14 +241,6 @@
       {
         "fonte": "tudoibipora.com.br",
         "contagem": 3
-      },
-      {
-        "fonte": "bonde.com.br",
-        "contagem": 2
-      },
-      {
-        "fonte": "folhadelondrina.com.br",
-        "contagem": 2
       },
       {
         "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
@@ -294,11 +294,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 32
+        "contagem": 36
       },
       {
         "canal": "instagram",
-        "contagem": 24
+        "contagem": 25
       },
       {
         "canal": "site_oficial",
@@ -316,7 +316,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 51
+        "contagem": 56
       },
       {
         "cidade": "Ibiporã",
@@ -338,15 +338,15 @@
     "hashtags_palavras_chave": [
       {
         "termo": "sanepar",
-        "contagem": 12
+        "contagem": 14
       },
       {
         "termo": "falta de água",
-        "contagem": 10
+        "contagem": 11
       },
       {
         "termo": "londrina",
-        "contagem": 10
+        "contagem": 11
       },
       {
         "termo": "buracos",
@@ -373,6 +373,10 @@
         "contagem": 4
       },
       {
+        "termo": "alagamento",
+        "contagem": 4
+      },
+      {
         "termo": "paralisação",
         "contagem": 4
       },
@@ -393,11 +397,11 @@
         "contagem": 4
       },
       {
-        "termo": "alagamento",
+        "termo": "copel",
         "contagem": 3
       },
       {
-        "termo": "copel",
+        "termo": "maicondenis",
         "contagem": 3
       },
       {
@@ -410,6 +414,10 @@
       },
       {
         "termo": "tapa-buraco",
+        "contagem": 3
+      },
+      {
+        "termo": "taxa de lixo",
         "contagem": 3
       },
       {
@@ -469,10 +477,6 @@
         "contagem": 2
       },
       {
-        "termo": "maicondenis",
-        "contagem": 2
-      },
-      {
         "termo": "ônibus",
         "contagem": 2
       },
@@ -497,11 +501,11 @@
         "contagem": 2
       },
       {
-        "termo": "taxa de lixo",
+        "termo": "transporte escolar",
         "contagem": 2
       },
       {
-        "termo": "transporte escolar",
+        "termo": "vereadores",
         "contagem": 2
       },
       {
@@ -545,6 +549,10 @@
         "contagem": 1
       },
       {
+        "termo": "alerta de temporal",
+        "contagem": 1
+      },
+      {
         "termo": "ana eliza iii",
         "contagem": 1
       },
@@ -566,6 +574,10 @@
       },
       {
         "termo": "assembleia",
+        "contagem": 1
+      },
+      {
+        "termo": "atendimento a mulheres",
         "contagem": 1
       },
       {
@@ -630,6 +642,10 @@
       },
       {
         "termo": "calçada",
+        "contagem": 1
+      },
+      {
+        "termo": "câmara de londrina",
         "contagem": 1
       },
       {
@@ -733,6 +749,10 @@
         "contagem": 1
       },
       {
+        "termo": "faltadeagua",
+        "contagem": 1
+      },
+      {
         "termo": "fechamento",
         "contagem": 1
       },
@@ -742,6 +762,10 @@
       },
       {
         "termo": "fila",
+        "contagem": 1
+      },
+      {
+        "termo": "fiscalizacao",
         "contagem": 1
       },
       {
@@ -758,6 +782,10 @@
       },
       {
         "termo": "grama alta",
+        "contagem": 1
+      },
+      {
+        "termo": "granizo",
         "contagem": 1
       },
       {
@@ -793,6 +821,10 @@
         "contagem": 1
       },
       {
+        "termo": "inmet",
+        "contagem": 1
+      },
+      {
         "termo": "iptu",
         "contagem": 1
       },
@@ -814,6 +846,10 @@
       },
       {
         "termo": "justiça fiscal",
+        "contagem": 1
+      },
+      {
+        "termo": "lago igapó",
         "contagem": 1
       },
       {
@@ -925,6 +961,14 @@
         "contagem": 1
       },
       {
+        "termo": "mulher brasileira",
+        "contagem": 1
+      },
+      {
+        "termo": "mulher paranaense",
+        "contagem": 1
+      },
+      {
         "termo": "neurocirurgia",
         "contagem": 1
       },
@@ -993,6 +1037,10 @@
         "contagem": 1
       },
       {
+        "termo": "prefeitura de londrina",
+        "contagem": 1
+      },
+      {
         "termo": "pressão da rede",
         "contagem": 1
       },
@@ -1002,6 +1050,10 @@
       },
       {
         "termo": "progov",
+        "contagem": 1
+      },
+      {
+        "termo": "proibição de nadar",
         "contagem": 1
       },
       {
@@ -1157,10 +1209,6 @@
         "contagem": 1
       },
       {
-        "termo": "vereadores",
-        "contagem": 1
-      },
-      {
         "termo": "véspera de natal",
         "contagem": 1
       },
@@ -1192,6 +1240,10 @@
       },
       {
         "autor": "Maicon Denis (@maicondenis.oficial)",
+        "contagem": 2
+      },
+      {
+        "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
         "contagem": 2
       },
       {
@@ -1255,10 +1307,6 @@
         "contagem": 1
       },
       {
-        "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
-        "contagem": 1
-      },
-      {
         "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
         "contagem": 1
       },
@@ -1318,17 +1366,248 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 57,
+        "demandas_ranking": 59,
         "resolvidas": 1,
-        "cobranca_ativa": 5,
-        "com_resposta": 10,
+        "cobranca_ativa": 6,
+        "com_resposta": 11,
         "somente_indicacao": 3,
         "sem_resposta_registrada": 38,
-        "respostas_oficiais": 5,
+        "respostas_oficiais": 6,
         "indicacoes": 9,
-        "respostas_sem_demanda_correspondente": 8
+        "respostas_sem_demanda_correspondente": 9
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+            "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+            "data_publicacao": "2026-12-27T10:29:56-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+            "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+              "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "site_oficial",
+              "fonte": "sanepar.com.br",
+              "autor": "Sanepar",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
+              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
+              "data_publicacao": "2026-12-26T09:31:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
+              "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
+              "data_publicacao": "2026-12-26T08:59:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": "Repórter Gazeta do Paraná",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://gazetadoparana.com.br/publico/ratinho-junior-precisa-explicar-por-que-paranaenses-ainda-ficam-sem-agua-e-luz-apos-quase-oito-anos",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-natal-cobranca-maicon-2026-12-25",
+              "titulo": "Falta d'água em pleno Natal em Londrina: perfil cobra da Sanepar bairros afetados e previsão de normalização",
+              "data_publicacao": "2026-12-25T19:51:11-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhY42k8RHpj/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-natal-continua-2026-12-25",
+              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+              "data_publicacao": "2026-12-25T13:04:36-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+              "data_publicacao": "2026-12-24T18:10:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+            "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+            "data_publicacao": "2026-12-27T10:09:00-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "noticias",
+            "fonte": "pacocacomcebola.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+            "cluster_id": "limpeza-londrina-taxa-lixo"
+          },
+          "desfecho": "cobranca_ativa",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-coleta-lixo",
+              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "newclique.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resolvido",
+              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
+        },
         {
           "demanda": {
             "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
@@ -1514,6 +1793,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
               "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
               "data_publicacao": "2026-12-26T08:59:00-03:00",
@@ -1629,6 +1926,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
               "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
@@ -1746,6 +2061,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
               "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
               "data_publicacao": "2026-12-26T09:31:28-03:00",
@@ -1861,6 +2194,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
               "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
@@ -2020,6 +2371,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
               "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
@@ -2391,6 +2760,24 @@
           "respostas": [],
           "mesmo_fato": [
             {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-coleta-lixo",
               "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
               "data_publicacao": "2026-12-18",
@@ -2410,6 +2797,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
               "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
@@ -2625,6 +3030,24 @@
           "respostas": [],
           "mesmo_fato": [
             {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
               "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
               "data_publicacao": "2026-12-23",
@@ -2644,6 +3067,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
               "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
@@ -3565,6 +4006,23 @@
       ],
       "respostas_sem_demanda_correspondente": [
         {
+          "id": "londrina-unidades-mulher-paranaense-brasileira-2026-12-26",
+          "titulo": "Londrina vai receber unidades da Mulher Paranaense e Brasileira",
+          "data_publicacao": "2026-12-26",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "canal": "noticias",
+          "fonte": "folhadelondrina.com.br",
+          "autor": null,
+          "sentimento": "favoravel",
+          "urgencia": "media",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resposta_anunciada",
+          "url": "https://news.google.com/read/CBMivAFBVV95cUxQeFo4VnRTUlV1a1VYeTUzWE1GeGxHRlp6NE1JZm11LVVvdVhtVnRrdVE1WFJhYjY4ZXd3a0hMUlJXYUNBWlJjVFB3bkVPd2hsbWlpOGFLM0hQN0l6MVpXdkdjMWVTQk1PMWVpcmhyaldFWEIwamtCNnZtcTlMXzZoQ2NTMElyQW80S0U3Y2NCakp4TFB6VS14eE53UXNOc2gtUkV1TjFkSnF3ekQtZmQzUng0ZHVneE1hWTFESQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+          "cluster_id": "assistencia-londrina-unidades-mulher"
+        },
+        {
           "id": "londrina-conveniadas-assistencia-repasse-novembro",
           "titulo": "Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso",
           "data_publicacao": "2026-12-23T20:31:00-03:00",
@@ -3704,8 +4162,24 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 14,
+      "total": 15,
       "itens": [
+        {
+          "id": "londrina-unidades-mulher-paranaense-brasileira-2026-12-26",
+          "titulo": "Londrina vai receber unidades da Mulher Paranaense e Brasileira",
+          "data_publicacao": "2026-12-26",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "canal": "noticias",
+          "fonte": "folhadelondrina.com.br",
+          "autor": null,
+          "sentimento": "favoravel",
+          "urgencia": "media",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resposta_anunciada",
+          "url": "https://news.google.com/read/CBMivAFBVV95cUxQeFo4VnRTUlV1a1VYeTUzWE1GeGxHRlp6NE1JZm11LVVvdVhtVnRrdVE1WFJhYjY4ZXd3a0hMUlJXYUNBWlJjVFB3bkVPd2hsbWlpOGFLM0hQN0l6MVpXdkdjMWVTQk1PMWVpcmhyaldFWEIwamtCNnZtcTlMXzZoQ2NTMElyQW80S0U3Y2NCakp4TFB6VS14eE53UXNOc2gtUkV1TjFkSnF3ekQtZmQzUng0ZHVneE1hWTFESQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        },
         {
           "id": "londrina-repasse-entidades-idosos-regularizado",
           "titulo": "Prefeitura de Londrina regulariza repasses a entidades que atendem idosos",
@@ -3934,8 +4408,40 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 43,
+      "total": 45,
       "itens": [
+        {
+          "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+          "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+          "data_publicacao": "2026-12-27T10:29:56-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/p/DhdCbOaxk9J/"
+        },
+        {
+          "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+          "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+          "data_publicacao": "2026-12-27T10:09:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "noticias",
+          "fonte": "pacocacomcebola.com.br",
+          "autor": null,
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/"
+        },
         {
           "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
           "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
@@ -4627,22 +5133,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 74 registros coletados, o tema dominante no ranking é Obras e viário (19 de 57 itens do ranking), e Londrina concentra o maior volume (51 registros). A percepção predominante é crítico (81.1% dos registros), com 39 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 79 registros coletados, o tema dominante no ranking é Obras e viário (19 de 59 itens do ranking), e Londrina concentra o maior volume (56 registros). A percepção predominante é crítico (78.5% dos registros), com 40 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (24 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 6 com cobrança ativa após resolução registrada (não resolvida(s)), 11 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 33.3
+        "percentual_ranking": 32.2
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 51
+        "contagem": 56
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 39,
+      "urgencias_altas_abertas": 40,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 23
+        "contagem": 24
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -4650,6 +5156,135 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+      "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+      "resumo": "Post de 27/12 de perfil de fiscalização e denúncias em Londrina mostra moradores junto a torneira pública seca e cartaz afirmando que falta água todos os dias, até no Natal, com hashtags de cobrança à Sanepar. Bairro não identificado no post; imagem em formato de arte de protesto, sem confirmação independente do local.",
+      "data_publicacao": "2026-12-27T10:29:56-03:00",
+      "data_fato": "2026-12-27",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+      "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta_de_agua",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "13 curtidas, 1 comentário",
+      "palavras_chave": [
+        "falta de água",
+        "Sanepar",
+        "#londrina",
+        "#fiscalizacao",
+        "#sanepar",
+        "#faltadeagua",
+        "#maicondenis"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+      "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+      "resumo": "Coluna de opinião do Paçoca com Cebola de 27/12 critica a atuação de vereadora no travamento do projeto ligado à taxa de coleta de lixo, mantendo a disputa em aberto após a rejeição do aumento e o recurso de vereadores já registrados. É comentário/cobrança posterior sobre o mesmo fato, não resposta oficial nem resolução.",
+      "data_publicacao": "2026-12-27T10:09:00-03:00",
+      "data_fato": "2026-12-27",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "pacocacomcebola.com.br",
+      "autor": null,
+      "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa_coleta_lixo",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "taxa de lixo",
+        "Câmara de Londrina",
+        "vereadores"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-alerta-temporais-granizo-2026-12-27",
+      "titulo": "Londrina e outras 288 cidades do Paraná estão sob alerta de temporais com granizo",
+      "resumo": "Bonde noticia em 27/12 alerta laranja de perigo do Inmet para temporais com granizo, chuva intensa e ventos de até 100 km/h em Londrina e outras 288 cidades do Paraná. Item de prevenção/contexto, sem demanda direta de morador.",
+      "data_publicacao": "2026-12-27T06:49:00-03:00",
+      "data_fato": "2026-12-27",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "bonde.com.br",
+      "autor": null,
+      "url": "https://www.bonde.com.br/bondenews/londrina-e-outras-288-cidades-do-parana-estao-sob-alerta-de-temporais-com-granizo",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "meio_ambiente",
+      "subcategoria": "alerta_temporal",
+      "urgencia": "media",
+      "sentimento": "neutro",
+      "engajamento": null,
+      "palavras_chave": [
+        "alerta de temporal",
+        "granizo",
+        "Inmet",
+        "alagamento"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "alta",
+      "status": "nao_informado",
+      "cluster_id": "ambiente-londrina-alerta-temporal-2026-12-27",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-lago-igapo-proibicao-nadar-2026-12-27",
+      "titulo": "Prefeitura reforça a proibição de nadar no Lago Igapó",
+      "resumo": "Manchete da Folha de Londrina vista no Google Notícias em 27/12 (cerca de 1 hora antes da coleta) informa que a Prefeitura reforçou a proibição de nadar no Lago Igapó. Resumo montado só com a manchete visível nessa via, sem detalhe além do exibido.",
+      "data_publicacao": "2026-12-27",
+      "data_fato": "2026-12-27",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "folhadelondrina.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMirwFBVV95cUxQa3dZc1JhNnJvS0VmX2x3bXQwYkJhTVp5N0p2bW1mWmFjY3p1bW1nWjVvQm9yQ3Z5dGZ6c0RzYk5kZ2x2bXJhZkJkS3p5bW1n?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Lago Igapó",
+      "categoria": "esporte_lazer",
+      "subcategoria": "seguranca_lazer_publico",
+      "urgencia": "media",
+      "sentimento": "neutro",
+      "engajamento": null,
+      "palavras_chave": [
+        "Lago Igapó",
+        "proibição de nadar",
+        "Prefeitura de Londrina"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "media",
+      "status": "nao_informado",
+      "cluster_id": "lazer-londrina-lago-igapo-nadar",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
     {
       "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
       "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
@@ -4826,6 +5461,37 @@
       "status": "aberto",
       "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
       "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-unidades-mulher-paranaense-brasileira-2026-12-26",
+      "titulo": "Londrina vai receber unidades da Mulher Paranaense e Brasileira",
+      "resumo": "Manchete da Folha de Londrina vista no Google Notícias, de 26/12 (dentro das 48h), anuncia que Londrina receberá unidades da Mulher Paranaense e da Mulher Brasileira, voltadas ao atendimento a mulheres. Resumo montado só com a manchete visível nessa via; anúncio não é serviço já em funcionamento.",
+      "data_publicacao": "2026-12-26",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "folhadelondrina.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMivAFBVV95cUxQeFo4VnRTUlV1a1VYeTUzWE1GeGxHRlp6NE1JZm11LVVvdVhtVnRrdVE1WFJhYjY4ZXd3a0hMUlJXYUNBWlJjVFB3bkVPd2hsbWlpOGFLM0hQN0l6MVpXdkdjMWVTQk1PMWVpcmhyaldFWEIwamtCNnZtcTlMXzZoQ2NTMElyQW80S0U3Y2NCakp4TFB6VS14eE53UXNOc2gtUkV1TjFkSnF3ekQtZmQzUng0ZHVneE1hWTFESQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "assistencia_social",
+      "subcategoria": "atendimento_mulheres",
+      "urgencia": "media",
+      "sentimento": "positivo",
+      "engajamento": null,
+      "palavras_chave": [
+        "Mulher Paranaense",
+        "Mulher Brasileira",
+        "atendimento a mulheres"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "resposta_anunciada",
+      "cluster_id": "assistencia-londrina-unidades-mulher",
+      "incluir_no_ranking": false,
       "fontes_relacionadas": []
     },
     {
