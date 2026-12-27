@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-26T21:50:13.223Z",
+  "gerado_em": "2026-12-27T09:50:09.251Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 73,
-  "total_ranking": 56,
+  "total": 74,
+  "total_ranking": 57,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 73,
+      "total": 74,
       "favoravel": {
         "contagem": 1,
         "percentual": 1.4
       },
       "neutro": {
         "contagem": 13,
-        "percentual": 17.8
+        "percentual": 17.6
       },
       "critico": {
-        "contagem": 59,
-        "percentual": 80.8
+        "contagem": 60,
+        "percentual": 81.1
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,49 +130,49 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 33.9
+        "percentual_ranking": 33.3
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 11,
-        "percentual_ranking": 19.6
+        "contagem": 12,
+        "percentual_ranking": 21.1
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 12.5
+        "percentual_ranking": 12.3
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 5,
-        "percentual_ranking": 8.9
+        "percentual_ranking": 8.8
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 8.9
+        "percentual_ranking": 8.8
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 3.6
+        "percentual_ranking": 3.5
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 3.6
+        "percentual_ranking": 3.5
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 3.6
+        "percentual_ranking": 3.5
       },
       {
         "categoria": "assistencia_social",
@@ -231,6 +231,10 @@
         "contagem": 3
       },
       {
+        "fonte": "tudoibipora.com.br",
+        "contagem": 3
+      },
+      {
         "fonte": "bonde.com.br",
         "contagem": 2
       },
@@ -240,10 +244,6 @@
       },
       {
         "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
-        "contagem": 2
-      },
-      {
-        "fonte": "tudoibipora.com.br",
         "contagem": 2
       },
       {
@@ -294,7 +294,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 31
+        "contagem": 32
       },
       {
         "canal": "instagram",
@@ -320,7 +320,7 @@
       },
       {
         "cidade": "Ibiporã",
-        "contagem": 8
+        "contagem": 9
       },
       {
         "cidade": "Arapongas",
@@ -341,12 +341,12 @@
         "contagem": 12
       },
       {
-        "termo": "londrina",
+        "termo": "falta de água",
         "contagem": 10
       },
       {
-        "termo": "falta de água",
-        "contagem": 9
+        "termo": "londrina",
+        "contagem": 10
       },
       {
         "termo": "buracos",
@@ -381,6 +381,10 @@
         "contagem": 4
       },
       {
+        "termo": "samae",
+        "contagem": 4
+      },
+      {
         "termo": "transporte coletivo",
         "contagem": 4
       },
@@ -393,15 +397,15 @@
         "contagem": 3
       },
       {
+        "termo": "copel",
+        "contagem": 3
+      },
+      {
         "termo": "manutenção",
         "contagem": 3
       },
       {
         "termo": "ministério público",
-        "contagem": 3
-      },
-      {
-        "termo": "samae",
         "contagem": 3
       },
       {
@@ -429,10 +433,6 @@
         "contagem": 2
       },
       {
-        "termo": "copel",
-        "contagem": 2
-      },
-      {
         "termo": "crateras",
         "contagem": 2
       },
@@ -450,6 +450,10 @@
       },
       {
         "termo": "greve",
+        "contagem": 2
+      },
+      {
+        "termo": "ibiporã",
         "contagem": 2
       },
       {
@@ -745,6 +749,10 @@
         "contagem": 1
       },
       {
+        "termo": "gerador",
+        "contagem": 1
+      },
+      {
         "termo": "goteira",
         "contagem": 1
       },
@@ -769,10 +777,6 @@
         "contagem": 1
       },
       {
-        "termo": "ibiporã",
-        "contagem": 1
-      },
-      {
         "termo": "idosos",
         "contagem": 1
       },
@@ -790,6 +794,10 @@
       },
       {
         "termo": "iptu",
+        "contagem": 1
+      },
+      {
+        "termo": "jacutinga",
         "contagem": 1
       },
       {
@@ -1310,17 +1318,77 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 56,
+        "demandas_ranking": 57,
         "resolvidas": 1,
         "cobranca_ativa": 5,
         "com_resposta": 10,
         "somente_indicacao": 3,
-        "sem_resposta_registrada": 37,
+        "sem_resposta_registrada": 38,
         "respostas_oficiais": 5,
         "indicacoes": 9,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
+            "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
+            "data_publicacao": "2026-12-26T20:12:36-03:00",
+            "cidade": "Ibiporã",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "noticias",
+            "fonte": "tudoibipora.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
+            "cluster_id": "agua-ibipora-samae-abastecimento"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
+              "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
+              "data_publicacao": "2026-12-26T12:35:39-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "estacaosul.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
+              "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
+              "data_publicacao": "2026-12-23T20:50:51-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-modalidades-feipe-natal-sem-recursos-2026-12-26",
@@ -1365,6 +1433,24 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
+              "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
+              "data_publicacao": "2026-12-26T20:12:36-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
               "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
@@ -2095,6 +2181,24 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
+              "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
+              "data_publicacao": "2026-12-26T20:12:36-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
               "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
@@ -4523,19 +4627,19 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 73 registros coletados, o tema dominante no ranking é Obras e viário (19 de 56 itens do ranking), e Londrina concentra o maior volume (51 registros). A percepção predominante é crítico (80.8% dos registros), com 38 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 37 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 74 registros coletados, o tema dominante no ranking é Obras e viário (19 de 57 itens do ranking), e Londrina concentra o maior volume (51 registros). A percepção predominante é crítico (81.1% dos registros), com 39 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 33.9
+        "percentual_ranking": 33.3
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
         "contagem": 51
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 38,
+      "urgencias_altas_abertas": 39,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
         "contagem": 23
@@ -4546,6 +4650,40 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
+      "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
+      "resumo": "Queda de energia na captação do Ribeirão Jacutinga voltou a comprometer o abastecimento em Ibiporã na tarde/noite de sábado (26/12). Aviso do Samae por volta das 19h30 informou que algumas regiões poderiam ter o fornecimento afetado temporariamente nas próximas horas, sem informar bairros nem horário de retorno, e pediu uso consciente. A matéria relata que o gerador prometido para a captação ainda não saiu do papel e que os problemas de abastecimento se repetiram ao longo da semana.",
+      "data_publicacao": "2026-12-26T20:12:36-03:00",
+      "data_fato": "2026-12-26",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "tudoibipora.com.br",
+      "autor": null,
+      "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
+      "cidade": "Ibiporã",
+      "bairro": null,
+      "local_detalhe": "Captação do Ribeirão Jacutinga",
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta de água / gerador na captação",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "falta de água",
+        "Samae",
+        "Ibiporã",
+        "gerador",
+        "Jacutinga",
+        "Copel"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "alta",
+      "status": "aberto",
+      "cluster_id": "agua-ibipora-samae-abastecimento",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-modalidades-feipe-natal-sem-recursos-2026-12-26",
       "titulo": "Modalidades esportivas de Londrina, com projetos pelo FEIPE, passaram o Natal à mingua",

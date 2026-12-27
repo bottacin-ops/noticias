@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-26T21:50:13.223Z" total="73" total_ranking="56">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-27T09:50:09.251Z" total="74" total_ranking="57">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -18,22 +18,22 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>73</total>
+      <total>74</total>
       <favoravel contagem="1" percentual="1.4"/>
-      <neutro contagem="13" percentual="17.8"/>
-      <critico contagem="59" percentual="80.8"/>
+      <neutro contagem="13" percentual="17.6"/>
+      <critico contagem="60" percentual="81.1"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="19" percentual_ranking="33.9">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="11" percentual_ranking="19.6">Água e esgoto</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="12.5">Transporte</tema>
-      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="8.9">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="5" percentual_ranking="8.9">Saúde</tema>
-      <tema categoria="esporte_lazer" contagem="2" percentual_ranking="3.6">Esporte e lazer</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="3.6">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="3.6">Serviços públicos</tema>
+      <tema categoria="obras_viario" contagem="19" percentual_ranking="33.3">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="12" percentual_ranking="21.1">Água e esgoto</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="12.3">Transporte</tema>
+      <tema categoria="limpeza_urbana" contagem="5" percentual_ranking="8.8">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="5" percentual_ranking="8.8">Saúde</tema>
+      <tema categoria="esporte_lazer" contagem="2" percentual_ranking="3.5">Esporte e lazer</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="3.5">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="3.5">Serviços públicos</tema>
       <tema categoria="assistencia_social" contagem="1" percentual_ranking="1.8">Assistência social</tema>
       <tema categoria="energia" contagem="1" percentual_ranking="1.8">Energia</tema>
       <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.8">Meio ambiente</tema>
@@ -48,10 +48,10 @@
       <fonte contagem="4">portalverdade.com.br</fonte>
       <fonte contagem="3">pacocacomcebola.com.br</fonte>
       <fonte contagem="3">Threads</fonte>
+      <fonte contagem="3">tudoibipora.com.br</fonte>
       <fonte contagem="2">bonde.com.br</fonte>
       <fonte contagem="2">folhadelondrina.com.br</fonte>
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
-      <fonte contagem="2">tudoibipora.com.br</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
       <fonte contagem="1">estacaosul.com.br</fonte>
       <fonte contagem="1">Instagram @jovem_magnata011</fonte>
@@ -65,7 +65,7 @@
       <fonte contagem="1">sanepar.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="31">noticias</canal>
+      <canal contagem="32">noticias</canal>
       <canal contagem="24">instagram</canal>
       <canal contagem="11">site_oficial</canal>
       <canal contagem="4">facebook</canal>
@@ -73,15 +73,15 @@
     </canais>
     <cidades>
       <cidade contagem="51">Londrina</cidade>
-      <cidade contagem="8">Ibiporã</cidade>
+      <cidade contagem="9">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Cambé</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
     <hashtags_palavras_chave>
       <termo contagem="12">sanepar</termo>
+      <termo contagem="10">falta de água</termo>
       <termo contagem="10">londrina</termo>
-      <termo contagem="9">falta de água</termo>
       <termo contagem="8">buracos</termo>
       <termo contagem="7">buraco</termo>
       <termo contagem="7">natal</termo>
@@ -90,24 +90,25 @@
       <termo contagem="4">abastecimento</termo>
       <termo contagem="4">paralisação</termo>
       <termo contagem="4">repasse</termo>
+      <termo contagem="4">samae</termo>
       <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
       <termo contagem="3">alagamento</termo>
+      <termo contagem="3">copel</termo>
       <termo contagem="3">manutenção</termo>
       <termo contagem="3">ministério público</termo>
-      <termo contagem="3">samae</termo>
       <termo contagem="3">tapa-buraco</termo>
       <termo contagem="3">vazamento</termo>
       <termo contagem="2">ana rosa</termo>
       <termo contagem="2">assistência social</termo>
       <termo contagem="2">câmara</termo>
       <termo contagem="2">cmtu</termo>
-      <termo contagem="2">copel</termo>
       <termo contagem="2">crateras</termo>
       <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
       <termo contagem="2">faltadagua</termo>
       <termo contagem="2">greve</termo>
+      <termo contagem="2">ibiporã</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">londrisul</termo>
@@ -181,18 +182,19 @@
       <termo contagem="1">feipe</termo>
       <termo contagem="1">fila</termo>
       <termo contagem="1">frota</termo>
+      <termo contagem="1">gerador</termo>
       <termo contagem="1">goteira</termo>
       <termo contagem="1">grama alta</termo>
       <termo contagem="1">granja</termo>
       <termo contagem="1">horário especial</termo>
       <termo contagem="1">hu</termo>
       <termo contagem="1">ibipora</termo>
-      <termo contagem="1">ibiporã</termo>
       <termo contagem="1">idosos</termo>
       <termo contagem="1">indicações</termo>
       <termo contagem="1">infiltração</termo>
       <termo contagem="1">inglaterra</termo>
       <termo contagem="1">iptu</termo>
+      <termo contagem="1">jacutinga</termo>
       <termo contagem="1">jamile dequech</termo>
       <termo contagem="1">jardim campos verdes</termo>
       <termo contagem="1">joão paz</termo>
@@ -326,12 +328,18 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="56" resolvidas="1" cobranca_ativa="5" com_resposta="10" somente_indicacao="3" sem_resposta_registrada="37" respostas_oficiais="5" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="57" resolvidas="1" cobranca_ativa="5" com_resposta="10" somente_indicacao="3" sem_resposta_registrada="38" respostas_oficiais="5" indicacoes="9" respostas_sem_demanda_correspondente="8"/>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></demanda>
+        <mesmo_fato id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></mesmo_fato>
+        <mesmo_fato id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></mesmo_fato>
+      </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-modalidades-feipe-natal-sem-recursos-2026-12-26" cluster_id="esporte-londrina-feipe-recursos" status="aberto"><titulo>Modalidades esportivas de Londrina, com projetos pelo FEIPE, passaram o Natal à mingua</titulo><cidade>Londrina</cidade><categoria>esporte_lazer</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/londrina/modalidades-esportivas-de-londrina-com-projetos-pelo-feipe-passaram-o-natal-a-mingua/</url></demanda>
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></demanda>
+        <mesmo_fato id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></mesmo_fato>
         <mesmo_fato id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></mesmo_fato>
       </par>
       <par desfecho="com_resposta">
@@ -387,6 +395,7 @@
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></demanda>
+        <mesmo_fato id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></mesmo_fato>
         <mesmo_fato id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></mesmo_fato>
       </par>
       <par desfecho="cobranca_ativa">
@@ -613,17 +622,53 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 73 registros coletados, o tema dominante no ranking é Obras e viário (19 de 56 itens do ranking), e Londrina concentra o maior volume (51 registros). A percepção predominante é crítico (80.8% dos registros), com 38 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 37 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 74 registros coletados, o tema dominante no ranking é Obras e viário (19 de 57 itens do ranking), e Londrina concentra o maior volume (51 registros). A percepção predominante é crítico (81.1% dos registros), com 39 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (23 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 5 com cobrança ativa após resolução registrada (não resolvida(s)), 10 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="19">Obras e viário</tema_dominante>
       <cidade_maior_registros contagem="51">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>38</urgencias_altas_abertas>
+      <urgencias_altas_abertas>39</urgencias_altas_abertas>
       <fonte_maior_repercussao contagem="23">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>ibipora-sem-gerador-falta-agua-2026-12-26</id>
+    <titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo>
+    <resumo>Queda de energia na captação do Ribeirão Jacutinga voltou a comprometer o abastecimento em Ibiporã na tarde/noite de sábado (26/12). Aviso do Samae por volta das 19h30 informou que algumas regiões poderiam ter o fornecimento afetado temporariamente nas próximas horas, sem informar bairros nem horário de retorno, e pediu uso consciente. A matéria relata que o gerador prometido para a captação ainda não saiu do papel e que os problemas de abastecimento se repetiram ao longo da semana.</resumo>
+    <data_publicacao>2026-12-26T20:12:36-03:00</data_publicacao>
+    <data_fato>2026-12-26</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>tudoibipora.com.br</fonte>
+    <autor/>
+    <url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe>Captação do Ribeirão Jacutinga</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta de água / gerador na captação</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>alta</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-ibipora-samae-abastecimento</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>Samae</palavra>
+      <palavra>Ibiporã</palavra>
+      <palavra>gerador</palavra>
+      <palavra>Jacutinga</palavra>
+      <palavra>Copel</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-modalidades-feipe-natal-sem-recursos-2026-12-26</id>
     <titulo>Modalidades esportivas de Londrina, com projetos pelo FEIPE, passaram o Natal à mingua</titulo>
