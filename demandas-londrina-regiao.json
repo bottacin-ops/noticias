@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-27T15:50:15.829Z",
+  "gerado_em": "2026-12-27T21:50:20.319Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 79,
-  "total_ranking": 59,
+  "total": 80,
+  "total_ranking": 60,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 79,
+      "total": 80,
       "favoravel": {
         "contagem": 2,
         "percentual": 2.5
       },
       "neutro": {
         "contagem": 15,
-        "percentual": 19
+        "percentual": 18.8
       },
       "critico": {
-        "contagem": 62,
-        "percentual": 78.5
+        "contagem": 63,
+        "percentual": 78.8
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,49 +130,49 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 32.2
+        "percentual_ranking": 31.7
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 13,
-        "percentual_ranking": 22
+        "contagem": 14,
+        "percentual_ranking": 23.3
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 11.9
+        "percentual_ranking": 11.7
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 6,
-        "percentual_ranking": 10.2
+        "percentual_ranking": 10
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 8.5
+        "percentual_ranking": 8.3
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 3.4
+        "percentual_ranking": 3.3
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 3.4
+        "percentual_ranking": 3.3
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 3.4
+        "percentual_ranking": 3.3
       },
       {
         "categoria": "assistencia_social",
@@ -196,7 +196,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 24
+        "contagem": 25
       },
       {
         "fonte": "taroba.com.br",
@@ -298,7 +298,7 @@
       },
       {
         "canal": "instagram",
-        "contagem": 25
+        "contagem": 26
       },
       {
         "canal": "site_oficial",
@@ -316,7 +316,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 56
+        "contagem": 57
       },
       {
         "cidade": "Ibiporã",
@@ -338,15 +338,15 @@
     "hashtags_palavras_chave": [
       {
         "termo": "sanepar",
-        "contagem": 14
+        "contagem": 16
       },
       {
         "termo": "falta de água",
-        "contagem": 11
+        "contagem": 12
       },
       {
         "termo": "londrina",
-        "contagem": 11
+        "contagem": 12
       },
       {
         "termo": "buracos",
@@ -377,6 +377,10 @@
         "contagem": 4
       },
       {
+        "termo": "maicondenis",
+        "contagem": 4
+      },
+      {
         "termo": "paralisação",
         "contagem": 4
       },
@@ -401,10 +405,6 @@
         "contagem": 3
       },
       {
-        "termo": "maicondenis",
-        "contagem": 3
-      },
-      {
         "termo": "manutenção",
         "contagem": 3
       },
@@ -422,6 +422,10 @@
       },
       {
         "termo": "vazamento",
+        "contagem": 3
+      },
+      {
+        "termo": "zona sul",
         "contagem": 3
       },
       {
@@ -454,6 +458,10 @@
       },
       {
         "termo": "faltadagua",
+        "contagem": 2
+      },
+      {
+        "termo": "faltadeagua",
         "contagem": 2
       },
       {
@@ -510,10 +518,6 @@
       },
       {
         "termo": "zona norte",
-        "contagem": 2
-      },
-      {
-        "termo": "zona sul",
         "contagem": 2
       },
       {
@@ -746,10 +750,6 @@
       },
       {
         "termo": "falta de pagamento",
-        "contagem": 1
-      },
-      {
-        "termo": "faltadeagua",
         "contagem": 1
       },
       {
@@ -1209,6 +1209,10 @@
         "contagem": 1
       },
       {
+        "termo": "vergonha",
+        "contagem": 1
+      },
+      {
         "termo": "véspera de natal",
         "contagem": 1
       },
@@ -1244,6 +1248,10 @@
       },
       {
         "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+        "contagem": 2
+      },
+      {
+        "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
         "contagem": 2
       },
       {
@@ -1307,10 +1315,6 @@
         "contagem": 1
       },
       {
-        "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
-        "contagem": 1
-      },
-      {
         "autor": "Mariadelourdes Beraldo (@beraldomariadelourdes)",
         "contagem": 1
       },
@@ -1366,10 +1370,10 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 59,
+        "demandas_ranking": 60,
         "resolvidas": 1,
         "cobranca_ativa": 6,
-        "com_resposta": 11,
+        "com_resposta": 12,
         "somente_indicacao": 3,
         "sem_resposta_registrada": 38,
         "respostas_oficiais": 6,
@@ -1377,6 +1381,158 @@
         "respostas_sem_demanda_correspondente": 9
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+            "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+            "data_publicacao": "2026-12-27T12:48:27-03:00",
+            "cidade": "Londrina",
+            "bairro": "Jardim São Lourenço",
+            "categoria": "agua_esgoto",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+            "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+              "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "site_oficial",
+              "fonte": "sanepar.com.br",
+              "autor": "Sanepar",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
+              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
+              "data_publicacao": "2026-12-26T09:31:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
+              "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
+              "data_publicacao": "2026-12-26T08:59:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": "Repórter Gazeta do Paraná",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://gazetadoparana.com.br/publico/ratinho-junior-precisa-explicar-por-que-paranaenses-ainda-ficam-sem-agua-e-luz-apos-quase-oito-anos",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-natal-cobranca-maicon-2026-12-25",
+              "titulo": "Falta d'água em pleno Natal em Londrina: perfil cobra da Sanepar bairros afetados e previsão de normalização",
+              "data_publicacao": "2026-12-25T19:51:11-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhY42k8RHpj/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-natal-continua-2026-12-25",
+              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+              "data_publicacao": "2026-12-25T13:04:36-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+              "data_publicacao": "2026-12-24T18:10:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
@@ -1418,6 +1574,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
               "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
@@ -1793,6 +1967,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
               "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
               "data_publicacao": "2026-12-27T10:29:56-03:00",
@@ -1926,6 +2118,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
               "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
@@ -2061,6 +2271,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
               "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
               "data_publicacao": "2026-12-27T10:29:56-03:00",
@@ -2194,6 +2422,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
               "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
@@ -2371,6 +2617,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
               "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
@@ -4408,8 +4672,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 45,
+      "total": 46,
       "itens": [
+        {
+          "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+          "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+          "data_publicacao": "2026-12-27T12:48:27-03:00",
+          "cidade": "Londrina",
+          "bairro": "Jardim São Lourenço",
+          "categoria": "agua_esgoto",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhdSC_Axqtf/"
+        },
         {
           "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
           "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
@@ -5133,22 +5413,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 79 registros coletados, o tema dominante no ranking é Obras e viário (19 de 59 itens do ranking), e Londrina concentra o maior volume (56 registros). A percepção predominante é crítico (78.5% dos registros), com 40 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (24 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 6 com cobrança ativa após resolução registrada (não resolvida(s)), 11 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 80 registros coletados, o tema dominante no ranking é Obras e viário (19 de 60 itens do ranking), e Londrina concentra o maior volume (57 registros). A percepção predominante é crítico (78.8% dos registros), com 41 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (25 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 6 com cobrança ativa após resolução registrada (não resolvida(s)), 12 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 19,
-        "percentual_ranking": 32.2
+        "percentual_ranking": 31.7
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 56
+        "contagem": 57
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 40,
+      "urgencias_altas_abertas": 41,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 24
+        "contagem": 25
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -5156,6 +5436,50 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+      "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+      "resumo": "Post de fiscalização em 27/12/2026 ouve moradores (Jardim São Lourenço/zona sul, segundo a descrição do vídeo) que relatam falta de água crônica, inclusive no Natal, e cobra providências da Sanepar; relatos de moradores recebidos pelo perfil, sem confirmação de normalização.",
+      "data_publicacao": "2026-12-27T12:48:27-03:00",
+      "data_fato": "2026-12-27",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+      "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+      "cidade": "Londrina",
+      "bairro": "Jardim São Lourenço",
+      "local_detalhe": "Zona sul de Londrina",
+      "categoria": "agua_esgoto",
+      "subcategoria": "falta de água",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "310 curtidas e 54 comentários na busca social (321/70 na leitura do post)",
+      "palavras_chave": [
+        "falta de água",
+        "Sanepar",
+        "zona sul",
+        "#londrina",
+        "#faltadeagua",
+        "#sanepar",
+        "#vergonha",
+        "#maicondenis"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "Facebook — Maicon Denis (mesmo vídeo)",
+          "titulo": "Moradores relatam falta de água em Londrina",
+          "canal": "facebook",
+          "data": "2026-12-27T12:48:29-03:00",
+          "url": "https://www.facebook.com/reel/1196088219561335/"
+        }
+      ]
+    },
     {
       "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
       "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
