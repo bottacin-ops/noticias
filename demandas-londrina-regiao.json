@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-28T15:50:14.339Z",
+  "gerado_em": "2026-12-28T21:50:26.279Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 91,
+  "total": 94,
   "total_ranking": 68,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 91,
+      "total": 94,
       "favoravel": {
         "contagem": 2,
-        "percentual": 2.2
+        "percentual": 2.1
       },
       "neutro": {
-        "contagem": 17,
-        "percentual": 18.7
+        "contagem": 20,
+        "percentual": 21.3
       },
       "critico": {
         "contagem": 72,
-        "percentual": 79.1
+        "percentual": 76.6
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -202,15 +202,15 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 31
+        "contagem": 32
+      },
+      {
+        "fonte": "portalverdade.com.br",
+        "contagem": 7
       },
       {
         "fonte": "taroba.com.br",
         "contagem": 7
-      },
-      {
-        "fonte": "portalverdade.com.br",
-        "contagem": 6
       },
       {
         "fonte": "folhadelondrina.com.br",
@@ -251,6 +251,10 @@
       {
         "fonte": "Portal Tudo Ibiporã (tudoibipora.com.br)",
         "contagem": 2
+      },
+      {
+        "fonte": "cambe.pr.gov.br",
+        "contagem": 1
       },
       {
         "fonte": "cmibipora.pr.gov.br",
@@ -300,15 +304,15 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 41
+        "contagem": 42
       },
       {
         "canal": "instagram",
-        "contagem": 32
+        "contagem": 33
       },
       {
         "canal": "site_oficial",
-        "contagem": 11
+        "contagem": 12
       },
       {
         "canal": "facebook",
@@ -322,18 +326,18 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 64
+        "contagem": 66
       },
       {
         "cidade": "Ibiporã",
         "contagem": 11
       },
       {
-        "cidade": "Arapongas",
-        "contagem": 6
+        "cidade": "Cambé",
+        "contagem": 7
       },
       {
-        "cidade": "Cambé",
+        "cidade": "Arapongas",
         "contagem": 6
       },
       {
@@ -379,6 +383,10 @@
         "contagem": 6
       },
       {
+        "termo": "cambé",
+        "contagem": 5
+      },
+      {
         "termo": "drenagem",
         "contagem": 5
       },
@@ -391,7 +399,7 @@
         "contagem": 4
       },
       {
-        "termo": "cambé",
+        "termo": "coleta de lixo",
         "contagem": 4
       },
       {
@@ -423,10 +431,6 @@
         "contagem": 4
       },
       {
-        "termo": "coleta de lixo",
-        "contagem": 3
-      },
-      {
         "termo": "copel",
         "contagem": 3
       },
@@ -435,11 +439,19 @@
         "contagem": 3
       },
       {
+        "termo": "greve",
+        "contagem": 3
+      },
+      {
         "termo": "ministério público",
         "contagem": 3
       },
       {
         "termo": "onda de calor",
+        "contagem": 3
+      },
+      {
+        "termo": "santa casa",
         "contagem": 3
       },
       {
@@ -456,6 +468,10 @@
       },
       {
         "termo": "ana rosa",
+        "contagem": 2
+      },
+      {
+        "termo": "assembleia",
         "contagem": 2
       },
       {
@@ -499,7 +515,7 @@
         "contagem": 2
       },
       {
-        "termo": "greve",
+        "termo": "fiscalização",
         "contagem": 2
       },
       {
@@ -540,10 +556,6 @@
       },
       {
         "termo": "recurso",
-        "contagem": 2
-      },
-      {
-        "termo": "santa casa",
         "contagem": 2
       },
       {
@@ -628,10 +640,6 @@
       },
       {
         "termo": "asfaltamento",
-        "contagem": 1
-      },
-      {
-        "termo": "assembleia",
         "contagem": 1
       },
       {
@@ -823,7 +831,7 @@
         "contagem": 1
       },
       {
-        "termo": "fiscalização",
+        "termo": "força-tarefa",
         "contagem": 1
       },
       {
@@ -848,6 +856,10 @@
       },
       {
         "termo": "granja",
+        "contagem": 1
+      },
+      {
+        "termo": "guarda municipal",
         "contagem": 1
       },
       {
@@ -928,6 +940,10 @@
       },
       {
         "termo": "lixo",
+        "contagem": 1
+      },
+      {
+        "termo": "lixo acumulado",
         "contagem": 1
       },
       {
@@ -1052,6 +1068,10 @@
       },
       {
         "termo": "pedestres",
+        "contagem": 1
+      },
+      {
+        "termo": "perturbação do sossego",
         "contagem": 1
       },
       {
@@ -1227,6 +1247,10 @@
         "contagem": 1
       },
       {
+        "termo": "salários atrasados",
+        "contagem": 1
+      },
+      {
         "termo": "santos dumont",
         "contagem": 1
       },
@@ -1327,6 +1351,10 @@
       {
         "autor": "Reproduções",
         "contagem": 2
+      },
+      {
+        "autor": "(@newslondrinaoficial)",
+        "contagem": 1
       },
       {
         "autor": "@jovem_magnata011",
@@ -1437,6 +1465,10 @@
         "contagem": 1
       },
       {
+        "autor": "Reproduções Portal Verdade",
+        "contagem": 1
+      },
+      {
         "autor": "Roberto Fu (@robertofu_oficial)",
         "contagem": 1
       },
@@ -1467,10 +1499,10 @@
         "demandas_ranking": 68,
         "resolvidas": 1,
         "cobranca_ativa": 7,
-        "com_resposta": 13,
-        "somente_indicacao": 4,
-        "sem_resposta_registrada": 43,
-        "respostas_oficiais": 6,
+        "com_resposta": 16,
+        "somente_indicacao": 3,
+        "sem_resposta_registrada": 41,
+        "respostas_oficiais": 8,
         "indicacoes": 10,
         "respostas_sem_demanda_correspondente": 9
       },
@@ -1493,7 +1525,7 @@
             "url": "https://www.instagram.com/reel/Dhfr2MEz0b5/",
             "cluster_id": "limpeza-cambe-coleta-atrasada-2026-12-28"
           },
-          "desfecho": "somente_indicacao",
+          "desfecho": "com_resposta",
           "respostas": [
             {
               "id": "cambe-coleta-lixo-vereador-gallego-2026-12-28",
@@ -1510,6 +1542,25 @@
               "tipo_sinal": "proxy_legislativo",
               "status": "aberto",
               "url": "https://www.instagram.com/reel/Dhfk66PuPgp/",
+              "cluster_id": "limpeza-cambe-coleta-atrasada-2026-12-28",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "cambe-forca-tarefa-coleta-lixo-2026-12-28",
+              "titulo": "Prefeitura de Cambé anuncia força-tarefa emergencial para normalizar a coleta de lixo em dois dias",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Cambé",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "site_oficial",
+              "fonte": "cambe.pr.gov.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.cambe.pr.gov.br/index.php/prefeitura-de-cambe-anuncia-forca-tarefa-emergencial-para-normalizar-a-coleta-de-lixo-em-dois-dias/",
               "cluster_id": "limpeza-cambe-coleta-atrasada-2026-12-28",
               "vinculo": "confirmado",
               "motivo": "mesmo fato (cluster da coleta)"
@@ -3704,8 +3755,28 @@
             "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
             "cluster_id": "saude-londrina-santa-casa-pagamentos"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-santa-casa-assembleia-transferida-2026-12-28",
+              "titulo": "Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Reproduções Portal Verdade",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-santa-casa-paralisacao-pagamento",
@@ -3949,8 +4020,28 @@
             "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
             "cluster_id": "saude-londrina-santa-casa-pagamentos"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-santa-casa-assembleia-transferida-2026-12-28",
+              "titulo": "Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Reproduções Portal Verdade",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
@@ -5469,7 +5560,7 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 16,
+      "total": 18,
       "itens": [
         {
           "id": "cambe-coleta-lixo-vereador-gallego-2026-12-28",
@@ -5486,6 +5577,38 @@
           "tipo_sinal": "proxy_legislativo",
           "status": "aberto",
           "url": "https://www.instagram.com/reel/Dhfk66PuPgp/"
+        },
+        {
+          "id": "cambe-forca-tarefa-coleta-lixo-2026-12-28",
+          "titulo": "Prefeitura de Cambé anuncia força-tarefa emergencial para normalizar a coleta de lixo em dois dias",
+          "data_publicacao": "2026-12-28",
+          "cidade": "Cambé",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "site_oficial",
+          "fonte": "cambe.pr.gov.br",
+          "autor": null,
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "em_atendimento",
+          "url": "https://www.cambe.pr.gov.br/index.php/prefeitura-de-cambe-anuncia-forca-tarefa-emergencial-para-normalizar-a-coleta-de-lixo-em-dois-dias/"
+        },
+        {
+          "id": "londrina-santa-casa-assembleia-transferida-2026-12-28",
+          "titulo": "Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários",
+          "data_publicacao": "2026-12-28",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "canal": "noticias",
+          "fonte": "portalverdade.com.br",
+          "autor": "Reproduções Portal Verdade",
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "em_atendimento",
+          "url": "https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/"
         },
         {
           "id": "londrina-unidades-mulher-paranaense-brasileira-2026-12-26",
@@ -6536,7 +6659,7 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 91 registros coletados, o tema dominante no ranking é Obras e viário (20 de 68 itens do ranking), e Londrina concentra o maior volume (64 registros). A percepção predominante é crítico (79.1% dos registros), com 46 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (31 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 7 com cobrança ativa após resolução registrada (não resolvida(s)), 13 com resposta ou atendimento registrado, 4 só com indicação de vereador e 43 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 94 registros coletados, o tema dominante no ranking é Obras e viário (20 de 68 itens do ranking), e Londrina concentra o maior volume (66 registros). A percepção predominante é crítico (76.6% dos registros), com 46 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 7 com cobrança ativa após resolução registrada (não resolvida(s)), 16 com resposta ou atendimento registrado, 3 só com indicação de vereador e 41 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
@@ -6545,13 +6668,13 @@
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 64
+        "contagem": 66
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 46,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 31
+        "contagem": 32
       },
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
@@ -6896,6 +7019,116 @@
       "status": "aberto",
       "cluster_id": "seguranca-londrina-desaparecido-36-anos-2026-12-28",
       "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "cambe-forca-tarefa-coleta-lixo-2026-12-28",
+      "titulo": "Prefeitura de Cambé anuncia força-tarefa emergencial para normalizar a coleta de lixo em dois dias",
+      "resumo": "Desfecho da demanda de coleta atrasada: a Prefeitura de Cambé anunciou nesta segunda-feira (28/12) plano emergencial, com decreto de mobilização de secretarias e da Comdec, para retirar o lixo domiciliar acumulado e normalizar a coleta em dois dias, atribuindo o acúmulo ao descumprimento contratual da empresa terceirizada, que será notificada e pode ser sancionada. Recolhimento de galhos e móveis fica temporariamente suspenso. Normalização ainda não confirmada.",
+      "data_publicacao": "2026-12-28",
+      "data_fato": "2026-12-28",
+      "periodo": "principal",
+      "canal": "site_oficial",
+      "fonte": "cambe.pr.gov.br",
+      "autor": null,
+      "url": "https://www.cambe.pr.gov.br/index.php/prefeitura-de-cambe-anuncia-forca-tarefa-emergencial-para-normalizar-a-coleta-de-lixo-em-dois-dias/",
+      "cidade": "Cambé",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta de lixo domiciliar",
+      "urgencia": "alta",
+      "sentimento": "resposta oficial em execução",
+      "engajamento": null,
+      "palavras_chave": [
+        "coleta de lixo",
+        "força-tarefa",
+        "Cambé",
+        "lixo acumulado"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "alta",
+      "status": "em_atendimento",
+      "cluster_id": "limpeza-cambe-coleta-atrasada-2026-12-28",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": [
+        {
+          "nome": "bonde.com.br",
+          "titulo": "Prefeitura de Cambé monta força-tarefa para retirar lixo acumulado nas ruas",
+          "canal": "noticias",
+          "data": "2026-12-28",
+          "url": "https://www.bonde.com.br/bondenews/parana/prefeitura-de-cambe-monta-forca-tarefa-para-retirar-lixo-acumulado-nas-ruas"
+        },
+        {
+          "nome": "tudoibipora.com.br",
+          "titulo": "Moradores de Cambé ficam quase uma semana sem coleta de lixo",
+          "canal": "noticias",
+          "data": "2026-12-28",
+          "url": "https://tudoibipora.com.br/moradores-de-cambe-ficam-quase-uma-semana-sem-coleta-de-lixo/"
+        }
+      ]
+    },
+    {
+      "id": "londrina-santa-casa-assembleia-transferida-2026-12-28",
+      "titulo": "Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários",
+      "resumo": "Desfecho parcial da cobrança dos funcionários da Santa Casa de Londrina: a assembleia marcada para segunda-feira (28/12) para votar possível greve foi transferida após pagamento parcial dos salários, com promessa de pagamento do restante. Matéria de 28/12 sem horário visível, reproduzida pelo Portal Verdade com fonte Tarobá; regularização completa não confirmada.",
+      "data_publicacao": "2026-12-28",
+      "data_fato": "2026-12-28",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "portalverdade.com.br",
+      "autor": "Reproduções Portal Verdade",
+      "url": "https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Santa Casa de Londrina",
+      "categoria": "saude",
+      "subcategoria": "pagamento de funcionários hospitalares",
+      "urgencia": "alta",
+      "sentimento": "alívio parcial, cobrança mantida",
+      "engajamento": null,
+      "palavras_chave": [
+        "Santa Casa",
+        "salários atrasados",
+        "assembleia",
+        "greve"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "saude-londrina-santa-casa-pagamentos",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-guarda-municipal-perturbacao-sossego-2026-12-28",
+      "titulo": "Guarda Municipal de Londrina intensifica fiscalização contra perturbação do sossego no fim de semana",
+      "resumo": "Post do perfil @newslondrinaoficial relata ação da Guarda Municipal de Londrina contra baderna e perturbação do sossego no fim de semana, com apreensão de equipamentos de som e recolhimento de veículos, conforme legenda visível. Sem hashtags visíveis na parte lida da legenda.",
+      "data_publicacao": "2026-12-28",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "(@newslondrinaoficial)",
+      "url": "https://www.instagram.com/newslondrinaoficial/reel/DhfH7h-u8J3/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "seguranca",
+      "subcategoria": "perturbação do sossego",
+      "urgencia": "media",
+      "sentimento": "fiscalização oficial",
+      "engajamento": null,
+      "palavras_chave": [
+        "perturbação do sossego",
+        "Guarda Municipal",
+        "fiscalização"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "seguranca-londrina-perturbacao-sossego-2026-12-28",
+      "incluir_no_ranking": false,
       "fontes_relacionadas": []
     },
     {
