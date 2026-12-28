@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-28T09:50:13.423Z" total="82" total_ranking="61">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-28T15:50:14.339Z" total="91" total_ranking="68">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -18,36 +18,37 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>82</total>
-      <favoravel contagem="2" percentual="2.4"/>
-      <neutro contagem="15" percentual="18.3"/>
-      <critico contagem="65" percentual="79.3"/>
+      <total>91</total>
+      <favoravel contagem="2" percentual="2.2"/>
+      <neutro contagem="17" percentual="18.7"/>
+      <critico contagem="72" percentual="79.1"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="19" percentual_ranking="31.1">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="15" percentual_ranking="24.6">Água e esgoto</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="11.5">Transporte</tema>
-      <tema categoria="limpeza_urbana" contagem="6" percentual_ranking="9.8">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="5" percentual_ranking="8.2">Saúde</tema>
-      <tema categoria="esporte_lazer" contagem="2" percentual_ranking="3.3">Esporte e lazer</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="3.3">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="3.3">Serviços públicos</tema>
-      <tema categoria="assistencia_social" contagem="1" percentual_ranking="1.6">Assistência social</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="1.6">Energia</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.6">Meio ambiente</tema>
+      <tema categoria="obras_viario" contagem="20" percentual_ranking="29.4">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="17" percentual_ranking="25">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="9" percentual_ranking="13.2">Limpeza urbana</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="10.3">Transporte</tema>
+      <tema categoria="saude" contagem="5" percentual_ranking="7.4">Saúde</tema>
+      <tema categoria="esporte_lazer" contagem="2" percentual_ranking="2.9">Esporte e lazer</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="2.9">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="2.9">Serviços públicos</tema>
+      <tema categoria="assistencia_social" contagem="1" percentual_ranking="1.5">Assistência social</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="1.5">Energia</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.5">Meio ambiente</tema>
+      <tema categoria="seguranca" contagem="1" percentual_ranking="1.5">Segurança</tema>
     </temas>
     <fontes>
-      <fonte contagem="27">Instagram</fonte>
-      <fonte contagem="5">taroba.com.br</fonte>
+      <fonte contagem="31">Instagram</fonte>
+      <fonte contagem="7">taroba.com.br</fonte>
+      <fonte contagem="6">portalverdade.com.br</fonte>
+      <fonte contagem="5">folhadelondrina.com.br</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">Facebook</fonte>
-      <fonte contagem="4">folhadelondrina.com.br</fonte>
       <fonte contagem="4">gazetadoparana.com.br</fonte>
       <fonte contagem="4">pacocacomcebola.com.br</fonte>
-      <fonte contagem="4">portalverdade.com.br</fonte>
       <fonte contagem="3">bonde.com.br</fonte>
       <fonte contagem="3">Threads</fonte>
       <fonte contagem="3">tudoibipora.com.br</fonte>
@@ -65,55 +66,61 @@
       <fonte contagem="1">sanepar.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="36">noticias</canal>
-      <canal contagem="28">instagram</canal>
+      <canal contagem="41">noticias</canal>
+      <canal contagem="32">instagram</canal>
       <canal contagem="11">site_oficial</canal>
       <canal contagem="4">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="59">Londrina</cidade>
-      <cidade contagem="9">Ibiporã</cidade>
+      <cidade contagem="64">Londrina</cidade>
+      <cidade contagem="11">Ibiporã</cidade>
       <cidade contagem="6">Arapongas</cidade>
-      <cidade contagem="4">Cambé</cidade>
+      <cidade contagem="6">Cambé</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
     <hashtags_palavras_chave>
+      <termo contagem="17">londrina</termo>
       <termo contagem="17">sanepar</termo>
-      <termo contagem="13">falta de água</termo>
-      <termo contagem="13">londrina</termo>
-      <termo contagem="9">buraco</termo>
+      <termo contagem="15">falta de água</termo>
+      <termo contagem="10">buraco</termo>
       <termo contagem="8">buracos</termo>
       <termo contagem="7">natal</termo>
-      <termo contagem="5">asfalto</termo>
+      <termo contagem="6">asfalto</termo>
+      <termo contagem="6">maicondenis</termo>
+      <termo contagem="6">samae</termo>
       <termo contagem="5">drenagem</termo>
-      <termo contagem="5">maicondenis</termo>
       <termo contagem="4">abastecimento</termo>
       <termo contagem="4">alagamento</termo>
+      <termo contagem="4">cambé</termo>
+      <termo contagem="4">ibiporã</termo>
       <termo contagem="4">manutenção</termo>
       <termo contagem="4">paralisação</termo>
       <termo contagem="4">repasse</termo>
-      <termo contagem="4">samae</termo>
+      <termo contagem="4">taxa de lixo</termo>
       <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
+      <termo contagem="3">coleta de lixo</termo>
       <termo contagem="3">copel</termo>
       <termo contagem="3">faltadeagua</termo>
       <termo contagem="3">ministério público</termo>
+      <termo contagem="3">onda de calor</termo>
       <termo contagem="3">tapa-buraco</termo>
-      <termo contagem="3">taxa de lixo</termo>
       <termo contagem="3">vazamento</termo>
       <termo contagem="3">zona sul</termo>
       <termo contagem="2">ana rosa</termo>
       <termo contagem="2">assistência social</termo>
       <termo contagem="2">câmara</termo>
+      <termo contagem="2">câmara de londrina</termo>
       <termo contagem="2">cmtu</termo>
       <termo contagem="2">crateras</termo>
       <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
       <termo contagem="2">esporte</termo>
       <termo contagem="2">faltadagua</termo>
+      <termo contagem="2">fiscalizacao</termo>
       <termo contagem="2">greve</termo>
-      <termo contagem="2">ibiporã</termo>
+      <termo contagem="2">ibipora</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">lago igapó</termo>
@@ -122,7 +129,9 @@
       <termo contagem="2">ônibus</termo>
       <termo contagem="2">pronto atendimento 18h</termo>
       <termo contagem="2">recesso</termo>
+      <termo contagem="2">recurso</termo>
       <termo contagem="2">santa casa</termo>
+      <termo contagem="2">saúde</termo>
       <termo contagem="2">segurança</termo>
       <termo contagem="2">superlotação</termo>
       <termo contagem="2">transporte escolar</termo>
@@ -132,6 +141,7 @@
       <termo contagem="1">acessibilidade</termo>
       <termo contagem="1">acesso a bairros</termo>
       <termo contagem="1">acidente</termo>
+      <termo contagem="1">acidentes</termo>
       <termo contagem="1">acil</termo>
       <termo contagem="1">acostamento</termo>
       <termo contagem="1">agepar</termo>
@@ -157,11 +167,11 @@
       <termo contagem="1">br-369</termo>
       <termo contagem="1">bueiro</termo>
       <termo contagem="1">bueiro entupido</termo>
+      <termo contagem="1">busca</termo>
       <termo contagem="1">cafezal</termo>
       <termo contagem="1">caic</termo>
       <termo contagem="1">calçada</termo>
-      <termo contagem="1">câmara de londrina</termo>
-      <termo contagem="1">cambé</termo>
+      <termo contagem="1">cambe</termo>
       <termo contagem="1">caminhões-pipa</termo>
       <termo contagem="1">campo de futebol</termo>
       <termo contagem="1">cascalho</termo>
@@ -172,11 +182,13 @@
       <termo contagem="1">chuva</termo>
       <termo contagem="1">cmei</termo>
       <termo contagem="1">coleta</termo>
-      <termo contagem="1">coleta de lixo</termo>
+      <termo contagem="1">coletadelixo</termo>
+      <termo contagem="1">coletores de lixo</termo>
       <termo contagem="1">contaminação</termo>
       <termo contagem="1">conveniadas</termo>
       <termo contagem="1">cratera</termo>
       <termo contagem="1">curva</termo>
+      <termo contagem="1">desaparecido</termo>
       <termo contagem="1">descarte irregular</termo>
       <termo contagem="1">distrito industrial</termo>
       <termo contagem="1">energia</termo>
@@ -188,7 +200,7 @@
       <termo contagem="1">fechamento</termo>
       <termo contagem="1">feipe</termo>
       <termo contagem="1">fila</termo>
-      <termo contagem="1">fiscalizacao</termo>
+      <termo contagem="1">fiscalização</termo>
       <termo contagem="1">frota</termo>
       <termo contagem="1">gerador</termo>
       <termo contagem="1">goteira</termo>
@@ -197,7 +209,6 @@
       <termo contagem="1">granja</termo>
       <termo contagem="1">horário especial</termo>
       <termo contagem="1">hu</termo>
-      <termo contagem="1">ibipora</termo>
       <termo contagem="1">idosos</termo>
       <termo contagem="1">indicações</termo>
       <termo contagem="1">infiltração</termo>
@@ -207,6 +218,8 @@
       <termo contagem="1">jacutinga</termo>
       <termo contagem="1">jamile dequech</termo>
       <termo contagem="1">jardim campos verdes</termo>
+      <termo contagem="1">jardim olímpico</termo>
+      <termo contagem="1">jardimolimpico</termo>
       <termo contagem="1">joão paz</termo>
       <termo contagem="1">justiça fiscal</termo>
       <termo contagem="1">lazer</termo>
@@ -224,6 +237,7 @@
       <termo contagem="1">manutenção urbana</termo>
       <termo contagem="1">manutencao viaria</termo>
       <termo contagem="1">manutenção viária</termo>
+      <termo contagem="1">material cortante</termo>
       <termo contagem="1">matoalto</termo>
       <termo contagem="1">mau cheiro</termo>
       <termo contagem="1">medicamentos</termo>
@@ -240,8 +254,8 @@
       <termo contagem="1">mulher brasileira</termo>
       <termo contagem="1">mulher paranaense</termo>
       <termo contagem="1">neurocirurgia</termo>
+      <termo contagem="1">newscambé</termo>
       <termo contagem="1">nova olinda</termo>
-      <termo contagem="1">onda de calor</termo>
       <termo contagem="1">pavimentação</termo>
       <termo contagem="1">pedestres</termo>
       <termo contagem="1">pev</termo>
@@ -265,9 +279,9 @@
       <termo contagem="1">prvias</termo>
       <termo contagem="1">queda de energia</termo>
       <termo contagem="1">rachadura</termo>
+      <termo contagem="1">recape</termo>
       <termo contagem="1">recapeamento</termo>
       <termo contagem="1">reclamações</termo>
-      <termo contagem="1">recurso</termo>
       <termo contagem="1">recursos</termo>
       <termo contagem="1">religamento</termo>
       <termo contagem="1">reparo emergencial</termo>
@@ -288,7 +302,6 @@
       <termo contagem="1">rua vasco da gama</termo>
       <termo contagem="1">ruas deterioradas</termo>
       <termo contagem="1">santos dumont</termo>
-      <termo contagem="1">saúde</termo>
       <termo contagem="1">segurança viária</termo>
       <termo contagem="1">serviços municipais</termo>
       <termo contagem="1">servidores</termo>
@@ -300,6 +313,7 @@
       <termo contagem="1">uber preso</termo>
       <termo contagem="1">urgência</termo>
       <termo contagem="1">varrição</termo>
+      <termo contagem="1">vereador</termo>
       <termo contagem="1">vergonha</termo>
       <termo contagem="1">véspera de natal</termo>
       <termo contagem="1">via</termo>
@@ -309,10 +323,11 @@
       <termo contagem="1">zona rural</termo>
     </hashtags_palavras_chave>
     <perfis_destaque>
+      <perfil contagem="3">Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)</perfil>
       <perfil contagem="2">Duarte News (@duarte_news)</perfil>
       <perfil contagem="2">Maicon Denis (@maicondenis.oficial)</perfil>
       <perfil contagem="2">Maicon Denis | Londrina (@maicondenis.oficial)</perfil>
-      <perfil contagem="2">Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)</perfil>
+      <perfil contagem="2">Reproduções</perfil>
       <perfil contagem="1">@jovem_magnata011</perfil>
       <perfil contagem="1">@marcfilh</perfil>
       <perfil contagem="1">Adriana Adami (@adrikadr)</perfil>
@@ -325,13 +340,16 @@
       <perfil contagem="1">Duarte News (@duarte_news), relato de morador</perfil>
       <perfil contagem="1">Eric Fernandes</perfil>
       <perfil contagem="1">Felipe Macedo/Macedão TV (@emacedao)</perfil>
+      <perfil contagem="1">Gallego Proença Farias (@galego_vereador17)</perfil>
       <perfil contagem="1">Janete (@janete_em_londrina)</perfil>
       <perfil contagem="1">José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes</perfil>
       <perfil contagem="1">LondrinaPod (@londrinapod)</perfil>
       <perfil contagem="1">MAICON DENIS | LONDRINA (@maicondenis.oficial)</perfil>
       <perfil contagem="1">Mariadelourdes Beraldo (@beraldomariadelourdes)</perfil>
       <perfil contagem="1">Modo Chef (@mariano_modochef)</perfil>
+      <perfil contagem="1">News Cambé (@news_cambe)</perfil>
       <perfil contagem="1">News Londrina | Maurão (@newslondrinaoficial)</perfil>
+      <perfil contagem="1">Nossa Ibiporã (@nossa.ibipora)</perfil>
       <perfil contagem="1">Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</perfil>
       <perfil contagem="1">Rafael Couto Piza</perfil>
       <perfil contagem="1">Redação Portal Verdade</perfil>
@@ -346,7 +364,43 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="61" resolvidas="1" cobranca_ativa="6" com_resposta="13" somente_indicacao="3" sem_resposta_registrada="38" respostas_oficiais="6" indicacoes="9" respostas_sem_demanda_correspondente="9"/>
+      <resumo demandas_ranking="68" resolvidas="1" cobranca_ativa="7" com_resposta="13" somente_indicacao="4" sem_resposta_registrada="43" respostas_oficiais="6" indicacoes="10" respostas_sem_demanda_correspondente="9"/>
+      <par desfecho="somente_indicacao">
+        <demanda id="cambe-coleta-lixo-atrasada-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" status="aberto"><titulo>Relatos de vários dias sem coleta de lixo em bairros de Cambé cobram resposta da Prefeitura</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhfr2MEz0b5/</url></demanda>
+        <resposta id="cambe-coleta-lixo-vereador-gallego-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Gallego cobra coleta de lixo atrasada em Cambé em frente à Secretaria de Agricultura e Meio Ambiente</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhfk66PuPgp/</url></resposta>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-sem-agua-sete-dias-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></demanda>
+        <mesmo_fato id="ibipora-falta-agua-dias-portalverdade-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></mesmo_fato>
+        <mesmo_fato id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></mesmo_fato>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-asfalto-jardim-olimpico-2026-12-28" cluster_id="viario-londrina-jardim-olimpico" status="aberto"><titulo>Asfalto do Jardim Olímpico se desfaz na mão em fiscalização; morador cobra recape da rua inteira</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhfMRudR8nd/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="ibipora-falta-agua-dias-portalverdade-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/</url></demanda>
+        <mesmo_fato id="ibipora-sem-agua-sete-dias-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></mesmo_fato>
+        <mesmo_fato id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></mesmo_fato>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-coletores-acidentes-material-cortante-2026-12-28" cluster_id="limpeza-londrina-coletores-acidentes" status="aberto"><titulo>Acidentes de coletores com material cortante triplicam em Londrina</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+      </par>
+      <par desfecho="cobranca_ativa">
+        <demanda id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+        <mesmo_fato id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></mesmo_fato>
+        <mesmo_fato id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
+        <mesmo_fato id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></mesmo_fato>
+        <cobranca_ativa id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
+        <cobranca_ativa id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></cobranca_ativa>
+        <cobranca_ativa id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-homem-desaparecido-36-anos-2026-12-28" cluster_id="seguranca-londrina-desaparecido-36-anos-2026-12-28" status="aberto"><titulo>Família procura homem de 36 anos desaparecido em Londrina</titulo><cidade>Londrina</cidade><categoria>seguranca</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMimwFBVV95cUxNY0N3d0NMckVWUUpydmc4UmQ5aW5PRzJGNmlZbmdnMlN2Slp5Vkl5Z0Y5SFpqQjZYZnh4QkRfcllRZGVIeF84dGR4Y2ZfVTBQQkxaNGw2WXNkbVBxUFZjYVZWUTdOaG1XXzIwa3NodFhpVkQ0bGVzOElKbzZVRDhjcWdNcE1Lck41Tk5uVXp5c2E0ODBMMnV1dURnWQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+      </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DheGhWiRdKp/</url></demanda>
         <resposta id="londrina-sanepar-medidas-onda-calor-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>sanepar.com.br</fonte><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></resposta>
@@ -382,13 +436,17 @@
       </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></demanda>
+        <mesmo_fato id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></mesmo_fato>
+        <cobranca_ativa id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
         <cobranca_ativa id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></cobranca_ativa>
         <cobranca_ativa id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></demanda>
+        <mesmo_fato id="ibipora-sem-agua-sete-dias-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-falta-agua-dias-portalverdade-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/</url></mesmo_fato>
         <mesmo_fato id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></mesmo_fato>
         <mesmo_fato id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></mesmo_fato>
       </par>
@@ -397,6 +455,8 @@
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></demanda>
+        <mesmo_fato id="ibipora-sem-agua-sete-dias-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-falta-agua-dias-portalverdade-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/</url></mesmo_fato>
         <mesmo_fato id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></mesmo_fato>
         <mesmo_fato id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></mesmo_fato>
       </par>
@@ -468,6 +528,8 @@
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-samae-interrupcao-abastecimento-2026-12-23" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/</url></demanda>
+        <mesmo_fato id="ibipora-sem-agua-sete-dias-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></mesmo_fato>
+        <mesmo_fato id="ibipora-falta-agua-dias-portalverdade-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/</url></mesmo_fato>
         <mesmo_fato id="ibipora-sem-gerador-falta-agua-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Sem gerador de energia, Ibiporã fica mais uma vez sem água</titulo><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/</url></mesmo_fato>
         <mesmo_fato id="ibipora-falta-agua-oscila-natal-samae-2026-12-26" cluster_id="agua-ibipora-samae-abastecimento" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12</titulo><fonte>estacaosul.com.br</fonte><url>https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias</url></mesmo_fato>
       </par>
@@ -488,8 +550,10 @@
       </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+        <mesmo_fato id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></mesmo_fato>
         <mesmo_fato id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></mesmo_fato>
+        <cobranca_ativa id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
         <cobranca_ativa id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></cobranca_ativa>
         <cobranca_ativa id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
       </par>
@@ -513,8 +577,10 @@
       </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></demanda>
+        <mesmo_fato id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></mesmo_fato>
         <mesmo_fato id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
+        <cobranca_ativa id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
         <cobranca_ativa id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></cobranca_ativa>
         <cobranca_ativa id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></cobranca_ativa>
       </par>
@@ -636,8 +702,9 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <gestao_oficial total="15">
+    <gestao_oficial total="16">
       <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
+      <registro id="cambe-coleta-lixo-vereador-gallego-2026-12-28"><titulo>Vereador Gallego cobra coleta de lixo atrasada em Cambé em frente à Secretaria de Agricultura e Meio Ambiente</titulo><data_publicacao>2026-12-28T10:11:26-03:00</data_publicacao><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Gallego Proença Farias (@galego_vereador17)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dhfk66PuPgp/</url></registro>
       <registro id="londrina-unidades-mulher-paranaense-brasileira-2026-12-26"><titulo>Londrina vai receber unidades da Mulher Paranaense e Brasileira</titulo><data_publicacao>2026-12-26</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>folhadelondrina.com.br</fonte><autor/><sentimento>favoravel</sentimento><urgencia>media</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://news.google.com/read/CBMivAFBVV95cUxQeFo4VnRTUlV1a1VYeTUzWE1GeGxHRlp6NE1JZm11LVVvdVhtVnRrdVE1WFJhYjY4ZXd3a0hMUlJXYUNBWlJjVFB3bkVPd2hsbWlpOGFLM0hQN0l6MVpXdkdjMWVTQk1PMWVpcmhyaldFWEIwamtCNnZtcTlMXzZoQ2NTMElyQW80S0U3Y2NCakp4TFB6VS14eE53UXNOc2gtUkV1TjFkSnF3ekQtZmQzUng0ZHVneE1hWTFESQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
       <registro id="londrina-repasse-entidades-idosos-regularizado"><titulo>Prefeitura de Londrina regulariza repasses a entidades que atendem idosos</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>favoravel</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resolvido</status><url>https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/</url></registro>
       <registro id="londrina-sanepar-medidas-onda-calor-2026-12-24"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><data_publicacao>2026-12-24</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>site_oficial</canal><fonte>sanepar.com.br</fonte><autor>Sanepar</autor><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></registro>
@@ -654,9 +721,12 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="47">
+    <cobrancas_populacao total="50">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="ibipora-sem-agua-sete-dias-2026-12-28"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><data_publicacao>2026-12-28T09:44:04-03:00</data_publicacao><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Nossa Ibiporã (@nossa.ibipora)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></registro>
+      <registro id="londrina-asfalto-jardim-olimpico-2026-12-28"><titulo>Asfalto do Jardim Olímpico se desfaz na mão em fiscalização; morador cobra recape da rua inteira</titulo><data_publicacao>2026-12-28T06:34:30-03:00</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/DhfMRudR8nd/</url></registro>
       <registro id="londrina-pista-corrida-igapo-vergonha-2026-12-28"><titulo>Morador classifica pista de corrida do Igapó como &apos;uma vergonha&apos; em vídeo</titulo><data_publicacao>2026-12-28T00:02:57-03:00</data_publicacao><cidade>Londrina</cidade><categoria>esporte_lazer</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Só TOP Londrina (@so_top_londrina)</autor><sentimento>critico</sentimento><urgencia>baixa</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhefY_6u9dh/</url></registro>
+      <registro id="londrina-homem-desaparecido-36-anos-2026-12-28"><titulo>Família procura homem de 36 anos desaparecido em Londrina</titulo><data_publicacao>2026-12-28</data_publicacao><cidade>Londrina</cidade><categoria>seguranca</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMimwFBVV95cUxNY0N3d0NMckVWUUpydmc4UmQ5aW5PRzJGNmlZbmdnMlN2Slp5Vkl5Z0Y5SFpqQjZYZnh4QkRfcllRZGVIeF84dGR4Y2ZfVTBQQkxaNGw2WXNkbVBxUFZjYVZWUTdOaG1XXzIwa3NodFhpVkQ0bGVzOElKbzZVRDhjcWdNcE1Lck41Tk5uVXp5c2E0ODBMMnV1dURnWQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
       <registro id="londrina-falta-agua-zona-sul-maicon-2026-12-27"><titulo>Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar</titulo><data_publicacao>2026-12-27T12:48:27-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhdSC_Axqtf/</url></registro>
       <registro id="londrina-falta-agua-protesto-maicon-2026-12-27"><titulo>Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal</titulo><data_publicacao>2026-12-27T10:29:56-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Maicon Denis | Londrina (@maicondenis.oficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/DhdCbOaxk9J/</url></registro>
       <registro id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><data_publicacao>2026-12-27T10:09:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></registro>
@@ -705,17 +775,160 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 82 registros coletados, o tema dominante no ranking é Obras e viário (19 de 61 itens do ranking), e Londrina concentra o maior volume (59 registros). A percepção predominante é crítico (79.3% dos registros), com 41 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (27 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 6 com cobrança ativa após resolução registrada (não resolvida(s)), 13 com resposta ou atendimento registrado, 3 só com indicação de vereador e 38 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
-      <tema_dominante categoria="obras_viario" contagem="19">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="59">Londrina</cidade_maior_registros>
+      <texto>Nos 91 registros coletados, o tema dominante no ranking é Obras e viário (20 de 68 itens do ranking), e Londrina concentra o maior volume (64 registros). A percepção predominante é crítico (79.1% dos registros), com 46 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (31 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 7 com cobrança ativa após resolução registrada (não resolvida(s)), 13 com resposta ou atendimento registrado, 4 só com indicação de vereador e 43 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <tema_dominante categoria="obras_viario" contagem="20">Obras e viário</tema_dominante>
+      <cidade_maior_registros contagem="64">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>41</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="27">Instagram</fonte_maior_repercussao>
+      <urgencias_altas_abertas>46</urgencias_altas_abertas>
+      <fonte_maior_repercussao contagem="31">Instagram</fonte_maior_repercussao>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização.</metodologia>
   </agregados>
+  <item>
+    <id>cambe-coleta-lixo-atrasada-2026-12-28</id>
+    <titulo>Relatos de vários dias sem coleta de lixo em bairros de Cambé cobram resposta da Prefeitura</titulo>
+    <resumo>Post do News Cambé relata vários dias sem coleta em bairros de Cambé e cobra da Prefeitura qual empresa é responsável, se o contrato está sendo cumprido, se trabalhadores recebem em dia e o prazo para normalizar cada bairro. Bairros específicos não listados na legenda.</resumo>
+    <data_publicacao>2026-12-28T11:10:39-03:00</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>News Cambé (@news_cambe)</autor>
+    <url>https://www.instagram.com/reel/Dhfr2MEz0b5/</url>
+    <cidade>Cambé</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>coleta de lixo atrasada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-cambe-coleta-atrasada-2026-12-28</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coleta de lixo</palavra>
+      <palavra>Cambé</palavra>
+      <palavra>#NewsCambé</palavra>
+      <palavra>#Cambé</palavra>
+      <palavra>#ColetaDeLixo</palavra>
+      <palavra>#Fiscalização</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>Cobra Repórter (Instagram)</nome><canal>instagram</canal><data>2026-12-27T22:29:12-03:00</data><url>https://www.instagram.com/reel/DheUm5bBd8r/</url></fonte_relacionada>
+      <fonte_relacionada><nome>Cobra Repórter (Facebook)</nome><canal>facebook</canal><data>2026-12-27T22:31:14-03:00</data><url>https://www.facebook.com/reel/1148437667997426/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>cambe-coleta-lixo-vereador-gallego-2026-12-28</id>
+    <titulo>Vereador Gallego cobra coleta de lixo atrasada em Cambé em frente à Secretaria de Agricultura e Meio Ambiente</titulo>
+    <resumo>Vídeo do vereador Gallego em frente à Secretaria Municipal de Agricultura e Meio Ambiente de Cambé, com texto em tela sobre coleta atrasada e legenda &apos;LIXO LIXO LIXO&apos;, cobrando o serviço no mesmo fato dos relatos de dias sem coleta nos bairros.</resumo>
+    <data_publicacao>2026-12-28T10:11:26-03:00</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Gallego Proença Farias (@galego_vereador17)</autor>
+    <url>https://www.instagram.com/reel/Dhfk66PuPgp/</url>
+    <cidade>Cambé</cidade>
+    <bairro/>
+    <local_detalhe>Secretaria Municipal de Agricultura e Meio Ambiente de Cambé</local_detalhe>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>coleta de lixo atrasada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>52 curtidas, 31 comentários (na coleta)</engajamento>
+    <tipo_sinal>proxy_legislativo</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-cambe-coleta-atrasada-2026-12-28</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coleta de lixo</palavra>
+      <palavra>vereador</palavra>
+      <palavra>Cambé</palavra>
+      <palavra>#cambe</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-sem-agua-sete-dias-2026-12-28</id>
+    <titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo>
+    <resumo>Post do perfil Nossa Ibiporã traz print de mensagem de moradora dizendo estar há 7 dias sem água e classificando a situação como desumana com o calor. Bairro não informado no post; relato ainda sem confirmação do Samae nesta coleta.</resumo>
+    <data_publicacao>2026-12-28T09:44:04-03:00</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Nossa Ibiporã (@nossa.ibipora)</autor>
+    <url>https://www.instagram.com/p/Dhfh-Siu8m2/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta de água prolongada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>44 curtidas, 5 comentários (na coleta)</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-ibipora-samae-abastecimento</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>Samae</palavra>
+      <palavra>Ibiporã</palavra>
+      <palavra>#ibipora</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-asfalto-jardim-olimpico-2026-12-28</id>
+    <titulo>Asfalto do Jardim Olímpico se desfaz na mão em fiscalização; morador cobra recape da rua inteira</titulo>
+    <resumo>Post de fiscalização em Londrina mostra rua do Jardim Olímpico muito deteriorada, com asfalto saindo na mão, descrito como cenário de guerra; cobra da Prefeitura o recape da rua inteira e questiona abandono do bairro. Legenda indica vídeo de fiscalização no local em 25/12/2026, publicado em 28/12.</resumo>
+    <data_publicacao>2026-12-28T06:34:30-03:00</data_publicacao>
+    <data_fato>2026-12-25</data_fato>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)</autor>
+    <url>https://www.instagram.com/p/DhfMRudR8nd/</url>
+    <cidade>Londrina</cidade>
+    <bairro>Jardim Olímpico</bairro>
+    <local_detalhe/>
+    <categoria>obras_viario</categoria>
+    <subcategoria>asfalto deteriorado</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>15 curtidas, 2 comentários (na coleta)</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>viario-londrina-jardim-olimpico</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>asfalto</palavra>
+      <palavra>recape</palavra>
+      <palavra>Jardim Olímpico</palavra>
+      <palavra>#londrina</palavra>
+      <palavra>#jardimolimpico</palavra>
+      <palavra>#buraco</palavra>
+      <palavra>#fiscalizacao</palavra>
+      <palavra>#maicondenis</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-pista-corrida-igapo-vergonha-2026-12-28</id>
     <titulo>Morador classifica pista de corrida do Igapó como &apos;uma vergonha&apos; em vídeo</titulo>
@@ -746,6 +959,173 @@
       <palavra>esporte</palavra>
       <palavra>lazer</palavra>
       <palavra>manutenção</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-onda-calor-orientacao-saude-2026-12-28</id>
+    <titulo>Onda de calor: Secretaria de Saúde de Londrina orienta cuidados e onde procurar atendimento</titulo>
+    <resumo>Matéria de 28/12 informa que, com a forte onda de calor no Norte do Paraná, a Secretaria Municipal de Saúde de Londrina orienta redobrar hidratação, alimentação e cuidados com exposição ao sol, especialmente crianças, idosos e pessoas com doenças crônicas. Item de contexto/prevenção, sem demanda direta nova.</resumo>
+    <data_publicacao>2026-12-28</data_publicacao>
+    <data_fato>2026-12-28</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalverdade.com.br</fonte>
+    <autor>Reproduções</autor>
+    <url>https://portalverdade.com.br/onda-de-calor-saiba-como-proteger-a-saude-e-onde-procurar-atendimento-em-londrina/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>saude</categoria>
+    <subcategoria>onda de calor e prevenção</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>contexto_prevencao</tipo_sinal>
+    <confianca>media</confianca>
+    <status>nao_informado</status>
+    <cluster_id>saude-londrina-onda-calor-2026-12-28</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>onda de calor</palavra>
+      <palavra>saúde</palavra>
+      <palavra>Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>ibipora-falta-agua-dias-portalverdade-2026-12-28</id>
+    <titulo>Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média</titulo>
+    <resumo>Matéria de 28/12 (fonte indicada: G1 Paraná) relata moradores com até 5 dias seguidos sem abastecimento e oscilações, e que o Samae de Ibiporã afirmou que as altas temperaturas elevaram o consumo para muito acima da média. Sem confirmação de normalização no trecho lido; segue em aberto no cluster de Ibiporã.</resumo>
+    <data_publicacao>2026-12-28</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>portalverdade.com.br</fonte>
+    <autor>Reproduções</autor>
+    <url>https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/</url>
+    <cidade>Ibiporã</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta de água prolongada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-ibipora-samae-abastecimento</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>Samae</palavra>
+      <palavra>Ibiporã</palavra>
+      <palavra>onda de calor</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-coletores-acidentes-material-cortante-2026-12-28</id>
+    <titulo>Acidentes de coletores com material cortante triplicam em Londrina</titulo>
+    <resumo>Manchete da Folha de Londrina exibida no Google Notícias (6 horas atrás na coleta), sem trecho nem autor visíveis: acidentes de coletores de lixo com material cortante teriam triplicado em Londrina. Detalhes, período e fonte dos números não visíveis nessa via.</resumo>
+    <data_publicacao>2026-12-28</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>folhadelondrina.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>segurança dos coletores de lixo</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-londrina-coletores-acidentes</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coletores de lixo</palavra>
+      <palavra>material cortante</palavra>
+      <palavra>acidentes</palavra>
+      <palavra>Londrina</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-taxa-lixo-camara-analisa-recurso-2026-12-28</id>
+    <titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo>
+    <resumo>Manchete do Tarobá exibida no Google Notícias (1 hora atrás na coleta), sem trecho nem autor visíveis: a Câmara de Londrina analisa recurso sobre a Taxa de Lixo, no mesmo fato da votação travada por recurso de vereadores já salvo. Desfecho da análise não visível nessa via; segue em aberto.</resumo>
+    <data_publicacao>2026-12-28</data_publicacao>
+    <data_fato>2026-12-28</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Câmara Municipal de Londrina</local_detalhe>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>taxa de coleta de lixo</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>neutro</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-londrina-taxa-lixo</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>taxa de lixo</palavra>
+      <palavra>Câmara de Londrina</palavra>
+      <palavra>recurso</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-homem-desaparecido-36-anos-2026-12-28</id>
+    <titulo>Família procura homem de 36 anos desaparecido em Londrina</titulo>
+    <resumo>Manchete do Tarobá exibida no Google Notícias (5 horas atrás na coleta), sem trecho nem autor visíveis: família procura homem de 36 anos desaparecido em Londrina. Nome, bairro e circunstâncias não visíveis nessa via.</resumo>
+    <data_publicacao>2026-12-28</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMimwFBVV95cUxNY0N3d0NMckVWUUpydmc4UmQ5aW5PRzJGNmlZbmdnMlN2Slp5Vkl5Z0Y5SFpqQjZYZnh4QkRfcllRZGVIeF84dGR4Y2ZfVTBQQkxaNGw2WXNkbVBxUFZjYVZWUTdOaG1XXzIwa3NodFhpVkQ0bGVzOElKbzZVRDhjcWdNcE1Lck41Tk5uVXp5c2E0ODBMMnV1dURnWQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>seguranca</categoria>
+    <subcategoria>pessoa desaparecida</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>seguranca-londrina-desaparecido-36-anos-2026-12-28</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>desaparecido</palavra>
+      <palavra>Londrina</palavra>
+      <palavra>busca</palavra>
     </palavras_chave>
     <fontes_relacionadas>
 
