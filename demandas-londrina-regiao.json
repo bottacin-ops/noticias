@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-29T15:50:11.335Z",
+  "gerado_em": "2026-12-29T21:50:17.297Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -102,25 +102,134 @@
       ],
       "observacao": "Varredura de hashtags nas redes da Meta (Instagram, Facebook, Threads) e no TikTok a cada coleta (#londrina, #londrinense, #londrinando e a hashtag-base de cada cidade sempre; as demais rotacionam entre coletas, para economizar cota); só entram posts com demanda de serviço público local, e as hashtags reais de cada post vão em palavras_chave do item, com o #."
     },
+    "pacote_economico_captura": {
+      "desde": "2026-12-29",
+      "observacao": "Captura reforçada mantendo exatamente as fontes atuais e as 3 coletas ao dia (06:00, 12:00 e 18:00), sem fonte nova: comentários apenas dos posts novos de maior repercussão das fontes atuais, como evidência agrupada ao item (fontes_relacionadas com tipo=comentario, bairro/rua quando citados); busca por termos de demanda cruzando cidade × tema dentro das mesmas fontes, com a matriz rotacionando entre coletas e hashtags-base em toda coleta; cota mínima de busca em toda coleta para as cidades sub-representadas; síntese por agrupamento tema + bairro/cidade em agregados.sintese_agrupamentos; fila de sinais fracos (confiança baixa fora do ranking, promovida se repetir) em agregados.sinais_fracos.",
+      "cidades_cota_minima": [
+        "Jataizinho",
+        "Bela Vista do Paraíso",
+        "Rolândia",
+        "Arapongas",
+        "Cambé"
+      ],
+      "termos_demanda_por_tema": {
+        "agua_esgoto": [
+          "sem água",
+          "falta de água",
+          "vazamento",
+          "esgoto a céu aberto"
+        ],
+        "obras_viario": [
+          "buraco",
+          "rua esburacada",
+          "asfalto",
+          "mato alto na calçada"
+        ],
+        "limpeza_urbana": [
+          "coleta de lixo",
+          "lixo acumulado",
+          "entulho",
+          "mato alto"
+        ],
+        "transporte": [
+          "ônibus atrasado",
+          "ônibus lotado",
+          "ponto de ônibus",
+          "linha de ônibus"
+        ],
+        "saude": [
+          "fila na UBS",
+          "falta de médico",
+          "falta de remédio",
+          "demora no atendimento"
+        ],
+        "iluminacao": [
+          "poste apagado",
+          "rua escura",
+          "iluminação pública",
+          "lâmpada queimada"
+        ],
+        "seguranca": [
+          "assalto",
+          "furto",
+          "insegurança",
+          "sem policiamento"
+        ],
+        "educacao": [
+          "falta de vaga",
+          "merenda",
+          "transporte escolar",
+          "escola sem professor"
+        ],
+        "energia": [
+          "sem luz",
+          "queda de energia",
+          "poste caído",
+          "fio solto"
+        ],
+        "transito": [
+          "semáforo quebrado",
+          "acidente",
+          "congestionamento",
+          "sinalização apagada"
+        ],
+        "meio_ambiente": [
+          "alagamento",
+          "enchente",
+          "árvore caída",
+          "queimada"
+        ],
+        "assistencia_social": [
+          "cesta básica",
+          "fila do CRAS",
+          "benefício atrasado",
+          "moradores de rua"
+        ],
+        "servicos_publicos": [
+          "atendimento na prefeitura",
+          "ouvidoria sem resposta",
+          "documento atrasado",
+          "fila"
+        ],
+        "defesa_consumidor": [
+          "cobrança indevida",
+          "conta de água alta",
+          "conta de luz alta",
+          "procon"
+        ],
+        "esporte_lazer": [
+          "praça abandonada",
+          "quadra quebrada",
+          "parque sem manutenção",
+          "campo sem iluminação"
+        ],
+        "outra": [
+          "reclamação de moradores",
+          "denúncia de moradores",
+          "moradores cobram",
+          "abandono"
+        ]
+      }
+    },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 101,
-  "total_ranking": 72,
+  "total": 102,
+  "total_ranking": 73,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 101,
+      "total": 102,
       "favoravel": {
         "contagem": 3,
-        "percentual": 3
+        "percentual": 2.9
       },
       "neutro": {
-        "contagem": 23,
-        "percentual": 22.8
+        "contagem": 24,
+        "percentual": 23.5
       },
       "critico": {
         "contagem": 75,
-        "percentual": 74.3
+        "percentual": 73.5
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,61 +239,61 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 27.8
+        "percentual_ranking": 27.4
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 18,
-        "percentual_ranking": 25
+        "percentual_ranking": 24.7
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 10,
-        "percentual_ranking": 13.9
+        "percentual_ranking": 13.7
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 9.7
+        "percentual_ranking": 9.6
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 6.9
+        "percentual_ranking": 6.8
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 3,
-        "percentual_ranking": 4.2
+        "percentual_ranking": 4.1
+      },
+      {
+        "categoria": "assistencia_social",
+        "rotulo": "Assistência social",
+        "contagem": 2,
+        "percentual_ranking": 2.7
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 2.8
+        "percentual_ranking": 2.7
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 2.8
+        "percentual_ranking": 2.7
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 2.8
-      },
-      {
-        "categoria": "assistencia_social",
-        "rotulo": "Assistência social",
-        "contagem": 1,
-        "percentual_ranking": 1.4
+        "percentual_ranking": 2.7
       },
       {
         "categoria": "energia",
@@ -206,7 +315,7 @@
       },
       {
         "fonte": "taroba.com.br",
-        "contagem": 11
+        "contagem": 12
       },
       {
         "fonte": "portalverdade.com.br",
@@ -304,7 +413,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 49
+        "contagem": 50
       },
       {
         "canal": "instagram",
@@ -326,7 +435,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 73
+        "contagem": 74
       },
       {
         "cidade": "Ibiporã",
@@ -395,6 +504,10 @@
         "contagem": 5
       },
       {
+        "termo": "repasse",
+        "contagem": 5
+      },
+      {
         "termo": "taxa de lixo",
         "contagem": 5
       },
@@ -420,10 +533,6 @@
       },
       {
         "termo": "paralisação",
-        "contagem": 4
-      },
-      {
-        "termo": "repasse",
         "contagem": 4
       },
       {
@@ -831,6 +940,10 @@
         "contagem": 1
       },
       {
+        "termo": "entidades",
+        "contagem": 1
+      },
+      {
         "termo": "entidades idosos",
         "contagem": 1
       },
@@ -1107,6 +1220,10 @@
         "contagem": 1
       },
       {
+        "termo": "pagamentos de janeiro",
+        "contagem": 1
+      },
+      {
         "termo": "pavimentação",
         "contagem": 1
       },
@@ -1172,6 +1289,10 @@
       },
       {
         "termo": "praça escura",
+        "contagem": 1
+      },
+      {
+        "termo": "prefeitura",
         "contagem": 1
       },
       {
@@ -1544,15 +1665,15 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 72,
+        "demandas_ranking": 73,
         "resolvidas": 1,
-        "cobranca_ativa": 3,
+        "cobranca_ativa": 4,
         "com_resposta": 18,
         "somente_indicacao": 8,
         "sem_resposta_registrada": 42,
         "respostas_oficiais": 9,
         "indicacoes": 11,
-        "respostas_sem_demanda_correspondente": 9
+        "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
         {
@@ -1623,6 +1744,87 @@
           "respostas": [],
           "mesmo_fato": [],
           "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-entidades-pagamentos-janeiro-2026-12-29",
+            "titulo": "Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro",
+            "data_publicacao": "2026-12-29",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "assistencia_social",
+            "canal": "noticias",
+            "fonte": "taroba.com.br",
+            "autor": null,
+            "sentimento": "neutro",
+            "urgencia": "media",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+            "cluster_id": "assistencia-londrina-entidades-pagamentos-janeiro"
+          },
+          "desfecho": "cobranca_ativa",
+          "respostas": [
+            {
+              "id": "londrina-repasse-entidades-idosos-regularizado",
+              "titulo": "Prefeitura de Londrina regulariza repasses a entidades que atendem idosos",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "assistencia_social",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "favoravel",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resolvido",
+              "url": "https://portalverdade.com.br/prefeitura-de-londrina-regulariza-repasses-a-entidades-que-atendem-idosos/",
+              "cluster_id": "assistencia-londrina-idosos-repasse",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: repasse"
+            },
+            {
+              "id": "londrina-conveniadas-assistencia-repasse-novembro",
+              "titulo": "Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso",
+              "data_publicacao": "2026-12-23T20:31:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "assistencia_social",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resolvido",
+              "url": "https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso",
+              "cluster_id": "assistencia-londrina-conveniadas-repasse",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: repasse"
+            }
+          ],
+          "mesmo_fato": [],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-entidades-pagamentos-janeiro-2026-12-29",
+              "titulo": "Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "assistencia_social",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "assistencia-londrina-entidades-pagamentos-janeiro",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -5498,23 +5700,6 @@
           "cluster_id": "assistencia-londrina-unidades-mulher"
         },
         {
-          "id": "londrina-conveniadas-assistencia-repasse-novembro",
-          "titulo": "Conveniadas da Assistência Social de Londrina recebem repasse de novembro após atraso",
-          "data_publicacao": "2026-12-23T20:31:00-03:00",
-          "cidade": "Londrina",
-          "bairro": null,
-          "categoria": "assistencia_social",
-          "canal": "noticias",
-          "fonte": "pacocacomcebola.com.br",
-          "autor": null,
-          "sentimento": "neutro",
-          "urgencia": "alta",
-          "tipo_sinal": "resposta_oficial",
-          "status": "resolvido",
-          "url": "https://www.pacocacomcebola.com.br/cidade/2026/12/23/conveniadas-da-assistencia-social-de-londrina-recebem-repasse-de-novembro-apos-atraso",
-          "cluster_id": "assistencia-londrina-conveniadas-repasse"
-        },
-        {
           "id": "rolandia-avenida-selmi-reparos",
           "titulo": "Prefeitura de Rolândia realiza reparos emergenciais na Avenida Selmi enquanto licitação para obra definitiva está em andamento",
           "data_publicacao": "2026-12-17",
@@ -5632,6 +5817,1178 @@
           "status": "aberto",
           "url": "https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291",
           "cluster_id": "viario-londrina-loris-sahyun"
+        }
+      ]
+    },
+    "sintese_agrupamentos": {
+      "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
+      "total_agrupamentos": 9,
+      "itens_agrupados": 49,
+      "itens_ranking": 73,
+      "itens_sem_agrupamento": 24,
+      "agrupamentos": [
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "rotulo": "Obras e viário",
+          "mencoes": 11,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Instagram",
+            "taroba.com.br",
+            "Facebook"
+          ],
+          "canais": [
+            "instagram",
+            "noticias",
+            "facebook"
+          ],
+          "urgencias_altas": 7,
+          "status": {
+            "aberto": 11
+          },
+          "desfechos": {
+            "somente_indicacao": 2,
+            "sem_resposta_registrada": 9
+          },
+          "primeira_data": "2026-12-14",
+          "ultima_data": "2026-12-25",
+          "dias_recorrencia": 6,
+          "itens": [
+            {
+              "id": "londrina-buracos-rua-vasco-da-gama",
+              "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
+              "data_publicacao": "2026-12-25T10:52:25-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Buracos em Londrina (@buracosemlondrina)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhX7amPJEtg/",
+              "cluster_id": "viario-londrina-vasco-da-gama"
+            },
+            {
+              "id": "londrina-buraco-curva-seis-meses-taroba",
+              "titulo": "Buraco em curva há seis meses preocupa moradores em Londrina",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "viario-londrina-buraco-curva-seis-meses"
+            },
+            {
+              "id": "londrina-via-san-lake-recanto-salto",
+              "titulo": "Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Andre Luz (@andreluzoficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhG_nLbtYfD/",
+              "cluster_id": "viario-londrina-san-lake"
+            },
+            {
+              "id": "londrina-crateras-avenida-das-torres",
+              "titulo": "Crateras na Avenida das Torres e danos a veículos",
+              "data_publicacao": "2026-12-17",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Felipe Macedo/Macedão TV (@emacedao)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhEEw6Ov-l-/",
+              "cluster_id": "viario-londrina-avenida-torres"
+            },
+            {
+              "id": "londrina-buraco-rua-camilo-simoes",
+              "titulo": "Buraco com água na Rua Camilo Simões",
+              "data_publicacao": "2026-12-16",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Chiara Camargo (@chiaracamargo_)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhAtkuhRXNY/",
+              "cluster_id": "viario-londrina-camilo-simoes"
+            },
+            {
+              "id": "londrina-buracos-tampa-bueiro",
+              "titulo": "Buracos e tampa de bueiro afundada em via movimentada",
+              "data_publicacao": "2026-12-16",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Modo Chef (@mariano_modochef)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhBaz-2hH8e/",
+              "cluster_id": "viario-londrina-bueiro"
+            },
+            {
+              "id": "londrina-avenida-maringa-drenagem",
+              "titulo": "Avenida Maringá com asfalto deteriorado e acúmulo de água",
+              "data_publicacao": "2026-12-14",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Shop do Berna",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/reel/1002321389224399/",
+              "cluster_id": "viario-londrina-avenida-maringa"
+            },
+            {
+              "id": "londrina-buracos-generalizados-uber",
+              "titulo": "Buracos generalizados e carro de aplicativo preso em cratera",
+              "data_publicacao": "2026-12-14",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Janete (@janete_em_londrina)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dg8kkHrimkF/",
+              "cluster_id": "viario-londrina-generalizado"
+            },
+            {
+              "id": "londrina-buraco-perto-escola-taroba",
+              "titulo": "Buraco no asfalto preocupa motoristas perto de escola em Londrina",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipgFBVV95cUxPQVRUR0ZpWTNjVWFmQldiS1VRWWtLa2RIV0w4aUQ3V3VPb19NNVE5MV9WLXhhVkRzRHJyUDItYWRPTTItZTB3cFFTRWxNS3hDTDF5UDZ6ZXYyZTUxcm9QNDI2a19qSFAxem5YdXV4b2tWZDUtZ2RqTzlaZGhRVTRCc0hkb3NXUkFHX2xQanN4YVl1dEVJcWpocF9nTmJtQzVxZW96ckdB?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "viario-londrina-buraco-escola-taroba"
+            },
+            {
+              "id": "londrina-estrada-limoeiro-manutencao",
+              "titulo": "Associação cobra manutenção na Estrada do Limoeiro, em Londrina",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "viario-londrina-estrada-limoeiro"
+            },
+            {
+              "id": "londrina-bueiro-entupido-tres-anos",
+              "titulo": "Bueiro entupido há três anos provoca buraco em rua de Londrina",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "drenagem-londrina-bueiro-tres-anos"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "rotulo": "Limpeza urbana",
+          "mencoes": 8,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "taroba.com.br",
+            "folhadelondrina.com.br",
+            "pacocacomcebola.com.br",
+            "newclique.com.br",
+            "Instagram",
+            "pontocardial.com.br"
+          ],
+          "canais": [
+            "noticias",
+            "instagram"
+          ],
+          "urgencias_altas": 2,
+          "status": {
+            "aberto": 7,
+            "resolvido": 1
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 3,
+            "somente_indicacao": 5
+          },
+          "primeira_data": "2026-11-30",
+          "ultima_data": "2026-12-29",
+          "dias_recorrencia": 7,
+          "itens": [
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-coletores-acidentes-material-cortante-2026-12-28",
+              "titulo": "Acidentes de coletores com material cortante triplicam em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coletores-acidentes"
+            },
+            {
+              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
+              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-coleta-lixo",
+              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "newclique.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resolvido",
+              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-mato-alto-norte-shopping",
+              "titulo": "Mato alto no entorno do Londrina Norte Shopping",
+              "data_publicacao": "2026-12-13",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
+              "cluster_id": "limpeza-londrina-norte-shopping"
+            },
+            {
+              "id": "londrina-mp-descarte-lixo",
+              "titulo": "MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias",
+              "data_publicacao": "2026-11-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pontocardial.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
+              "cluster_id": "limpeza-londrina-descarte-irregular"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "rotulo": "Água e esgoto",
+          "mencoes": 8,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "taroba.com.br",
+            "Instagram",
+            "gazetadoparana.com.br"
+          ],
+          "canais": [
+            "noticias",
+            "instagram"
+          ],
+          "urgencias_altas": 7,
+          "status": {
+            "em_atendimento": 1,
+            "aberto": 7
+          },
+          "desfechos": {
+            "com_resposta": 8
+          },
+          "primeira_data": "2026-12-24",
+          "ultima_data": "2026-12-28",
+          "dias_recorrencia": 5,
+          "itens": [
+            {
+              "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
+              "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "em_atendimento",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28"
+            },
+            {
+              "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
+              "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
+              "data_publicacao": "2026-12-27T20:26:44-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DheGhWiRdKp/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
+              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
+              "data_publicacao": "2026-12-26T09:31:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
+              "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
+              "data_publicacao": "2026-12-26T08:59:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": "Repórter Gazeta do Paraná",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://gazetadoparana.com.br/publico/ratinho-junior-precisa-explicar-por-que-paranaenses-ainda-ficam-sem-agua-e-luz-apos-quase-oito-anos",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-natal-cobranca-maicon-2026-12-25",
+              "titulo": "Falta d'água em pleno Natal em Londrina: perfil cobra da Sanepar bairros afetados e previsão de normalização",
+              "data_publicacao": "2026-12-25T19:51:11-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhY42k8RHpj/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-natal-continua-2026-12-25",
+              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+              "data_publicacao": "2026-12-25T13:04:36-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+              "data_publicacao": "2026-12-24T18:10:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            }
+          ]
+        },
+        {
+          "cidade": "Ibiporã",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "rotulo": "Água e esgoto",
+          "mencoes": 5,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Instagram",
+            "portalverdade.com.br",
+            "tudoibipora.com.br",
+            "estacaosul.com.br"
+          ],
+          "canais": [
+            "instagram",
+            "noticias"
+          ],
+          "urgencias_altas": 5,
+          "status": {
+            "aberto": 5
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 5
+          },
+          "primeira_data": "2026-12-23",
+          "ultima_data": "2026-12-28",
+          "dias_recorrencia": 3,
+          "itens": [
+            {
+              "id": "ibipora-sem-agua-sete-dias-2026-12-28",
+              "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
+              "data_publicacao": "2026-12-28T09:44:04-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Nossa Ibiporã (@nossa.ibipora)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dhfh-Siu8m2/",
+              "cluster_id": "agua-ibipora-samae-abastecimento"
+            },
+            {
+              "id": "ibipora-falta-agua-dias-portalverdade-2026-12-28",
+              "titulo": "Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Reproduções",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/",
+              "cluster_id": "agua-ibipora-samae-abastecimento"
+            },
+            {
+              "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
+              "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
+              "data_publicacao": "2026-12-26T20:12:36-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento"
+            },
+            {
+              "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
+              "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
+              "data_publicacao": "2026-12-26T12:35:39-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "estacaosul.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
+              "cluster_id": "agua-ibipora-samae-abastecimento"
+            },
+            {
+              "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
+              "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
+              "data_publicacao": "2026-12-23T20:50:51-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
+              "cluster_id": "agua-ibipora-samae-abastecimento"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "transporte",
+          "rotulo": "Transporte",
+          "mencoes": 5,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "pacocacomcebola.com.br",
+            "folhadelondrina.com.br",
+            "orlandogonzalez.com.br",
+            "Threads",
+            "bonde.com.br"
+          ],
+          "canais": [
+            "noticias",
+            "threads"
+          ],
+          "urgencias_altas": 4,
+          "status": {
+            "aberto": 2,
+            "resolvido": 1,
+            "resposta_anunciada": 1,
+            "nao_informado": 1
+          },
+          "desfechos": {
+            "cobranca_ativa": 3,
+            "com_resposta": 1,
+            "sem_resposta_registrada": 1
+          },
+          "primeira_data": "2026-12-18",
+          "ultima_data": "2026-12-23",
+          "dias_recorrencia": 3,
+          "itens": [
+            {
+              "id": "londrina-acil-cobra-transporte-coletivo",
+              "titulo": "ACIL cobra solução urgente para o transporte coletivo de Londrina",
+              "data_publicacao": "2026-12-23T09:22:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/noticias/acil-cobra-solucao-urgente-para-o-transporte-coletivo-de-londrina",
+              "cluster_id": "londrina-transporte-repasse"
+            },
+            {
+              "id": "londrina-paralisacao-transporte-repasse",
+              "titulo": "Atraso em repasse causa paralisação pontual no transporte coletivo",
+              "data_publicacao": "2026-12-22",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "resolvido",
+              "url": "https://news.google.com/read/CBMitAFBVV95cUxQZ0hTQUdZQ2N1TWZqVzJPSnI1WktoRll0XzF0NXZzRllvU3d0M0hYVW9MNG9iTV9XZW1ZQnJmX0R6NGR4aTRpUjN1c2JvV0hMNW1kU1B4QnEyVHpGQUtQcG5PZ1NnU25JbHc0M3J4MkxZc0Z4dGJvT25uQ0s2bFp6V1JXb0J0X2dGQ2Z6c2N0a0Z0b1N2b3J4a2J5c2N0dQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "londrina-transporte-repasse-paralisacao-2026-12-22"
+            },
+            {
+              "id": "londrina-subsidio-transporte-controle",
+              "titulo": "Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "orlandogonzalez.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resposta_anunciada",
+              "url": "https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html",
+              "cluster_id": "transporte-londrina-subsidio"
+            },
+            {
+              "id": "londrina-espera-transporte-publico",
+              "titulo": "Longa espera pelo transporte público",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "threads",
+              "fonte": "Threads",
+              "autor": "Vander De Silvio Martins (@vanderdesilviomartins)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.threads.com/@vanderdesilviomartins/post/DhHCwUnFguB",
+              "cluster_id": "transporte-londrina-espera"
+            },
+            {
+              "id": "londrina-paralisacao-transporte-repasse-2026-12-22",
+              "titulo": "Paralisação pontual do transporte coletivo de Londrina por atraso em repasse",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "nao_informado",
+              "url": "https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina",
+              "cluster_id": "londrina-transporte-repasse"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "rotulo": "Saúde",
+          "mencoes": 4,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "portalverdade.com.br",
+            "taroba.com.br",
+            "Threads",
+            "Instagram"
+          ],
+          "canais": [
+            "noticias",
+            "threads",
+            "instagram"
+          ],
+          "urgencias_altas": 4,
+          "status": {
+            "aberto": 3,
+            "em_atendimento": 1
+          },
+          "desfechos": {
+            "com_resposta": 4
+          },
+          "primeira_data": "2026-12-15",
+          "ultima_data": "2026-12-24",
+          "dias_recorrencia": 4,
+          "itens": [
+            {
+              "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
+              "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Redação Portal Verdade",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos"
+            },
+            {
+              "id": "londrina-santa-casa-paralisacao-pagamento",
+              "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos"
+            },
+            {
+              "id": "londrina-medicamentos-ubs-medicos",
+              "titulo": "Falta de medicamentos, fechamento de UBS e falta de médicos",
+              "data_publicacao": "2026-12-16",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "threads",
+              "fonte": "Threads",
+              "autor": "Adriana Adami (@adrikadr)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "em_atendimento",
+              "url": "https://www.threads.com/@adrikadr/post/DhBOcptkSjy",
+              "cluster_id": "saude-londrina-centrofarma-medicamentos"
+            },
+            {
+              "id": "londrina-espera-atendimento-especializado",
+              "titulo": "Espera prolongada por atendimento especializado",
+              "data_publicacao": "2026-12-15",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dg-voZIAYNL/",
+              "cluster_id": "saude-londrina-fila-especializada"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "seguranca",
+          "rotulo": "Segurança",
+          "mencoes": 3,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "taroba.com.br",
+            "portalverdade.com.br"
+          ],
+          "canais": [
+            "noticias"
+          ],
+          "urgencias_altas": 2,
+          "status": {
+            "aberto": 3
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 3
+          },
+          "primeira_data": "2026-12-28",
+          "ultima_data": "2026-12-29",
+          "dias_recorrencia": 2,
+          "itens": [
+            {
+              "id": "londrina-denuncias-fogos-estampido-natal-2026-12-29",
+              "titulo": "Londrina registra 11 denúncias de fogos com estampido no Natal",
+              "data_publicacao": "2026-12-29T09:58:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "seguranca",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiogFBVV95cUxNTzFSa1E5aDBLeHA4Q3VhX0VzR19iOW9XLUw3RGRGcElPZnBjWEFzV1pJUk1HdklnV2pLY2VzR2NRWGNTdkhiSEI1NW1pSVRGRnV4MngxU1pZV1V0TnEzc1hYZ3c4ZUpVWFpyM1lZVDhoUmI0b2FTMG81UmRDcDhoa0c4LTRFX3FIUXd4UjVTblh3R3NxSzhiN2d5TTBjZzU5RUE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "seguranca-londrina-fogos-estampido-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-pel-ii-condicoes-insalubres-2026-12-29",
+              "titulo": "PEL II enfrenta condições insalubres e denúncias de descaso com detentos em Londrina",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "seguranca",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/pel-ii-enfrenta-condicoes-insalubres-e-denuncias-de-descaso-com-detentos-em-londrina/",
+              "cluster_id": "seguranca-londrina-pel-ii-condicoes-2026-12-29"
+            },
+            {
+              "id": "londrina-homem-desaparecido-36-anos-2026-12-28",
+              "titulo": "Família procura homem de 36 anos desaparecido em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "seguranca",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMimwFBVV95cUxNY0N3d0NMckVWUUpydmc4UmQ5aW5PRzJGNmlZbmdnMlN2Slp5Vkl5Z0Y5SFpqQjZYZnh4QkRfcllRZGVIeF84dGR4Y2ZfVTBQQkxaNGw2WXNkbVBxUFZjYVZWUTdOaG1XXzIwa3NodFhpVkQ0bGVzOElKbzZVRDhjcWdNcE1Lck41Tk5uVXp5c2E0ODBMMnV1dURnWQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "seguranca-londrina-desaparecido-36-anos-2026-12-28"
+            }
+          ]
+        },
+        {
+          "cidade": "Arapongas",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "rotulo": "Obras e viário",
+          "mencoes": 3,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Facebook",
+            "Instagram",
+            "gazetadoparana.com.br"
+          ],
+          "canais": [
+            "facebook",
+            "instagram",
+            "noticias"
+          ],
+          "urgencias_altas": 2,
+          "status": {
+            "aberto": 3
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 3
+          },
+          "primeira_data": "2026-12-10",
+          "ultima_data": "2026-12-17",
+          "dias_recorrencia": 3,
+          "itens": [
+            {
+              "id": "arapongas-rua-sovia-buracos",
+              "titulo": "Rua Sovia com buracos profundos em área industrial",
+              "data_publicacao": "2026-12-17",
+              "cidade": "Arapongas",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Rafael Couto Piza",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/reel/1477111537302723/",
+              "cluster_id": "viario-arapongas-rua-sovia"
+            },
+            {
+              "id": "arapongas-ruas-residenciais-buracos",
+              "titulo": "Ruas residenciais com grandes buracos e cascalho exposto",
+              "data_publicacao": "2026-12-15",
+              "cidade": "Arapongas",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Mariadelourdes Beraldo (@beraldomariadelourdes)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dg-tLUgIxa1/",
+              "cluster_id": "viario-arapongas-residencial"
+            },
+            {
+              "id": "arapongas-br369-buracos",
+              "titulo": "Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária",
+              "data_publicacao": null,
+              "cidade": "Arapongas",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana",
+              "cluster_id": "viario-arapongas-br369"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "rotulo": "Assistência social",
+          "mencoes": 2,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "taroba.com.br",
+            "gazetadoparana.com.br"
+          ],
+          "canais": [
+            "noticias"
+          ],
+          "urgencias_altas": 1,
+          "status": {
+            "aberto": 1,
+            "resposta_anunciada": 1
+          },
+          "desfechos": {
+            "cobranca_ativa": 1,
+            "resolvida": 1
+          },
+          "primeira_data": "2026-12-19",
+          "ultima_data": "2026-12-29",
+          "dias_recorrencia": 2,
+          "itens": [
+            {
+              "id": "londrina-entidades-pagamentos-janeiro-2026-12-29",
+              "titulo": "Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "assistencia_social",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "assistencia-londrina-entidades-pagamentos-janeiro"
+            },
+            {
+              "id": "londrina-repasse-entidades-idosos",
+              "titulo": "Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas",
+              "data_publicacao": "2026-12-19",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "assistencia_social",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resposta_anunciada",
+              "url": "https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas",
+              "cluster_id": "assistencia-londrina-idosos-repasse"
+            }
+          ]
+        }
+      ]
+    },
+    "sinais_fracos": {
+      "criterio": "Demanda (direta, sinal agregado ou cobrança institucional) com confianca=baixa fora do ranking principal: fica guardada e é promovida ao ranking se o mesmo cluster_id repetir em coleta posterior com confiança média/alta, ou se o mesmo item for reenviado com confiança maior. Resposta oficial, proxy legislativo e contexto ficam fora do ranking por desenho e não são sinais fracos.",
+      "total": 2,
+      "itens": [
+        {
+          "id": "londrina-pista-corrida-igapo-vergonha-2026-12-28",
+          "titulo": "Morador classifica pista de corrida do Igapó como 'uma vergonha' em vídeo",
+          "data_publicacao": "2026-12-28T00:02:57-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "esporte_lazer",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Só TOP Londrina (@so_top_londrina)",
+          "sentimento": "critico",
+          "urgencia": "baixa",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhefY_6u9dh/",
+          "cluster_id": "esporte-londrina-pista-igapo",
+          "confianca": "baixa"
+        },
+        {
+          "id": "londrina-falta-agua-recorrente-threads-2026-12-24",
+          "titulo": "Moradora relata falta de água recorrente em Londrina",
+          "data_publicacao": "2026-12-24T17:46:21-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "canal": "threads",
+          "fonte": "Threads",
+          "autor": "Áquilla (@ahbassaco)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.threads.com/@ahbassaco/post/DhWF_iamrIx",
+          "cluster_id": "agua-londrina-falta-recorrente-2026-12-24",
+          "confianca": "baixa"
         }
       ]
     },
@@ -5963,8 +7320,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 50,
+      "total": 51,
       "itens": [
+        {
+          "id": "londrina-entidades-pagamentos-janeiro-2026-12-29",
+          "titulo": "Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro",
+          "data_publicacao": "2026-12-29",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "assistencia_social",
+          "canal": "noticias",
+          "fonte": "taroba.com.br",
+          "autor": null,
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        },
         {
           "id": "ibipora-sem-agua-sete-dias-2026-12-28",
           "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
@@ -6768,16 +8141,16 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 101 registros coletados, o tema dominante no ranking é Obras e viário (20 de 72 itens do ranking), e Londrina concentra o maior volume (73 registros). A percepção predominante é crítico (74.3% dos registros), com 48 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 3 com cobrança ativa após resolução registrada (não resolvida(s)), 18 com resposta ou atendimento registrado, 8 só com indicação de vereador e 42 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 102 registros coletados, o tema dominante no ranking é Obras e viário (20 de 73 itens do ranking), e Londrina concentra o maior volume (74 registros). A percepção predominante é crítico (73.5% dos registros), com 48 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 18 com resposta ou atendimento registrado, 8 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 11 menções em 6 dia(s); 9 agrupamento(s) reúnem 49 dos 73 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 27.8
+        "percentual_ranking": 27.4
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 73
+        "contagem": 74
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 48,
@@ -6785,10 +8158,20 @@
         "fonte": "Instagram",
         "contagem": 32
       },
+      "maior_agrupamento": {
+        "cidade": "Londrina",
+        "bairro": null,
+        "categoria": "obras_viario",
+        "rotulo": "Obras e viário",
+        "mencoes": 11,
+        "evidencias_comentarios": 0,
+        "dias_recorrencia": 6
+      },
+      "sinais_fracos_na_fila": 2,
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
       "ressalva": "Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto."
     },
-    "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
+    "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
     {
@@ -6943,6 +8326,38 @@
       "confianca": "media",
       "status": "aberto",
       "cluster_id": "seguranca-londrina-pel-ii-condicoes-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-entidades-pagamentos-janeiro-2026-12-29",
+      "titulo": "Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias (há cerca de 1 hora na leitura das 18h de 29/12/2026), sem trecho adicional visível: entidades de Londrina pressionam a Prefeitura pelos pagamentos de janeiro. Bairro e entidades não citados no visível.",
+      "data_publicacao": "2026-12-29",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "assistencia_social",
+      "subcategoria": "repasse a entidades conveniadas",
+      "urgencia": "media",
+      "sentimento": "cobranca",
+      "engajamento": null,
+      "palavras_chave": [
+        "entidades",
+        "pagamentos de janeiro",
+        "prefeitura",
+        "repasse"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "assistencia-londrina-entidades-pagamentos-janeiro",
       "incluir_no_ranking": true,
       "fontes_relacionadas": []
     },
