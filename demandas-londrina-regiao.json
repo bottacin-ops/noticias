@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-29T09:50:08.549Z",
+  "gerado_em": "2026-12-29T15:50:11.335Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 96,
-  "total_ranking": 69,
+  "total": 101,
+  "total_ranking": 72,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 96,
+      "total": 101,
       "favoravel": {
-        "contagem": 2,
-        "percentual": 2.1
+        "contagem": 3,
+        "percentual": 3
       },
       "neutro": {
-        "contagem": 22,
-        "percentual": 22.9
+        "contagem": 23,
+        "percentual": 22.8
       },
       "critico": {
-        "contagem": 72,
-        "percentual": 75
+        "contagem": 75,
+        "percentual": 74.3
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,49 +130,55 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 29
+        "percentual_ranking": 27.8
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 18,
-        "percentual_ranking": 26.1
+        "percentual_ranking": 25
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
-        "contagem": 9,
-        "percentual_ranking": 13
+        "contagem": 10,
+        "percentual_ranking": 13.9
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 10.1
+        "percentual_ranking": 9.7
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 7.2
+        "percentual_ranking": 6.9
+      },
+      {
+        "categoria": "seguranca",
+        "rotulo": "Segurança",
+        "contagem": 3,
+        "percentual_ranking": 4.2
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 2.9
+        "percentual_ranking": 2.8
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 2.9
+        "percentual_ranking": 2.8
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 2.9
+        "percentual_ranking": 2.8
       },
       {
         "categoria": "assistencia_social",
@@ -191,12 +197,6 @@
         "rotulo": "Meio ambiente",
         "contagem": 1,
         "percentual_ranking": 1.4
-      },
-      {
-        "categoria": "seguranca",
-        "rotulo": "Segurança",
-        "contagem": 1,
-        "percentual_ranking": 1.4
       }
     ],
     "fontes": [
@@ -206,14 +206,18 @@
       },
       {
         "fonte": "taroba.com.br",
-        "contagem": 9
+        "contagem": 11
       },
       {
         "fonte": "portalverdade.com.br",
-        "contagem": 7
+        "contagem": 9
       },
       {
         "fonte": "folhadelondrina.com.br",
+        "contagem": 5
+      },
+      {
+        "fonte": "pacocacomcebola.com.br",
         "contagem": 5
       },
       {
@@ -230,10 +234,6 @@
       },
       {
         "fonte": "gazetadoparana.com.br",
-        "contagem": 4
-      },
-      {
-        "fonte": "pacocacomcebola.com.br",
         "contagem": 4
       },
       {
@@ -304,7 +304,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 44
+        "contagem": 49
       },
       {
         "canal": "instagram",
@@ -326,7 +326,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 68
+        "contagem": 73
       },
       {
         "cidade": "Ibiporã",
@@ -368,7 +368,7 @@
       },
       {
         "termo": "natal",
-        "contagem": 7
+        "contagem": 8
       },
       {
         "termo": "asfalto",
@@ -387,7 +387,15 @@
         "contagem": 5
       },
       {
+        "termo": "coleta de lixo",
+        "contagem": 5
+      },
+      {
         "termo": "drenagem",
+        "contagem": 5
+      },
+      {
+        "termo": "taxa de lixo",
         "contagem": 5
       },
       {
@@ -399,7 +407,7 @@
         "contagem": 4
       },
       {
-        "termo": "coleta de lixo",
+        "termo": "fiscalização",
         "contagem": 4
       },
       {
@@ -419,10 +427,6 @@
         "contagem": 4
       },
       {
-        "termo": "taxa de lixo",
-        "contagem": 4
-      },
-      {
         "termo": "transporte coletivo",
         "contagem": 4
       },
@@ -435,15 +439,15 @@
         "contagem": 4
       },
       {
+        "termo": "câmara",
+        "contagem": 3
+      },
+      {
         "termo": "copel",
         "contagem": 3
       },
       {
         "termo": "faltadeagua",
-        "contagem": 3
-      },
-      {
-        "termo": "fiscalização",
         "contagem": 3
       },
       {
@@ -460,6 +464,10 @@
       },
       {
         "termo": "santa casa",
+        "contagem": 3
+      },
+      {
+        "termo": "saúde",
         "contagem": 3
       },
       {
@@ -488,10 +496,6 @@
       },
       {
         "termo": "assistência social",
-        "contagem": 2
-      },
-      {
-        "termo": "câmara",
         "contagem": 2
       },
       {
@@ -564,10 +568,6 @@
       },
       {
         "termo": "recurso",
-        "contagem": 2
-      },
-      {
-        "termo": "saúde",
         "contagem": 2
       },
       {
@@ -687,6 +687,10 @@
         "contagem": 1
       },
       {
+        "termo": "bairros",
+        "contagem": 1
+      },
+      {
         "termo": "banhistas",
         "contagem": 1
       },
@@ -755,6 +759,10 @@
         "contagem": 1
       },
       {
+        "termo": "cirurgias eletivas",
+        "contagem": 1
+      },
+      {
         "termo": "cmei",
         "contagem": 1
       },
@@ -768,6 +776,14 @@
       },
       {
         "termo": "coletores de lixo",
+        "contagem": 1
+      },
+      {
+        "termo": "comissão de justiça",
+        "contagem": 1
+      },
+      {
+        "termo": "condições insalubres",
         "contagem": 1
       },
       {
@@ -791,11 +807,19 @@
         "contagem": 1
       },
       {
+        "termo": "denúncias",
+        "contagem": 1
+      },
+      {
         "termo": "desaparecido",
         "contagem": 1
       },
       {
         "termo": "descarte irregular",
+        "contagem": 1
+      },
+      {
+        "termo": "detentos",
         "contagem": 1
       },
       {
@@ -836,6 +860,14 @@
       },
       {
         "termo": "fila",
+        "contagem": 1
+      },
+      {
+        "termo": "fila de espera",
+        "contagem": 1
+      },
+      {
+        "termo": "fogos com estampido",
         "contagem": 1
       },
       {
@@ -1080,6 +1112,10 @@
       },
       {
         "termo": "pedestres",
+        "contagem": 1
+      },
+      {
+        "termo": "pel ii",
         "contagem": 1
       },
       {
@@ -1508,17 +1544,86 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 69,
+        "demandas_ranking": 72,
         "resolvidas": 1,
-        "cobranca_ativa": 7,
-        "com_resposta": 17,
-        "somente_indicacao": 3,
-        "sem_resposta_registrada": 41,
-        "respostas_oficiais": 8,
-        "indicacoes": 10,
+        "cobranca_ativa": 3,
+        "com_resposta": 18,
+        "somente_indicacao": 8,
+        "sem_resposta_registrada": 42,
+        "respostas_oficiais": 9,
+        "indicacoes": 11,
         "respostas_sem_demanda_correspondente": 9
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+            "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+            "data_publicacao": "2026-12-29T11:24:00-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "noticias",
+            "fonte": "taroba.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+            "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-denuncias-fogos-estampido-natal-2026-12-29",
+            "titulo": "Londrina registra 11 denúncias de fogos com estampido no Natal",
+            "data_publicacao": "2026-12-29T09:58:00-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "seguranca",
+            "canal": "noticias",
+            "fonte": "taroba.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://news.google.com/read/CBMiogFBVV95cUxNTzFSa1E5aDBLeHA4Q3VhX0VzR19iOW9XLUw3RGRGcElPZnBjWEFzV1pJUk1HdklnV2pLY2VzR2NRWGNTdkhiSEI1NW1pSVRGRnV4MngxU1pZV1V0TnEzc1hYZ3c4ZUpVWFpyM1lZVDhoUmI0b2FTMG81UmRDcDhoa0c4LTRFX3FIUXd4UjVTblh3R3NxSzhiN2d5TTBjZzU5RUE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+            "cluster_id": "seguranca-londrina-fogos-estampido-natal-2026-12-29"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-pel-ii-condicoes-insalubres-2026-12-29",
+            "titulo": "PEL II enfrenta condições insalubres e denúncias de descaso com detentos em Londrina",
+            "data_publicacao": "2026-12-29",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "seguranca",
+            "canal": "noticias",
+            "fonte": "portalverdade.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://portalverdade.com.br/2026/12/29/pel-ii-enfrenta-condicoes-insalubres-e-denuncias-de-descaso-com-detentos-em-londrina/",
+            "cluster_id": "seguranca-londrina-pel-ii-condicoes-2026-12-29"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "cambe-coleta-lixo-atrasada-2026-12-28",
@@ -1837,8 +1942,28 @@
             "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "cobranca_ativa",
-          "respostas": [],
+          "desfecho": "somente_indicacao",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+              "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
@@ -1895,62 +2020,7 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": [
-            {
-              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
-              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
-              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
-              "data_publicacao": "2026-12-27T10:09:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pacocacomcebola.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
-              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            }
-          ]
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -2545,8 +2615,28 @@
             "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "cobranca_ativa",
-          "respostas": [],
+          "desfecho": "somente_indicacao",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+              "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
@@ -2603,62 +2693,7 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": [
-            {
-              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
-              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
-              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
-              "data_publicacao": "2026-12-27T10:09:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pacocacomcebola.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
-              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            }
-          ]
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -4154,8 +4189,28 @@
             "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "cobranca_ativa",
-          "respostas": [],
+          "desfecho": "somente_indicacao",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+              "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
@@ -4212,62 +4267,7 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": [
-            {
-              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
-              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
-              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
-              "data_publicacao": "2026-12-27T10:09:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pacocacomcebola.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
-              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            }
-          ]
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -4460,8 +4460,28 @@
             "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "cobranca_ativa",
-          "respostas": [],
+          "desfecho": "somente_indicacao",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+              "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
@@ -4518,62 +4538,7 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": [
-            {
-              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
-              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
-              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
-              "data_publicacao": "2026-12-27T10:09:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pacocacomcebola.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            },
-            {
-              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
-              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo",
-              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
-            }
-          ]
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -4866,8 +4831,28 @@
             "url": "https://www.instagram.com/p/Dg-voZIAYNL/",
             "cluster_id": "saude-londrina-fila-especializada"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-cirurgias-eletivas-fila-zerada-2026-12-29",
+              "titulo": "Secretaria de Saúde de Londrina diz ter zerado fila de espera de cirurgias eletivas em 2026",
+              "data_publicacao": "2026-12-29T11:04:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "favoravel",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.pacocacomcebola.com.br/politica/londrina-avanca-na-realizacao-de-cirurgias-eletivas-e-zera-fila-de-espera-em-2026",
+              "cluster_id": "saude-londrina-fila-especializada",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [],
           "cobrancas_ativas": []
         },
@@ -5119,8 +5104,28 @@
             "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
             "cluster_id": "limpeza-londrina-norte-shopping"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "somente_indicacao",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+              "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, local em comum: londrina"
+            }
+          ],
           "mesmo_fato": [],
           "cobrancas_ativas": []
         },
@@ -5632,8 +5637,40 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 18,
+      "total": 20,
       "itens": [
+        {
+          "id": "londrina-cirurgias-eletivas-fila-zerada-2026-12-29",
+          "titulo": "Secretaria de Saúde de Londrina diz ter zerado fila de espera de cirurgias eletivas em 2026",
+          "data_publicacao": "2026-12-29T11:04:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "canal": "noticias",
+          "fonte": "pacocacomcebola.com.br",
+          "autor": null,
+          "sentimento": "favoravel",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "em_atendimento",
+          "url": "https://www.pacocacomcebola.com.br/politica/londrina-avanca-na-realizacao-de-cirurgias-eletivas-e-zera-fila-de-espera-em-2026"
+        },
+        {
+          "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+          "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+          "data_publicacao": "2026-12-29",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "noticias",
+          "fonte": "portalverdade.com.br",
+          "autor": null,
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "proxy_legislativo",
+          "status": "aberto",
+          "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/"
+        },
         {
           "id": "cambe-coleta-lixo-vereador-gallego-2026-12-28",
           "titulo": "Vereador Gallego cobra coleta de lixo atrasada em Cambé em frente à Secretaria de Agricultura e Meio Ambiente",
@@ -6731,19 +6768,19 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 96 registros coletados, o tema dominante no ranking é Obras e viário (20 de 69 itens do ranking), e Londrina concentra o maior volume (68 registros). A percepção predominante é crítico (75% dos registros), com 46 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 7 com cobrança ativa após resolução registrada (não resolvida(s)), 17 com resposta ou atendimento registrado, 3 só com indicação de vereador e 41 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 101 registros coletados, o tema dominante no ranking é Obras e viário (20 de 72 itens do ranking), e Londrina concentra o maior volume (73 registros). A percepção predominante é crítico (74.3% dos registros), com 48 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 3 com cobrança ativa após resolução registrada (não resolvida(s)), 18 com resposta ou atendimento registrado, 8 só com indicação de vereador e 42 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 29
+        "percentual_ranking": 27.8
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 68
+        "contagem": 73
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 46,
+      "urgencias_altas_abertas": 48,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
         "contagem": 32
@@ -6754,6 +6791,161 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização."
   },
   "itens": [
+    {
+      "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+      "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias em 29/12/2026, cerca de 34 minutos antes das 11h58, relata bairros de Londrina sem coleta de lixo após o feriado de Natal. Resumo montado só com a manchete e o horário visíveis; bairros e previsão de normalização não aparecem nessa via. Fato distinto da coleta atrasada de Cambé já salva.",
+      "data_publicacao": "2026-12-29T11:24:00-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta de lixo domiciliar",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "coleta de lixo",
+        "Natal",
+        "bairros"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-cirurgias-eletivas-fila-zerada-2026-12-29",
+      "titulo": "Secretaria de Saúde de Londrina diz ter zerado fila de espera de cirurgias eletivas em 2026",
+      "resumo": "Matéria de 29/12/2026 às 11h04 relata balanço oficial da Secretaria Municipal de Saúde afirmando avanço nas cirurgias eletivas e fila de espera zerada em 2026. É posicionamento oficial sobre a espera por atendimento especializado já registrada; não confirma atendimento de todos os casos individuais.",
+      "data_publicacao": "2026-12-29T11:04:00-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "pacocacomcebola.com.br",
+      "autor": null,
+      "url": "https://www.pacocacomcebola.com.br/politica/londrina-avanca-na-realizacao-de-cirurgias-eletivas-e-zera-fila-de-espera-em-2026",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "saude",
+      "subcategoria": "cirurgias eletivas e fila de espera",
+      "urgencia": "alta",
+      "sentimento": "positivo",
+      "engajamento": null,
+      "palavras_chave": [
+        "cirurgias eletivas",
+        "fila de espera",
+        "saúde"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "saude-londrina-fila-especializada",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-denuncias-fogos-estampido-natal-2026-12-29",
+      "titulo": "Londrina registra 11 denúncias de fogos com estampido no Natal",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias em 29/12/2026, cerca de 2 horas antes das 11h58, relata 11 denúncias de fogos com estampido no Natal em Londrina, indicando demanda de fiscalização. Resumo montado só com a manchete e o horário visíveis nessa via.",
+      "data_publicacao": "2026-12-29T09:58:00-03:00",
+      "data_fato": "2026-12-25",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMiogFBVV95cUxNTzFSa1E5aDBLeHA4Q3VhX0VzR19iOW9XLUw3RGRGcElPZnBjWEFzV1pJUk1HdklnV2pLY2VzR2NRWGNTdkhiSEI1NW1pSVRGRnV4MngxU1pZV1V0TnEzc1hYZ3c4ZUpVWFpyM1lZVDhoUmI0b2FTMG81UmRDcDhoa0c4LTRFX3FIUXd4UjVTblh3R3NxSzhiN2d5TTBjZzU5RUE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "seguranca",
+      "subcategoria": "fogos com estampido e fiscalização",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "fogos com estampido",
+        "denúncias",
+        "fiscalização"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "seguranca-londrina-fogos-estampido-natal-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+      "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+      "resumo": "Matéria de 29/12/2026 (sem horário visível na capa; listada como cerca de 3 horas antes das 11h58 no Google Notícias) relata que a Comissão de Justiça aprovou por 4 a 0 parecer contrário ao recurso sobre a Taxa de Lixo. É etapa nova da tramitação, sem decisão final localizada nesta coleta.",
+      "data_publicacao": "2026-12-29",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "portalverdade.com.br",
+      "autor": null,
+      "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Câmara Municipal de Londrina",
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa de coleta de lixo",
+      "urgencia": "media",
+      "sentimento": "neutro",
+      "engajamento": null,
+      "palavras_chave": [
+        "taxa de lixo",
+        "Comissão de Justiça",
+        "Câmara"
+      ],
+      "tipo_sinal": "proxy_legislativo",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-pel-ii-condicoes-insalubres-2026-12-29",
+      "titulo": "PEL II enfrenta condições insalubres e denúncias de descaso com detentos em Londrina",
+      "resumo": "Matéria de 29/12/2026, sem horário visível na capa do portal, relata condições insalubres e denúncias de descaso com detentos na Penitenciária Estadual de Londrina II (PEL II), conforme a manchete visível. Detalhes e autoria das denúncias não foram confirmados além da manchete nesta coleta econômica.",
+      "data_publicacao": "2026-12-29",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "portalverdade.com.br",
+      "autor": null,
+      "url": "https://portalverdade.com.br/2026/12/29/pel-ii-enfrenta-condicoes-insalubres-e-denuncias-de-descaso-com-detentos-em-londrina/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Penitenciária Estadual de Londrina II (PEL II)",
+      "categoria": "seguranca",
+      "subcategoria": "sistema prisional e condições de detentos",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "PEL II",
+        "detentos",
+        "condições insalubres"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "seguranca-londrina-pel-ii-condicoes-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "cambe-coleta-lixo-atrasada-2026-12-28",
       "titulo": "Relatos de vários dias sem coleta de lixo em bairros de Cambé cobram resposta da Prefeitura",
