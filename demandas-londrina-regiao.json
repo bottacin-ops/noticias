@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-28T21:50:26.279Z",
+  "gerado_em": "2026-12-29T09:50:08.549Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -104,23 +104,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 94,
-  "total_ranking": 68,
+  "total": 96,
+  "total_ranking": 69,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 94,
+      "total": 96,
       "favoravel": {
         "contagem": 2,
         "percentual": 2.1
       },
       "neutro": {
-        "contagem": 20,
-        "percentual": 21.3
+        "contagem": 22,
+        "percentual": 22.9
       },
       "critico": {
         "contagem": 72,
-        "percentual": 76.6
+        "percentual": 75
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -130,31 +130,31 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 29.4
+        "percentual_ranking": 29
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 17,
-        "percentual_ranking": 25
+        "contagem": 18,
+        "percentual_ranking": 26.1
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 9,
-        "percentual_ranking": 13.2
+        "percentual_ranking": 13
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 10.3
+        "percentual_ranking": 10.1
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 7.4
+        "percentual_ranking": 7.2
       },
       {
         "categoria": "esporte_lazer",
@@ -178,25 +178,25 @@
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 1,
-        "percentual_ranking": 1.5
+        "percentual_ranking": 1.4
       },
       {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 1.5
+        "percentual_ranking": 1.4
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 1.5
+        "percentual_ranking": 1.4
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 1,
-        "percentual_ranking": 1.5
+        "percentual_ranking": 1.4
       }
     ],
     "fontes": [
@@ -205,11 +205,11 @@
         "contagem": 32
       },
       {
-        "fonte": "portalverdade.com.br",
-        "contagem": 7
+        "fonte": "taroba.com.br",
+        "contagem": 9
       },
       {
-        "fonte": "taroba.com.br",
+        "fonte": "portalverdade.com.br",
         "contagem": 7
       },
       {
@@ -304,7 +304,7 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 42
+        "contagem": 44
       },
       {
         "canal": "instagram",
@@ -326,7 +326,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 66
+        "contagem": 68
       },
       {
         "cidade": "Ibiporã",
@@ -348,11 +348,11 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 17
+        "contagem": 19
       },
       {
         "termo": "sanepar",
-        "contagem": 17
+        "contagem": 18
       },
       {
         "termo": "falta de água",
@@ -431,11 +431,19 @@
         "contagem": 4
       },
       {
+        "termo": "vazamento",
+        "contagem": 4
+      },
+      {
         "termo": "copel",
         "contagem": 3
       },
       {
         "termo": "faltadeagua",
+        "contagem": 3
+      },
+      {
+        "termo": "fiscalização",
         "contagem": 3
       },
       {
@@ -455,16 +463,20 @@
         "contagem": 3
       },
       {
-        "termo": "tapa-buraco",
+        "termo": "segurança",
         "contagem": 3
       },
       {
-        "termo": "vazamento",
+        "termo": "tapa-buraco",
         "contagem": 3
       },
       {
         "termo": "zona sul",
         "contagem": 3
+      },
+      {
+        "termo": "água",
+        "contagem": 2
       },
       {
         "termo": "ana rosa",
@@ -515,10 +527,6 @@
         "contagem": 2
       },
       {
-        "termo": "fiscalização",
-        "contagem": 2
-      },
-      {
         "termo": "ibipora",
         "contagem": 2
       },
@@ -560,10 +568,6 @@
       },
       {
         "termo": "saúde",
-        "contagem": 2
-      },
-      {
-        "termo": "segurança",
         "contagem": 2
       },
       {
@@ -612,10 +616,6 @@
       },
       {
         "termo": "agepar",
-        "contagem": 1
-      },
-      {
-        "termo": "água",
         "contagem": 1
       },
       {
@@ -684,6 +684,10 @@
       },
       {
         "termo": "avenida selmi",
+        "contagem": 1
+      },
+      {
+        "termo": "banhistas",
         "contagem": 1
       },
       {
@@ -764,6 +768,10 @@
       },
       {
         "termo": "coletores de lixo",
+        "contagem": 1
+      },
+      {
+        "termo": "conserto",
         "contagem": 1
       },
       {
@@ -912,6 +920,10 @@
       },
       {
         "termo": "jardimolimpico",
+        "contagem": 1
+      },
+      {
+        "termo": "jet-ski",
         "contagem": 1
       },
       {
@@ -1496,10 +1508,10 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 68,
+        "demandas_ranking": 69,
         "resolvidas": 1,
         "cobranca_ativa": 7,
-        "com_resposta": 16,
+        "com_resposta": 17,
         "somente_indicacao": 3,
         "sem_resposta_registrada": 41,
         "respostas_oficiais": 8,
@@ -1961,6 +1973,48 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
+            "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
+            "data_publicacao": "2026-12-28",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "noticias",
+            "fonte": "taroba.com.br",
+            "autor": null,
+            "sentimento": "neutro",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "em_atendimento",
+            "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+            "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
+              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
+              "data_publicacao": "2026-12-26T09:31:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato provável (termos em comum: vazamento, londrina)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -2862,6 +2916,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
+              "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "em_atendimento",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28",
+              "motivo": "mesmo fato provável (termos em comum: londrina, vazamento)"
+            },
             {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
@@ -6659,16 +6731,16 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 94 registros coletados, o tema dominante no ranking é Obras e viário (20 de 68 itens do ranking), e Londrina concentra o maior volume (66 registros). A percepção predominante é crítico (76.6% dos registros), com 46 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 7 com cobrança ativa após resolução registrada (não resolvida(s)), 16 com resposta ou atendimento registrado, 3 só com indicação de vereador e 41 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 96 registros coletados, o tema dominante no ranking é Obras e viário (20 de 69 itens do ranking), e Londrina concentra o maior volume (68 registros). A percepção predominante é crítico (75% dos registros), com 46 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 7 com cobrança ativa após resolução registrada (não resolvida(s)), 17 com resposta ou atendimento registrado, 3 só com indicação de vereador e 41 sem resposta registrada ainda. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 29.4
+        "percentual_ranking": 29
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 66
+        "contagem": 68
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 46,
@@ -7128,6 +7200,72 @@
       "confianca": "media",
       "status": "em_atendimento",
       "cluster_id": "seguranca-londrina-perturbacao-sossego-2026-12-28",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
+      "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias há cerca de 11 horas na coleta de 29/12 às 06h01 informa que começou o conserto de um vazamento de água que durava oito dias em Londrina. Bairro e autor não estavam visíveis na listagem, e não foi possível confirmar se é o mesmo vazamento já salvo; por isso entra em cluster próprio, em atendimento, sem marcar resolução.",
+      "data_publicacao": "2026-12-28",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "agua_esgoto",
+      "subcategoria": "vazamento_agua_conserto",
+      "urgencia": "alta",
+      "sentimento": "preocupacao",
+      "engajamento": null,
+      "palavras_chave": [
+        "vazamento",
+        "água",
+        "conserto",
+        "Sanepar",
+        "Londrina"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-jet-ski-banhistas-alerta-taroba-2026-12-28",
+      "titulo": "Manobras de jet-ski perto de banhistas acendem alerta em Londrina",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias há cerca de 13 horas na coleta de 29/12 às 06h01 alerta para manobras de jet-ski perto de banhistas em Londrina, indicando demanda de fiscalização e segurança em área de banho/lazer. Local exato, bairro e autor não estavam visíveis na listagem; confiança baixa por ser só a manchete.",
+      "data_publicacao": "2026-12-28",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMipgFBVV95cUxORGliUVluYmhNQUhkbWxLVl9ORFZUcnR3d1VpTEhTZjM3cHQyV3VpZFFIRVdBYnpMTnVBMXVLOGxXVmpXZFlLTE1JajFqRUpta0lKaFBlTmtyU0pycnlla2Q2TW0waW9HUXo3R2FZbFp1WjlNTzk1bG04eUw1dDNCbGhuSG9UejNyTzJ3bUZONnllb0EwNDRaREt0Qnh1ZEd0MVNNMl93?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "seguranca",
+      "subcategoria": "fiscalizacao_lazer_aquatico",
+      "urgencia": "media",
+      "sentimento": "preocupacao",
+      "engajamento": null,
+      "palavras_chave": [
+        "jet-ski",
+        "banhistas",
+        "fiscalização",
+        "segurança",
+        "Londrina"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "baixa",
+      "status": "aberto",
+      "cluster_id": "seguranca-londrina-jet-ski-banhistas-2026-12-28",
       "incluir_no_ranking": false,
       "fontes_relacionadas": []
     },
