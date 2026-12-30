@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-30T09:50:08.197Z",
+  "gerado_em": "2026-12-30T15:50:16.023Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -213,23 +213,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 106,
-  "total_ranking": 75,
+  "total": 109,
+  "total_ranking": 77,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 106,
+      "total": 109,
       "favoravel": {
         "contagem": 3,
         "percentual": 2.8
       },
       "neutro": {
         "contagem": 24,
-        "percentual": 22.6
+        "percentual": 22
       },
       "critico": {
-        "contagem": 79,
-        "percentual": 74.5
+        "contagem": 82,
+        "percentual": 75.2
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -239,61 +239,61 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 26.7
+        "percentual_ranking": 26
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 19,
-        "percentual_ranking": 25.3
+        "percentual_ranking": 24.7
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
-        "contagem": 11,
-        "percentual_ranking": 14.7
+        "contagem": 13,
+        "percentual_ranking": 16.9
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 9.3
+        "percentual_ranking": 9.1
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 6.7
+        "percentual_ranking": 6.5
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 3,
-        "percentual_ranking": 4
+        "percentual_ranking": 3.9
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 2,
-        "percentual_ranking": 2.7
+        "percentual_ranking": 2.6
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 2.7
+        "percentual_ranking": 2.6
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 2.7
+        "percentual_ranking": 2.6
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 2.7
+        "percentual_ranking": 2.6
       },
       {
         "categoria": "energia",
@@ -311,7 +311,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 34
+        "contagem": 35
       },
       {
         "fonte": "taroba.com.br",
@@ -322,11 +322,15 @@
         "contagem": 9
       },
       {
+        "fonte": "folhadelondrina.com.br",
+        "contagem": 6
+      },
+      {
         "fonte": "pacocacomcebola.com.br",
         "contagem": 6
       },
       {
-        "fonte": "folhadelondrina.com.br",
+        "fonte": "Facebook",
         "contagem": 5
       },
       {
@@ -339,10 +343,6 @@
       },
       {
         "fonte": "cml.pr.gov.br",
-        "contagem": 4
-      },
-      {
-        "fonte": "Facebook",
         "contagem": 4
       },
       {
@@ -413,11 +413,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 52
+        "contagem": 53
       },
       {
         "canal": "instagram",
-        "contagem": 35
+        "contagem": 36
       },
       {
         "canal": "site_oficial",
@@ -425,7 +425,7 @@
       },
       {
         "canal": "facebook",
-        "contagem": 4
+        "contagem": 5
       },
       {
         "canal": "threads",
@@ -435,7 +435,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 78
+        "contagem": 81
       },
       {
         "cidade": "Ibiporã",
@@ -457,7 +457,7 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 21
+        "contagem": 23
       },
       {
         "termo": "sanepar",
@@ -476,15 +476,15 @@
         "contagem": 8
       },
       {
+        "termo": "coleta de lixo",
+        "contagem": 8
+      },
+      {
         "termo": "natal",
         "contagem": 8
       },
       {
         "termo": "asfalto",
-        "contagem": 6
-      },
-      {
-        "termo": "coleta de lixo",
         "contagem": 6
       },
       {
@@ -569,6 +569,10 @@
       },
       {
         "termo": "greve",
+        "contagem": 3
+      },
+      {
+        "termo": "lixo acumulado",
         "contagem": 3
       },
       {
@@ -980,6 +984,10 @@
         "contagem": 1
       },
       {
+        "termo": "festas de fim de ano",
+        "contagem": 1
+      },
+      {
         "termo": "fila",
         "contagem": 1
       },
@@ -1109,10 +1117,6 @@
       },
       {
         "termo": "lixo",
-        "contagem": 1
-      },
-      {
-        "termo": "lixo acumulado",
         "contagem": 1
       },
       {
@@ -1508,6 +1512,10 @@
         "contagem": 1
       },
       {
+        "termo": "violência contra a mulher",
+        "contagem": 1
+      },
+      {
         "termo": "zona leste",
         "contagem": 1
       },
@@ -1614,6 +1622,14 @@
         "contagem": 1
       },
       {
+        "autor": "larissa Brito (@larissa_britooficial)",
+        "contagem": 1
+      },
+      {
+        "autor": "Léo José",
+        "contagem": 1
+      },
+      {
         "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
         "contagem": 1
       },
@@ -1689,17 +1705,173 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 75,
+        "demandas_ranking": 77,
         "resolvidas": 1,
         "cobranca_ativa": 4,
         "com_resposta": 23,
         "somente_indicacao": 4,
-        "sem_resposta_registrada": 43,
+        "sem_resposta_registrada": 45,
         "respostas_oficiais": 11,
         "indicacoes": 11,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+            "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+            "data_publicacao": "2026-12-30",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "facebook",
+            "fonte": "Facebook",
+            "autor": "Léo José",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+            "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+              "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+              "data_publicacao": "2026-12-29T15:28:45-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim Colúmbia",
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+            "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+            "data_publicacao": "2026-12-30",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "larissa Brito (@larissa_britooficial)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+            "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+              "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+              "data_publicacao": "2026-12-29T15:28:45-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim Colúmbia",
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-vazamento-rua-capivari-2026-12-29",
@@ -1928,6 +2100,42 @@
           "respostas": [],
           "mesmo_fato": [
             {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
               "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
               "data_publicacao": "2026-12-29T11:24:00-03:00",
@@ -1969,6 +2177,42 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [
+            {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
               "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
@@ -6390,8 +6634,8 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 9,
-      "itens_agrupados": 50,
-      "itens_ranking": 75,
+      "itens_agrupados": 52,
+      "itens_ranking": 77,
       "itens_sem_agrupamento": 25,
       "agrupamentos": [
         {
@@ -6616,6 +6860,214 @@
         {
           "cidade": "Londrina",
           "bairro": null,
+          "categoria": "limpeza_urbana",
+          "rotulo": "Limpeza urbana",
+          "mencoes": 10,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Facebook",
+            "Instagram",
+            "taroba.com.br",
+            "folhadelondrina.com.br",
+            "pacocacomcebola.com.br",
+            "newclique.com.br",
+            "pontocardial.com.br"
+          ],
+          "canais": [
+            "facebook",
+            "instagram",
+            "noticias"
+          ],
+          "urgencias_altas": 4,
+          "status": {
+            "aberto": 9,
+            "resolvido": 1
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 5,
+            "com_resposta": 4,
+            "somente_indicacao": 1
+          },
+          "primeira_data": "2026-11-30",
+          "ultima_data": "2026-12-30",
+          "dias_recorrencia": 8,
+          "itens": [
+            {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-coletores-acidentes-material-cortante-2026-12-28",
+              "titulo": "Acidentes de coletores com material cortante triplicam em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coletores-acidentes"
+            },
+            {
+              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
+              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-coleta-lixo",
+              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "newclique.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resolvido",
+              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-mato-alto-norte-shopping",
+              "titulo": "Mato alto no entorno do Londrina Norte Shopping",
+              "data_publicacao": "2026-12-13",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
+              "cluster_id": "limpeza-londrina-norte-shopping"
+            },
+            {
+              "id": "londrina-mp-descarte-lixo",
+              "titulo": "MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias",
+              "data_publicacao": "2026-11-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pontocardial.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
+              "cluster_id": "limpeza-londrina-descarte-irregular"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
           "categoria": "agua_esgoto",
           "rotulo": "Água e esgoto",
           "mencoes": 9,
@@ -6794,178 +7246,6 @@
               "status": "aberto",
               "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
               "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            }
-          ]
-        },
-        {
-          "cidade": "Londrina",
-          "bairro": null,
-          "categoria": "limpeza_urbana",
-          "rotulo": "Limpeza urbana",
-          "mencoes": 8,
-          "evidencias_comentarios": 0,
-          "bairros_afetados": [],
-          "fontes_distintas": [
-            "taroba.com.br",
-            "folhadelondrina.com.br",
-            "pacocacomcebola.com.br",
-            "newclique.com.br",
-            "Instagram",
-            "pontocardial.com.br"
-          ],
-          "canais": [
-            "noticias",
-            "instagram"
-          ],
-          "urgencias_altas": 2,
-          "status": {
-            "aberto": 7,
-            "resolvido": 1
-          },
-          "desfechos": {
-            "sem_resposta_registrada": 3,
-            "com_resposta": 4,
-            "somente_indicacao": 1
-          },
-          "primeira_data": "2026-11-30",
-          "ultima_data": "2026-12-29",
-          "dias_recorrencia": 7,
-          "itens": [
-            {
-              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
-              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
-              "data_publicacao": "2026-12-29T11:24:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
-            },
-            {
-              "id": "londrina-coletores-acidentes-material-cortante-2026-12-28",
-              "titulo": "Acidentes de coletores com material cortante triplicam em Londrina",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-coletores-acidentes"
-            },
-            {
-              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
-              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
-              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
-              "data_publicacao": "2026-12-27T10:09:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pacocacomcebola.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
-              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-taxa-coleta-lixo",
-              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
-              "data_publicacao": "2026-12-18",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "newclique.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "resolvido",
-              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-mato-alto-norte-shopping",
-              "titulo": "Mato alto no entorno do Londrina Norte Shopping",
-              "data_publicacao": "2026-12-13",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Maicon Denis (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
-              "cluster_id": "limpeza-londrina-norte-shopping"
-            },
-            {
-              "id": "londrina-mp-descarte-lixo",
-              "titulo": "MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias",
-              "data_publicacao": "2026-11-30",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pontocardial.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
-              "cluster_id": "limpeza-londrina-descarte-irregular"
             }
           ]
         },
@@ -7937,8 +8217,40 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 53,
+      "total": 55,
       "itens": [
+        {
+          "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+          "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+          "data_publicacao": "2026-12-30",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "facebook",
+          "fonte": "Facebook",
+          "autor": "Léo José",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl"
+        },
+        {
+          "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+          "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+          "data_publicacao": "2026-12-30",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "larissa Brito (@larissa_britooficial)",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/"
+        },
         {
           "id": "londrina-vazamento-rua-capivari-2026-12-29",
           "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
@@ -8790,22 +9102,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 106 registros coletados, o tema dominante no ranking é Obras e viário (20 de 75 itens do ranking), e Londrina concentra o maior volume (78 registros). A percepção predominante é crítico (74.5% dos registros), com 50 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (34 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 23 com resposta ou atendimento registrado, 4 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 11 menções em 6 dia(s); 9 agrupamento(s) reúnem 50 dos 75 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 109 registros coletados, o tema dominante no ranking é Obras e viário (20 de 77 itens do ranking), e Londrina concentra o maior volume (81 registros). A percepção predominante é crítico (75.2% dos registros), com 52 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (35 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 23 com resposta ou atendimento registrado, 4 só com indicação de vereador e 45 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 11 menções em 6 dia(s); 9 agrupamento(s) reúnem 52 dos 77 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 26.7
+        "percentual_ranking": 26
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 78
+        "contagem": 81
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 50,
+      "urgencias_altas_abertas": 52,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 34
+        "contagem": 35
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
@@ -8823,6 +9135,98 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+      "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+      "resumo": "Post no Facebook em 30/12/2026 relata ausência de coleta de lixo em Londrina, afirmando que o caminhão passou pela última vez na rua do autor em 23 de dezembro. Bairro não informado na fonte.",
+      "data_publicacao": "2026-12-30",
+      "data_fato": "2026-12-23",
+      "periodo": "principal",
+      "canal": "facebook",
+      "fonte": "Facebook",
+      "autor": "Léo José",
+      "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta de lixo atrasada",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "1 curtida",
+      "palavras_chave": [
+        "coleta de lixo",
+        "lixo acumulado",
+        "#londrina"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+      "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+      "resumo": "Vídeo no Instagram em 30/12/2026, com localização Londrina, mostra sacos de lixo e resíduos espalhados em rua residencial; a autora cobra a Prefeitura de Londrina e afirma que caminhões passaram sem coletar. Bairro não informado na fonte.",
+      "data_publicacao": "2026-12-30",
+      "data_fato": "2026-12-30",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "larissa Brito (@larissa_britooficial)",
+      "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta de lixo atrasada",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "3 curtidas, 3 comentários",
+      "palavras_chave": [
+        "coleta de lixo",
+        "lixo acumulado",
+        "#londrina"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-violencia-mulher-festas-folha-2026-12-30",
+      "titulo": "Período de festas aumenta risco de violência contra mulher",
+      "resumo": "Manchete da Folha de Londrina exibida no Google Notícias em 30/12/2026 (cerca de 3 horas antes da coleta), sem trecho visível na página de busca; registrado só pelo título visível, como contexto de prevenção, sem detalhe além da manchete.",
+      "data_publicacao": "2026-12-30",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "folhadelondrina.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMiggFBVV95cUxNWDZkV0t3U3BwY0FvVG5lY3A3M2R4R2V4VnVsT0dYV29tNlN3YVh4MktzNEZsVkxWcTR1QmtkUjB1c0l2c3ZvQ3hWem1Zc0QxVXpXaGZLM0J3eU9fYUVhZmh5UmdrYm1WbV9kUEF5Wmd0U2hHekc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "seguranca",
+      "subcategoria": "violência contra a mulher",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "violência contra a mulher",
+        "festas de fim de ano"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "baixa",
+      "status": "nao_informado",
+      "cluster_id": "seguranca-londrina-violencia-mulher-festas-2026-12-30",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
       "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
