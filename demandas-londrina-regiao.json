@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-29T21:50:17.297Z",
+  "gerado_em": "2026-12-30T09:50:08.197Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -213,23 +213,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 102,
-  "total_ranking": 73,
+  "total": 106,
+  "total_ranking": 75,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 102,
+      "total": 106,
       "favoravel": {
         "contagem": 3,
-        "percentual": 2.9
+        "percentual": 2.8
       },
       "neutro": {
         "contagem": 24,
-        "percentual": 23.5
+        "percentual": 22.6
       },
       "critico": {
-        "contagem": 75,
-        "percentual": 73.5
+        "contagem": 79,
+        "percentual": 74.5
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -239,37 +239,37 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 27.4
+        "percentual_ranking": 26.7
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 18,
-        "percentual_ranking": 24.7
+        "contagem": 19,
+        "percentual_ranking": 25.3
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
-        "contagem": 10,
-        "percentual_ranking": 13.7
+        "contagem": 11,
+        "percentual_ranking": 14.7
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 9.6
+        "percentual_ranking": 9.3
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 5,
-        "percentual_ranking": 6.8
+        "percentual_ranking": 6.7
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 3,
-        "percentual_ranking": 4.1
+        "percentual_ranking": 4
       },
       {
         "categoria": "assistencia_social",
@@ -299,19 +299,19 @@
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 1.4
+        "percentual_ranking": 1.3
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 1.4
+        "percentual_ranking": 1.3
       }
     ],
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 32
+        "contagem": 34
       },
       {
         "fonte": "taroba.com.br",
@@ -322,12 +322,16 @@
         "contagem": 9
       },
       {
+        "fonte": "pacocacomcebola.com.br",
+        "contagem": 6
+      },
+      {
         "fonte": "folhadelondrina.com.br",
         "contagem": 5
       },
       {
-        "fonte": "pacocacomcebola.com.br",
-        "contagem": 5
+        "fonte": "bonde.com.br",
+        "contagem": 4
       },
       {
         "fonte": "Câmara Municipal de Londrina (cml.pr.gov.br)",
@@ -344,10 +348,6 @@
       {
         "fonte": "gazetadoparana.com.br",
         "contagem": 4
-      },
-      {
-        "fonte": "bonde.com.br",
-        "contagem": 3
       },
       {
         "fonte": "Threads",
@@ -413,11 +413,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 50
+        "contagem": 52
       },
       {
         "canal": "instagram",
-        "contagem": 33
+        "contagem": 35
       },
       {
         "canal": "site_oficial",
@@ -435,7 +435,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 74
+        "contagem": 78
       },
       {
         "cidade": "Ibiporã",
@@ -457,15 +457,15 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 19
+        "contagem": 21
       },
       {
         "termo": "sanepar",
-        "contagem": 18
+        "contagem": 19
       },
       {
         "termo": "falta de água",
-        "contagem": 15
+        "contagem": 16
       },
       {
         "termo": "buraco",
@@ -484,6 +484,10 @@
         "contagem": 6
       },
       {
+        "termo": "coleta de lixo",
+        "contagem": 6
+      },
+      {
         "termo": "maicondenis",
         "contagem": 6
       },
@@ -492,11 +496,11 @@
         "contagem": 6
       },
       {
-        "termo": "cambé",
-        "contagem": 5
+        "termo": "taxa de lixo",
+        "contagem": 6
       },
       {
-        "termo": "coleta de lixo",
+        "termo": "cambé",
         "contagem": 5
       },
       {
@@ -508,7 +512,7 @@
         "contagem": 5
       },
       {
-        "termo": "taxa de lixo",
+        "termo": "vazamento",
         "contagem": 5
       },
       {
@@ -536,6 +540,10 @@
         "contagem": 4
       },
       {
+        "termo": "santa casa",
+        "contagem": 4
+      },
+      {
         "termo": "transporte coletivo",
         "contagem": 4
       },
@@ -544,11 +552,11 @@
         "contagem": 4
       },
       {
-        "termo": "vazamento",
-        "contagem": 4
+        "termo": "câmara",
+        "contagem": 3
       },
       {
-        "termo": "câmara",
+        "termo": "câmara de londrina",
         "contagem": 3
       },
       {
@@ -569,10 +577,6 @@
       },
       {
         "termo": "onda de calor",
-        "contagem": 3
-      },
-      {
-        "termo": "santa casa",
         "contagem": 3
       },
       {
@@ -605,10 +609,6 @@
       },
       {
         "termo": "assistência social",
-        "contagem": 2
-      },
-      {
-        "termo": "câmara de londrina",
         "contagem": 2
       },
       {
@@ -697,6 +697,10 @@
       },
       {
         "termo": "13º",
+        "contagem": 1
+      },
+      {
+        "termo": "13º salário",
         "contagem": 1
       },
       {
@@ -916,6 +920,10 @@
         "contagem": 1
       },
       {
+        "termo": "déficit",
+        "contagem": 1
+      },
+      {
         "termo": "denúncias",
         "contagem": 1
       },
@@ -1057,6 +1065,10 @@
       },
       {
         "termo": "jardim campos verdes",
+        "contagem": 1
+      },
+      {
+        "termo": "jardim colúmbia",
         "contagem": 1
       },
       {
@@ -1452,6 +1464,10 @@
         "contagem": 1
       },
       {
+        "termo": "teto de 50%",
+        "contagem": 1
+      },
+      {
         "termo": "traves",
         "contagem": 1
       },
@@ -1510,6 +1526,10 @@
         "contagem": 2
       },
       {
+        "autor": "LondrinaPod (@londrinapod)",
+        "contagem": 2
+      },
+      {
         "autor": "Maicon Denis (@maicondenis.oficial)",
         "contagem": 2
       },
@@ -1550,6 +1570,10 @@
         "contagem": 1
       },
       {
+        "autor": "Bruno Souza",
+        "contagem": 1
+      },
+      {
         "autor": "Buracos em Londrina (@buracosemlondrina)",
         "contagem": 1
       },
@@ -1563,6 +1587,10 @@
       },
       {
         "autor": "Duarte News (@duarte_news), relato de morador",
+        "contagem": 1
+      },
+      {
+        "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
         "contagem": 1
       },
       {
@@ -1583,10 +1611,6 @@
       },
       {
         "autor": "José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes",
-        "contagem": 1
-      },
-      {
-        "autor": "LondrinaPod (@londrinapod)",
         "contagem": 1
       },
       {
@@ -1665,17 +1689,265 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 73,
+        "demandas_ranking": 75,
         "resolvidas": 1,
         "cobranca_ativa": 4,
-        "com_resposta": 18,
-        "somente_indicacao": 8,
-        "sem_resposta_registrada": 42,
-        "respostas_oficiais": 9,
+        "com_resposta": 23,
+        "somente_indicacao": 4,
+        "sem_resposta_registrada": 43,
+        "respostas_oficiais": 11,
         "indicacoes": 11,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-vazamento-rua-capivari-2026-12-29",
+            "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+            "data_publicacao": "2026-12-29T18:05:28-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "LondrinaPod (@londrinapod)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+            "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-sanepar-medidas-onda-calor-2026-12-24",
+              "titulo": "Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "site_oficial",
+              "fonte": "sanepar.com.br",
+              "autor": "Sanepar",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
+              "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "em_atendimento",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28",
+              "motivo": "mesmo fato provável (termos em comum: vazamento, londrina)"
+            },
+            {
+              "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
+              "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
+              "data_publicacao": "2026-12-27T20:26:44-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DheGhWiRdKp/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
+              "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
+              "data_publicacao": "2026-12-27T12:48:27-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim São Lourenço",
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhdSC_Axqtf/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
+              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
+              "data_publicacao": "2026-12-26T09:31:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
+              "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
+              "data_publicacao": "2026-12-26T08:59:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": "Repórter Gazeta do Paraná",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://gazetadoparana.com.br/publico/ratinho-junior-precisa-explicar-por-que-paranaenses-ainda-ficam-sem-agua-e-luz-apos-quase-oito-anos",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-natal-cobranca-maicon-2026-12-25",
+              "titulo": "Falta d'água em pleno Natal em Londrina: perfil cobra da Sanepar bairros afetados e previsão de normalização",
+              "data_publicacao": "2026-12-25T19:51:11-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhY42k8RHpj/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-natal-continua-2026-12-25",
+              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+              "data_publicacao": "2026-12-25T13:04:36-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+              "data_publicacao": "2026-12-24T18:10:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+            "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+            "data_publicacao": "2026-12-29T15:28:45-03:00",
+            "cidade": "Londrina",
+            "bairro": "Jardim Colúmbia",
+            "categoria": "limpeza_urbana",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+            "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
@@ -1696,7 +1968,26 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+              "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+              "data_publicacao": "2026-12-29T15:28:45-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim Colúmbia",
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -2144,8 +2435,27 @@
             "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "somente_indicacao",
+          "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+              "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+              "data_publicacao": "2026-12-29T21:15:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
               "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
@@ -2269,6 +2579,24 @@
           "respostas": [],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato provável (termos em comum: vazamento, londrina)"
+            },
+            {
               "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
               "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
               "data_publicacao": "2026-12-26T09:31:28-03:00",
@@ -2330,6 +2658,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-falta-agua-zona-sul-maicon-2026-12-27",
               "titulo": "Moradores da zona sul de Londrina relatam seguir sem água após o Natal e cobram a Sanepar",
@@ -2501,6 +2847,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
               "data_publicacao": "2026-12-27T20:26:44-03:00",
@@ -2671,6 +3035,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
               "data_publicacao": "2026-12-27T20:26:44-03:00",
@@ -2817,8 +3199,27 @@
             "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "somente_indicacao",
+          "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+              "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+              "data_publicacao": "2026-12-29T21:15:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
               "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
@@ -3154,6 +3555,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
               "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
               "data_publicacao": "2026-12-28",
@@ -3342,6 +3761,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
               "data_publicacao": "2026-12-27T20:26:44-03:00",
@@ -3512,6 +3949,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
               "data_publicacao": "2026-12-27T20:26:44-03:00",
@@ -3681,6 +4136,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
@@ -3895,6 +4368,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
               "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
               "data_publicacao": "2026-12-27T20:26:44-03:00",
@@ -4066,6 +4557,25 @@
           },
           "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-santa-casa-deficit-reorganizacao-2026-12-29",
+              "titulo": "Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês",
+              "data_publicacao": "2026-12-29T18:33:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Bruno Souza",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-santa-casa-assembleia-transferida-2026-12-28",
               "titulo": "Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários",
@@ -4332,6 +4842,25 @@
           "desfecho": "com_resposta",
           "respostas": [
             {
+              "id": "londrina-santa-casa-deficit-reorganizacao-2026-12-29",
+              "titulo": "Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês",
+              "data_publicacao": "2026-12-29T18:33:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Bruno Souza",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-santa-casa-assembleia-transferida-2026-12-28",
               "titulo": "Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários",
               "data_publicacao": "2026-12-28",
@@ -4391,8 +4920,27 @@
             "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "somente_indicacao",
+          "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+              "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+              "data_publicacao": "2026-12-29T21:15:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
               "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
@@ -4662,8 +5210,27 @@
             "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "somente_indicacao",
+          "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+              "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+              "data_publicacao": "2026-12-29T21:15:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
               "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
@@ -5823,9 +6390,9 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 9,
-      "itens_agrupados": 49,
-      "itens_ranking": 73,
-      "itens_sem_agrupamento": 24,
+      "itens_agrupados": 50,
+      "itens_ranking": 75,
+      "itens_sem_agrupamento": 25,
       "agrupamentos": [
         {
           "cidade": "Londrina",
@@ -6049,6 +6616,190 @@
         {
           "cidade": "Londrina",
           "bairro": null,
+          "categoria": "agua_esgoto",
+          "rotulo": "Água e esgoto",
+          "mencoes": 9,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Instagram",
+            "taroba.com.br",
+            "gazetadoparana.com.br"
+          ],
+          "canais": [
+            "instagram",
+            "noticias"
+          ],
+          "urgencias_altas": 8,
+          "status": {
+            "aberto": 8,
+            "em_atendimento": 1
+          },
+          "desfechos": {
+            "com_resposta": 9
+          },
+          "primeira_data": "2026-12-24",
+          "ultima_data": "2026-12-29",
+          "dias_recorrencia": 6,
+          "itens": [
+            {
+              "id": "londrina-vazamento-rua-capivari-2026-12-29",
+              "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+              "data_publicacao": "2026-12-29T18:05:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
+              "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "em_atendimento",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28"
+            },
+            {
+              "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
+              "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
+              "data_publicacao": "2026-12-27T20:26:44-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DheGhWiRdKp/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
+              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
+              "data_publicacao": "2026-12-27T10:29:56-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
+              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
+              "data_publicacao": "2026-12-26T09:31:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
+              "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
+              "data_publicacao": "2026-12-26T08:59:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "gazetadoparana.com.br",
+              "autor": "Repórter Gazeta do Paraná",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://gazetadoparana.com.br/publico/ratinho-junior-precisa-explicar-por-que-paranaenses-ainda-ficam-sem-agua-e-luz-apos-quase-oito-anos",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-natal-cobranca-maicon-2026-12-25",
+              "titulo": "Falta d'água em pleno Natal em Londrina: perfil cobra da Sanepar bairros afetados e previsão de normalização",
+              "data_publicacao": "2026-12-25T19:51:11-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhY42k8RHpj/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-natal-continua-2026-12-25",
+              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
+              "data_publicacao": "2026-12-25T13:04:36-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            },
+            {
+              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
+              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
+              "data_publicacao": "2026-12-24T18:10:28-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
+              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
           "categoria": "limpeza_urbana",
           "rotulo": "Limpeza urbana",
           "mencoes": 8,
@@ -6073,7 +6824,8 @@
           },
           "desfechos": {
             "sem_resposta_registrada": 3,
-            "somente_indicacao": 5
+            "com_resposta": 4,
+            "somente_indicacao": 1
           },
           "primeira_data": "2026-11-30",
           "ultima_data": "2026-12-29",
@@ -6214,173 +6966,6 @@
               "status": "aberto",
               "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
               "cluster_id": "limpeza-londrina-descarte-irregular"
-            }
-          ]
-        },
-        {
-          "cidade": "Londrina",
-          "bairro": null,
-          "categoria": "agua_esgoto",
-          "rotulo": "Água e esgoto",
-          "mencoes": 8,
-          "evidencias_comentarios": 0,
-          "bairros_afetados": [],
-          "fontes_distintas": [
-            "taroba.com.br",
-            "Instagram",
-            "gazetadoparana.com.br"
-          ],
-          "canais": [
-            "noticias",
-            "instagram"
-          ],
-          "urgencias_altas": 7,
-          "status": {
-            "em_atendimento": 1,
-            "aberto": 7
-          },
-          "desfechos": {
-            "com_resposta": 8
-          },
-          "primeira_data": "2026-12-24",
-          "ultima_data": "2026-12-28",
-          "dias_recorrencia": 5,
-          "itens": [
-            {
-              "id": "londrina-vazamento-oito-dias-conserto-taroba-2026-12-28",
-              "titulo": "Vazamento que durava oito dias começa a ser consertado em Londrina",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "em_atendimento",
-              "url": "https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "agua-londrina-vazamento-oito-dias-2026-12-28"
-            },
-            {
-              "id": "londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27",
-              "titulo": "Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim",
-              "data_publicacao": "2026-12-27T20:26:44-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DheGhWiRdKp/",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            },
-            {
-              "id": "londrina-falta-agua-protesto-maicon-2026-12-27",
-              "titulo": "Post de fiscalização protesta contra falta de água diária em Londrina, inclusive no Natal",
-              "data_publicacao": "2026-12-27T10:29:56-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/p/DhdCbOaxk9J/",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            },
-            {
-              "id": "londrina-vazamento-rua-falta-agua-2026-12-26",
-              "titulo": "Em casa falta água, mas vazamento jorra em rua de Londrina",
-              "data_publicacao": "2026-12-26T09:31:28-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "LondrinaPod (@londrinapod)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhaWz1OOF66/",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            },
-            {
-              "id": "londrina-cobranca-falta-agua-luz-natal-gazeta-parana-2026-12-26",
-              "titulo": "Ratinho Junior deve explicar falta de água e luz no Paraná",
-              "data_publicacao": "2026-12-26T08:59:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "noticias",
-              "fonte": "gazetadoparana.com.br",
-              "autor": "Repórter Gazeta do Paraná",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://gazetadoparana.com.br/publico/ratinho-junior-precisa-explicar-por-que-paranaenses-ainda-ficam-sem-agua-e-luz-apos-quase-oito-anos",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            },
-            {
-              "id": "londrina-falta-agua-natal-cobranca-maicon-2026-12-25",
-              "titulo": "Falta d'água em pleno Natal em Londrina: perfil cobra da Sanepar bairros afetados e previsão de normalização",
-              "data_publicacao": "2026-12-25T19:51:11-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhY42k8RHpj/",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            },
-            {
-              "id": "londrina-falta-agua-natal-continua-2026-12-25",
-              "titulo": "Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar",
-              "data_publicacao": "2026-12-25T13:04:36-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Maicon Denis | Londrina (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://www.instagram.com/p/DhYKiZOxYjv/",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
-            },
-            {
-              "id": "londrina-falta-agua-vespera-natal-2026-12-24",
-              "titulo": "Falta de água em vários bairros de Londrina na véspera de Natal",
-              "data_publicacao": "2026-12-24T18:10:28-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "agua_esgoto",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Maicon Denis (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhWIlPCR39I/",
-              "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24"
             }
           ]
         },
@@ -6994,8 +7579,40 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 20,
+      "total": 22,
       "itens": [
+        {
+          "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+          "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+          "data_publicacao": "2026-12-29T21:15:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "noticias",
+          "fonte": "pacocacomcebola.com.br",
+          "autor": null,
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resposta_anunciada",
+          "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/"
+        },
+        {
+          "id": "londrina-santa-casa-deficit-reorganizacao-2026-12-29",
+          "titulo": "Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês",
+          "data_publicacao": "2026-12-29T18:33:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "canal": "noticias",
+          "fonte": "bonde.com.br",
+          "autor": "Bruno Souza",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "em_atendimento",
+          "url": "https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes"
+        },
         {
           "id": "londrina-cirurgias-eletivas-fila-zerada-2026-12-29",
           "titulo": "Secretaria de Saúde de Londrina diz ter zerado fila de espera de cirurgias eletivas em 2026",
@@ -7320,8 +7937,40 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 51,
+      "total": 53,
       "itens": [
+        {
+          "id": "londrina-vazamento-rua-capivari-2026-12-29",
+          "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+          "data_publicacao": "2026-12-29T18:05:28-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "LondrinaPod (@londrinapod)",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhjACqQOzpm/"
+        },
+        {
+          "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+          "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+          "data_publicacao": "2026-12-29T15:28:45-03:00",
+          "cidade": "Londrina",
+          "bairro": "Jardim Colúmbia",
+          "categoria": "limpeza_urbana",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhiuMhIBk09/"
+        },
         {
           "id": "londrina-entidades-pagamentos-janeiro-2026-12-29",
           "titulo": "Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro",
@@ -8141,22 +8790,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 102 registros coletados, o tema dominante no ranking é Obras e viário (20 de 73 itens do ranking), e Londrina concentra o maior volume (74 registros). A percepção predominante é crítico (73.5% dos registros), com 48 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (32 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 18 com resposta ou atendimento registrado, 8 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 11 menções em 6 dia(s); 9 agrupamento(s) reúnem 49 dos 73 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 106 registros coletados, o tema dominante no ranking é Obras e viário (20 de 75 itens do ranking), e Londrina concentra o maior volume (78 registros). A percepção predominante é crítico (74.5% dos registros), com 50 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (34 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 23 com resposta ou atendimento registrado, 4 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 11 menções em 6 dia(s); 9 agrupamento(s) reúnem 50 dos 75 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 20,
-        "percentual_ranking": 27.4
+        "percentual_ranking": 26.7
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 74
+        "contagem": 78
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 48,
+      "urgencias_altas_abertas": 50,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 32
+        "contagem": 34
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
@@ -8174,6 +8823,143 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+      "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+      "resumo": "Desfecho da tramitação: matéria do Paçoca com Cebola de 29/12/2026 às 21:15 registra aprovação do aumento da Taxa de Coleta de Lixo com teto de 50%. Bonde (17:05, antes da janela) e Portal Verdade (30/12) relatam o mesmo desfecho; não é resolução de demanda de coleta, é a decisão legislativa sobre o reajuste.",
+      "data_publicacao": "2026-12-29T21:15:00-03:00",
+      "data_fato": "2026-12-29",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "pacocacomcebola.com.br",
+      "autor": null,
+      "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa_coleta_lixo",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "taxa de lixo",
+        "Câmara de Londrina",
+        "teto de 50%"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "resposta_anunciada",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": [
+        {
+          "nome": "bonde.com.br",
+          "titulo": "Câmara de Londrina aprova novo limite de aumento da taxa de lixo",
+          "canal": "noticias",
+          "data": "2026-12-29T17:05:00-03:00",
+          "url": "https://www.bonde.com.br/bondenews/londrina/camara-de-londrina-aprova-novo-limite-de-aumento-da-taxa-de-lixo",
+          "tipo": "fonte",
+          "resumo": "Mesmo desfecho, publicado antes da janela desta coleta.",
+          "bairro": null,
+          "autor": null
+        }
+      ]
+    },
+    {
+      "id": "londrina-santa-casa-deficit-reorganizacao-2026-12-29",
+      "titulo": "Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês",
+      "resumo": "Atualização do caso Santa Casa: parte do 13º salário dos funcionários ainda pendente, Prefeitura antecipou R$ 1,5 milhão, estoques de insumos no limite e urgência/internação operando normalmente, segundo o Bonde em 29/12/2026 às 18:33. Não confirma pagamento integral, por isso não é resolvido.",
+      "data_publicacao": "2026-12-29T18:33:00-03:00",
+      "data_fato": "2026-12-29",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "bonde.com.br",
+      "autor": "Bruno Souza",
+      "url": "https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Santa Casa de Londrina",
+      "categoria": "saude",
+      "subcategoria": "santa_casa_pagamentos",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "Santa Casa",
+        "déficit",
+        "13º salário"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "saude-londrina-santa-casa-pagamentos",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-vazamento-rua-capivari-2026-12-29",
+      "titulo": "Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina",
+      "resumo": "Vídeo do LondrinaPod em 29/12/2026 às 18:05 mostra água escorrendo de vazamento/buraco na Rua Capivari; relato diz que moradores estão sem água em casa, que vários pedidos foram feitos há dias sem resposta e cobra a Sanepar. Agrupado ao cluster da falta de água do Natal.",
+      "data_publicacao": "2026-12-29T18:05:28-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "LondrinaPod (@londrinapod)",
+      "url": "https://www.instagram.com/reel/DhjACqQOzpm/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "Rua Capivari",
+      "categoria": "agua_esgoto",
+      "subcategoria": "vazamento_falta_agua",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "110 curtidas",
+      "palavras_chave": [
+        "vazamento",
+        "falta de água",
+        "Sanepar",
+        "#londrina"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "agua-londrina-falta-vespera-natal-2026-12-24",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+      "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+      "resumo": "Post do Duarte News em 29/12/2026 às 15:28 (antes da janela, ainda não salvo) relata moradores do Jardim Colúmbia reclamando de lixo acumulado há 9 dias sem coleta, com foto de sacos na calçada. Agrupado ao cluster da coleta pós-Natal em Londrina.",
+      "data_publicacao": "2026-12-29T15:28:45-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+      "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+      "cidade": "Londrina",
+      "bairro": "Jardim Colúmbia",
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta_lixo_atrasada",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "coleta de lixo",
+        "Jardim Colúmbia",
+        "#londrina"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
       "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
