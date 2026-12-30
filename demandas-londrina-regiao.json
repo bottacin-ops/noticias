@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-30T15:50:16.023Z",
+  "gerado_em": "2026-12-30T21:50:11.931Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -213,23 +213,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 109,
-  "total_ranking": 77,
+  "total": 113,
+  "total_ranking": 79,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 109,
+      "total": 113,
       "favoravel": {
         "contagem": 3,
-        "percentual": 2.8
+        "percentual": 2.7
       },
       "neutro": {
-        "contagem": 24,
-        "percentual": 22
+        "contagem": 26,
+        "percentual": 23
       },
       "critico": {
-        "contagem": 82,
-        "percentual": 75.2
+        "contagem": 84,
+        "percentual": 74.3
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -238,62 +238,62 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 20,
-        "percentual_ranking": 26
+        "contagem": 21,
+        "percentual_ranking": 26.6
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 19,
-        "percentual_ranking": 24.7
+        "percentual_ranking": 24.1
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 13,
-        "percentual_ranking": 16.9
+        "percentual_ranking": 16.5
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 9.1
+        "percentual_ranking": 8.9
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
-        "contagem": 5,
-        "percentual_ranking": 6.5
+        "contagem": 6,
+        "percentual_ranking": 7.6
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 3,
-        "percentual_ranking": 3.9
+        "percentual_ranking": 3.8
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 2,
-        "percentual_ranking": 2.6
+        "percentual_ranking": 2.5
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 2.6
+        "percentual_ranking": 2.5
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 2.6
+        "percentual_ranking": 2.5
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 2.6
+        "percentual_ranking": 2.5
       },
       {
         "categoria": "energia",
@@ -311,7 +311,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 35
+        "contagem": 37
       },
       {
         "fonte": "taroba.com.br",
@@ -319,7 +319,7 @@
       },
       {
         "fonte": "portalverdade.com.br",
-        "contagem": 9
+        "contagem": 10
       },
       {
         "fonte": "folhadelondrina.com.br",
@@ -330,12 +330,12 @@
         "contagem": 6
       },
       {
-        "fonte": "Facebook",
+        "fonte": "bonde.com.br",
         "contagem": 5
       },
       {
-        "fonte": "bonde.com.br",
-        "contagem": 4
+        "fonte": "Facebook",
+        "contagem": 5
       },
       {
         "fonte": "Câmara Municipal de Londrina (cml.pr.gov.br)",
@@ -413,11 +413,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 53
+        "contagem": 55
       },
       {
         "canal": "instagram",
-        "contagem": 36
+        "contagem": 38
       },
       {
         "canal": "site_oficial",
@@ -435,7 +435,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 81
+        "contagem": 85
       },
       {
         "cidade": "Ibiporã",
@@ -457,7 +457,7 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 23
+        "contagem": 27
       },
       {
         "termo": "sanepar",
@@ -473,15 +473,19 @@
       },
       {
         "termo": "buracos",
-        "contagem": 8
+        "contagem": 9
       },
       {
         "termo": "coleta de lixo",
-        "contagem": 8
+        "contagem": 9
       },
       {
         "termo": "natal",
         "contagem": 8
+      },
+      {
+        "termo": "taxa de lixo",
+        "contagem": 7
       },
       {
         "termo": "asfalto",
@@ -493,10 +497,6 @@
       },
       {
         "termo": "samae",
-        "contagem": 6
-      },
-      {
-        "termo": "taxa de lixo",
         "contagem": 6
       },
       {
@@ -560,6 +560,10 @@
         "contagem": 3
       },
       {
+        "termo": "cmtu",
+        "contagem": 3
+      },
+      {
         "termo": "copel",
         "contagem": 3
       },
@@ -613,10 +617,6 @@
       },
       {
         "termo": "assistência social",
-        "contagem": 2
-      },
-      {
-        "termo": "cmtu",
         "contagem": 2
       },
       {
@@ -689,6 +689,10 @@
       },
       {
         "termo": "transporte escolar",
+        "contagem": 2
+      },
+      {
+        "termo": "vereador",
         "contagem": 2
       },
       {
@@ -928,6 +932,10 @@
         "contagem": 1
       },
       {
+        "termo": "demora atendimento",
+        "contagem": 1
+      },
+      {
         "termo": "denúncias",
         "contagem": 1
       },
@@ -957,6 +965,10 @@
       },
       {
         "termo": "entidades idosos",
+        "contagem": 1
+      },
+      {
+        "termo": "entulho",
         "contagem": 1
       },
       {
@@ -1160,6 +1172,10 @@
         "contagem": 1
       },
       {
+        "termo": "marcelooguido",
+        "contagem": 1
+      },
+      {
         "termo": "material cortante",
         "contagem": 1
       },
@@ -1236,6 +1252,10 @@
         "contagem": 1
       },
       {
+        "termo": "obras viário",
+        "contagem": 1
+      },
+      {
         "termo": "pagamentos de janeiro",
         "contagem": 1
       },
@@ -1261,6 +1281,10 @@
       },
       {
         "termo": "pista de corrida",
+        "contagem": 1
+      },
+      {
+        "termo": "pl 282/2026",
         "contagem": 1
       },
       {
@@ -1404,6 +1428,10 @@
         "contagem": 1
       },
       {
+        "termo": "rua esburacada",
+        "contagem": 1
+      },
+      {
         "termo": "rua estados unidos",
         "contagem": 1
       },
@@ -1437,6 +1465,10 @@
       },
       {
         "termo": "santos dumont",
+        "contagem": 1
+      },
+      {
+        "termo": "saúde pública",
         "contagem": 1
       },
       {
@@ -1480,6 +1512,10 @@
         "contagem": 1
       },
       {
+        "termo": "upa centro",
+        "contagem": 1
+      },
+      {
         "termo": "urgência",
         "contagem": 1
       },
@@ -1488,7 +1524,7 @@
         "contagem": 1
       },
       {
-        "termo": "vereador",
+        "termo": "ventilação",
         "contagem": 1
       },
       {
@@ -1634,6 +1670,10 @@
         "contagem": 1
       },
       {
+        "autor": "Marcelo Oguido (@marcelooguido)",
+        "contagem": 1
+      },
+      {
         "autor": "Mariadelourdes Beraldo (@beraldomariadelourdes)",
         "contagem": 1
       },
@@ -1654,11 +1694,19 @@
         "contagem": 1
       },
       {
+        "autor": "Oyamada (@marcos.oyamada)",
+        "contagem": 1
+      },
+      {
         "autor": "Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti",
         "contagem": 1
       },
       {
         "autor": "Rafael Couto Piza",
+        "contagem": 1
+      },
+      {
+        "autor": "Redação Bonde",
         "contagem": 1
       },
       {
@@ -1705,17 +1753,59 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 77,
+        "demandas_ranking": 79,
         "resolvidas": 1,
         "cobranca_ativa": 4,
-        "com_resposta": 23,
-        "somente_indicacao": 4,
-        "sem_resposta_registrada": 45,
-        "respostas_oficiais": 11,
-        "indicacoes": 11,
+        "com_resposta": 29,
+        "somente_indicacao": 3,
+        "sem_resposta_registrada": 42,
+        "respostas_oficiais": 12,
+        "indicacoes": 12,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+            "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+            "data_publicacao": "2026-12-30T13:35:01-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "obras_viario",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Oyamada (@marcos.oyamada)",
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
+            "cluster_id": "viario-londrina-generalizado"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-buracos-generalizados-uber",
+              "titulo": "Buracos generalizados e carro de aplicativo preso em cratera",
+              "data_publicacao": "2026-12-14",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Janete (@janete_em_londrina)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dg8kkHrimkF/",
+              "cluster_id": "viario-londrina-generalizado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
@@ -1734,8 +1824,47 @@
             "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
@@ -1812,8 +1941,47 @@
             "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
@@ -1870,6 +2038,29 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-upa-centro-demora-ventilacao-2026-12-30",
+            "titulo": "Pacientes reclamam de demora e falta de ventilação em UPA de Londrina",
+            "data_publicacao": "2026-12-30",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "saude",
+            "canal": "noticias",
+            "fonte": "portalverdade.com.br",
+            "autor": null,
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/",
+            "cluster_id": "saude-londrina-upa-centro-demora-ventilacao-2026-12-30"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
           "cobrancas_ativas": []
         },
         {
@@ -2096,8 +2287,47 @@
             "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
@@ -2174,8 +2404,28 @@
             "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
             {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
@@ -2656,8 +2906,47 @@
             "url": "https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-coletores-acidentes"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            },
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            }
+          ],
           "mesmo_fato": [],
           "cobrancas_ativas": []
         },
@@ -2681,6 +2970,25 @@
           },
           "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
               "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
@@ -3445,6 +3753,25 @@
           },
           "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
               "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
@@ -5167,6 +5494,25 @@
           "desfecho": "com_resposta",
           "respostas": [
             {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
               "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
               "data_publicacao": "2026-12-29T21:15:00-03:00",
@@ -5203,6 +5549,25 @@
               "cluster_id": "limpeza-londrina-taxa-lixo",
               "vinculo": "confirmado",
               "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
             }
           ],
           "mesmo_fato": [
@@ -5456,6 +5821,25 @@
           },
           "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
               "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
@@ -6027,7 +6411,26 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+              "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+              "data_publicacao": "2026-12-30T13:35:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Oyamada (@marcos.oyamada)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
+              "cluster_id": "viario-londrina-generalizado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -6117,8 +6520,27 @@
             "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
             "cluster_id": "limpeza-londrina-norte-shopping"
           },
-          "desfecho": "somente_indicacao",
+          "desfecho": "com_resposta",
           "respostas": [
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: cmtu"
+            },
             {
               "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
               "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
@@ -6634,8 +7056,8 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 9,
-      "itens_agrupados": 52,
-      "itens_ranking": 77,
+      "itens_agrupados": 54,
+      "itens_ranking": 79,
       "itens_sem_agrupamento": 25,
       "agrupamentos": [
         {
@@ -6643,7 +7065,7 @@
           "bairro": null,
           "categoria": "obras_viario",
           "rotulo": "Obras e viário",
-          "mencoes": 11,
+          "mencoes": 12,
           "evidencias_comentarios": 0,
           "bairros_afetados": [],
           "fontes_distintas": [
@@ -6658,16 +7080,33 @@
           ],
           "urgencias_altas": 7,
           "status": {
-            "aberto": 11
+            "aberto": 12
           },
           "desfechos": {
-            "somente_indicacao": 2,
-            "sem_resposta_registrada": 9
+            "sem_resposta_registrada": 10,
+            "somente_indicacao": 2
           },
           "primeira_data": "2026-12-14",
-          "ultima_data": "2026-12-25",
-          "dias_recorrencia": 6,
+          "ultima_data": "2026-12-30",
+          "dias_recorrencia": 7,
           "itens": [
+            {
+              "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+              "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+              "data_publicacao": "2026-12-30T13:35:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Oyamada (@marcos.oyamada)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
+              "cluster_id": "viario-londrina-generalizado"
+            },
             {
               "id": "londrina-buracos-rua-vasco-da-gama",
               "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
@@ -6885,9 +7324,8 @@
             "resolvido": 1
           },
           "desfechos": {
-            "sem_resposta_registrada": 5,
-            "com_resposta": 4,
-            "somente_indicacao": 1
+            "com_resposta": 9,
+            "sem_resposta_registrada": 1
           },
           "primeira_data": "2026-11-30",
           "ultima_data": "2026-12-30",
@@ -7250,6 +7688,125 @@
           ]
         },
         {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "rotulo": "Saúde",
+          "mencoes": 5,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "portalverdade.com.br",
+            "taroba.com.br",
+            "Threads",
+            "Instagram"
+          ],
+          "canais": [
+            "noticias",
+            "threads",
+            "instagram"
+          ],
+          "urgencias_altas": 5,
+          "status": {
+            "aberto": 4,
+            "em_atendimento": 1
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 1,
+            "com_resposta": 4
+          },
+          "primeira_data": "2026-12-15",
+          "ultima_data": "2026-12-30",
+          "dias_recorrencia": 5,
+          "itens": [
+            {
+              "id": "londrina-upa-centro-demora-ventilacao-2026-12-30",
+              "titulo": "Pacientes reclamam de demora e falta de ventilação em UPA de Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/",
+              "cluster_id": "saude-londrina-upa-centro-demora-ventilacao-2026-12-30"
+            },
+            {
+              "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
+              "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
+              "data_publicacao": "2026-12-24",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Redação Portal Verdade",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos"
+            },
+            {
+              "id": "londrina-santa-casa-paralisacao-pagamento",
+              "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
+              "cluster_id": "saude-londrina-santa-casa-pagamentos"
+            },
+            {
+              "id": "londrina-medicamentos-ubs-medicos",
+              "titulo": "Falta de medicamentos, fechamento de UBS e falta de médicos",
+              "data_publicacao": "2026-12-16",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "threads",
+              "fonte": "Threads",
+              "autor": "Adriana Adami (@adrikadr)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "em_atendimento",
+              "url": "https://www.threads.com/@adrikadr/post/DhBOcptkSjy",
+              "cluster_id": "saude-londrina-centrofarma-medicamentos"
+            },
+            {
+              "id": "londrina-espera-atendimento-especializado",
+              "titulo": "Espera prolongada por atendimento especializado",
+              "data_publicacao": "2026-12-15",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "saude",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dg-voZIAYNL/",
+              "cluster_id": "saude-londrina-fila-especializada"
+            }
+          ]
+        },
+        {
           "cidade": "Ibiporã",
           "bairro": null,
           "categoria": "agua_esgoto",
@@ -7484,107 +8041,6 @@
               "status": "nao_informado",
               "url": "https://www.bonde.com.br/bonde-news/motoristas-do-transporte-coletivo-fazem-paralisacao-pontual-em-londrina",
               "cluster_id": "londrina-transporte-repasse"
-            }
-          ]
-        },
-        {
-          "cidade": "Londrina",
-          "bairro": null,
-          "categoria": "saude",
-          "rotulo": "Saúde",
-          "mencoes": 4,
-          "evidencias_comentarios": 0,
-          "bairros_afetados": [],
-          "fontes_distintas": [
-            "portalverdade.com.br",
-            "taroba.com.br",
-            "Threads",
-            "Instagram"
-          ],
-          "canais": [
-            "noticias",
-            "threads",
-            "instagram"
-          ],
-          "urgencias_altas": 4,
-          "status": {
-            "aberto": 3,
-            "em_atendimento": 1
-          },
-          "desfechos": {
-            "com_resposta": 4
-          },
-          "primeira_data": "2026-12-15",
-          "ultima_data": "2026-12-24",
-          "dias_recorrencia": 4,
-          "itens": [
-            {
-              "id": "londrina-santa-casa-protesto-assembleia-greve-2026-12-24",
-              "titulo": "Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)",
-              "data_publicacao": "2026-12-24",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "saude",
-              "canal": "noticias",
-              "fonte": "portalverdade.com.br",
-              "autor": "Redação Portal Verdade",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/",
-              "cluster_id": "saude-londrina-santa-casa-pagamentos"
-            },
-            {
-              "id": "londrina-santa-casa-paralisacao-pagamento",
-              "titulo": "Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "saude",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5",
-              "cluster_id": "saude-londrina-santa-casa-pagamentos"
-            },
-            {
-              "id": "londrina-medicamentos-ubs-medicos",
-              "titulo": "Falta de medicamentos, fechamento de UBS e falta de médicos",
-              "data_publicacao": "2026-12-16",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "saude",
-              "canal": "threads",
-              "fonte": "Threads",
-              "autor": "Adriana Adami (@adrikadr)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "em_atendimento",
-              "url": "https://www.threads.com/@adrikadr/post/DhBOcptkSjy",
-              "cluster_id": "saude-londrina-centrofarma-medicamentos"
-            },
-            {
-              "id": "londrina-espera-atendimento-especializado",
-              "titulo": "Espera prolongada por atendimento especializado",
-              "data_publicacao": "2026-12-15",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "saude",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://www.instagram.com/p/Dg-voZIAYNL/",
-              "cluster_id": "saude-londrina-fila-especializada"
             }
           ]
         },
@@ -7859,8 +8315,40 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 22,
+      "total": 24,
       "itens": [
+        {
+          "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+          "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+          "data_publicacao": "2026-12-30T17:05:59-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Marcelo Oguido (@marcelooguido)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "proxy_legislativo",
+          "status": "resposta_anunciada",
+          "url": "https://www.instagram.com/reel/DhldhaCy5i8/"
+        },
+        {
+          "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+          "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+          "data_publicacao": "2026-12-30T16:35:00-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "noticias",
+          "fonte": "bonde.com.br",
+          "autor": "Redação Bonde",
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "em_atendimento",
+          "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu"
+        },
         {
           "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
           "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
@@ -8217,8 +8705,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 55,
+      "total": 57,
       "itens": [
+        {
+          "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+          "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+          "data_publicacao": "2026-12-30T13:35:01-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Oyamada (@marcos.oyamada)",
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhlF7cJBPhi/"
+        },
         {
           "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
           "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
@@ -8250,6 +8754,22 @@
           "tipo_sinal": "demanda_cidada_direta",
           "status": "aberto",
           "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/"
+        },
+        {
+          "id": "londrina-upa-centro-demora-ventilacao-2026-12-30",
+          "titulo": "Pacientes reclamam de demora e falta de ventilação em UPA de Londrina",
+          "data_publicacao": "2026-12-30",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "saude",
+          "canal": "noticias",
+          "fonte": "portalverdade.com.br",
+          "autor": null,
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/"
         },
         {
           "id": "londrina-vazamento-rua-capivari-2026-12-29",
@@ -9102,31 +9622,31 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 109 registros coletados, o tema dominante no ranking é Obras e viário (20 de 77 itens do ranking), e Londrina concentra o maior volume (81 registros). A percepção predominante é crítico (75.2% dos registros), com 52 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (35 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 23 com resposta ou atendimento registrado, 4 só com indicação de vereador e 45 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 11 menções em 6 dia(s); 9 agrupamento(s) reúnem 52 dos 77 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 113 registros coletados, o tema dominante no ranking é Obras e viário (21 de 79 itens do ranking), e Londrina concentra o maior volume (85 registros). A percepção predominante é crítico (74.3% dos registros), com 53 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (37 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 12 menções em 7 dia(s); 9 agrupamento(s) reúnem 54 dos 79 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 20,
-        "percentual_ranking": 26
+        "contagem": 21,
+        "percentual_ranking": 26.6
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 81
+        "contagem": 85
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 52,
+      "urgencias_altas_abertas": 53,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 35
+        "contagem": 37
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
         "bairro": null,
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "mencoes": 11,
+        "mencoes": 12,
         "evidencias_comentarios": 0,
-        "dias_recorrencia": 6
+        "dias_recorrencia": 7
       },
       "sinais_fracos_na_fila": 2,
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
@@ -9135,6 +9655,115 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+      "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+      "resumo": "Em post de 30/12/2026, o vereador Marcelo Oguido afirma que suas duas emendas ao PL 282/2026 (Taxa de Lixo), votado em 29/12, foram aprovadas: a Emenda nº 5 limita o aumento a no máximo 25% em relação ao ano anterior (11 a 6) e a Emenda nº 6 define critérios/limite de cobrança, teto vinculado ao valor venal/IPTU e valor mínimo da Taxa Social (13 a 4). Atualização legislativa do fato já salvo da taxa de lixo; não é resolução da cobrança.",
+      "data_publicacao": "2026-12-30T17:05:59-03:00",
+      "data_fato": "2026-12-29",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Marcelo Oguido (@marcelooguido)",
+      "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa de coleta de lixo",
+      "urgencia": "media",
+      "sentimento": "neutro",
+      "engajamento": "22 curtidas, 3 comentários (visível na coleta)",
+      "palavras_chave": [
+        "taxa de lixo",
+        "PL 282/2026",
+        "#londrina",
+        "#marcelooguido",
+        "#vereador"
+      ],
+      "tipo_sinal": "proxy_legislativo",
+      "confianca": "media",
+      "status": "resposta_anunciada",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+      "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+      "resumo": "Resposta oficial cruzada à demanda de coleta pós-Natal já salva: a CMTU atribuiu os atrasos ao volume extra após o Natal (50 toneladas/dia a mais; 750 toneladas coletadas no período contra 700 previstas), afirmou que nenhum bairro está sem coleta no momento e previu normalização até quinta-feira (31/12), com coleta também na sexta (01/01) e equipes extras na segunda (04/01) na área central, conforme a matéria. É previsão/posicionamento em execução, não conclusão confirmada.",
+      "data_publicacao": "2026-12-30T16:35:00-03:00",
+      "data_fato": "2026-12-30",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "bonde.com.br",
+      "autor": "Redação Bonde",
+      "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta de lixo pós-Natal",
+      "urgencia": "alta",
+      "sentimento": "neutro",
+      "engajamento": null,
+      "palavras_chave": [
+        "coleta de lixo",
+        "CMTU",
+        "entulho",
+        "Londrina"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": [
+        {
+          "nome": "taroba.com.br (via Google Notícias)",
+          "titulo": "CMTU prevê normalizar coleta de lixo até quinta-feira em Londrina",
+          "canal": "noticias",
+          "data": null,
+          "url": "https://news.google.com/read/CBMiqAFBVV95cUxQODFGX05Wc2Y2bG8wclVheV9NeFNxdXRBdnNXM3BiWWEtUnpycS1Ya1RiUUpIVExnUUc3aVhad2pKMjdUamZpQXFfWnVXa2JVUHA1UE5VdElUVHg3djJhSWZIeGgzMm9NZTFiNzJXQ09BNzVXTUhXc0ZtRF8xcGdLeERMc1hxc0dBSGtJOFgzbFU0c1pUUDUyR0RZTGtlM2hwNEMzdS1RZ3Y?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+          "tipo": "fonte",
+          "resumo": "Mesma resposta oficial, exibida no Google Notícias do Tarobá como de 5 horas antes da coleta.",
+          "bairro": null,
+          "autor": null
+        }
+      ]
+    },
+    {
+      "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+      "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+      "resumo": "Vídeo publicado em 30/12/2026 à tarde traz o texto em tela 'Muitos buracos nas ruas de Londrina', sem bairro ou rua identificados na legenda (legenda vazia). Relato direto de deterioração viária generalizada, no mesmo foco recorrente de buracos já salvo.",
+      "data_publicacao": "2026-12-30T13:35:01-03:00",
+      "data_fato": "2026-12-30",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Oyamada (@marcos.oyamada)",
+      "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "obras_viario",
+      "subcategoria": "buracos nas ruas",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": "12 curtidas, 0 comentários (visível na coleta)",
+      "palavras_chave": [
+        "buracos",
+        "rua esburacada",
+        "Londrina",
+        "obras viário"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-generalizado",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
       "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
@@ -9226,6 +9855,51 @@
       "cluster_id": "seguranca-londrina-violencia-mulher-festas-2026-12-30",
       "incluir_no_ranking": false,
       "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-upa-centro-demora-ventilacao-2026-12-30",
+      "titulo": "Pacientes reclamam de demora e falta de ventilação em UPA de Londrina",
+      "resumo": "Pacientes da UPA Centro relataram espera superior a 3 horas, corredores cheios e ventilação precária/calor. A Secretaria Municipal de Saúde informou que o atendimento segue classificação de risco e que a manutenção do ar-condicionado é feita a cada 30 dias, com inspeção preventiva programada. Matéria datada de 30/12/2026, sem horário visível; a versão do Tarobá no Google Notícias aparecia como de 22 horas antes da coleta.",
+      "data_publicacao": "2026-12-30",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "portalverdade.com.br",
+      "autor": null,
+      "url": "https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": "UPA Centro",
+      "categoria": "saude",
+      "subcategoria": "demora e ventilação em UPA",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "UPA Centro",
+        "demora atendimento",
+        "ventilação",
+        "saúde pública",
+        "Londrina"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "saude-londrina-upa-centro-demora-ventilacao-2026-12-30",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "taroba.com.br (via Google Notícias)",
+          "titulo": "Pacientes reclamam de demora e falta de ventilação em UPA de Londrina",
+          "canal": "noticias",
+          "data": null,
+          "url": "https://news.google.com/read/CBMiqwFBVV95cUxQdkp1eXdhMHV4bFc0WHB1alpYSk9yejBoMDY4elZ2bVhYM1FteUVSaXJPTXdtdllNV3VCZmxFSURhZVlqQjdMWWRMTk5lZHMxQ2xRdFZOUXAzWm9WMEk0dEhtRDZRZGpvdk9fRDFtNUh0N3d6VXpOUlNFWXZfZlFydExCTkpNZ2wxc1c0eGhIR084anNiTWNoeUNPNGwyWS1PaU1BdFVpWC0zaFk?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+          "tipo": "fonte",
+          "resumo": "Mesmo fato, versão original do Tarobá exibida no Google Notícias como de 22 horas antes da coleta.",
+          "bairro": null,
+          "autor": null
+        }
+      ]
     },
     {
       "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
