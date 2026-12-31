@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-31T09:50:23.776Z" total="117" total_ranking="80">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-31T15:50:15.002Z" total="121" total_ranking="83">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -23,35 +23,35 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>117</total>
-      <favoravel contagem="3" percentual="2.6"/>
-      <neutro contagem="26" percentual="22.2"/>
-      <critico contagem="88" percentual="75.2"/>
+      <total>121</total>
+      <favoravel contagem="4" percentual="3.3"/>
+      <neutro contagem="26" percentual="21.5"/>
+      <critico contagem="91" percentual="75.2"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="21" percentual_ranking="26.3">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="19" percentual_ranking="23.8">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="13" percentual_ranking="16.3">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="7" percentual_ranking="8.8">Saúde</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="8.8">Transporte</tema>
-      <tema categoria="seguranca" contagem="3" percentual_ranking="3.8">Segurança</tema>
-      <tema categoria="assistencia_social" contagem="2" percentual_ranking="2.5">Assistência social</tema>
-      <tema categoria="esporte_lazer" contagem="2" percentual_ranking="2.5">Esporte e lazer</tema>
-      <tema categoria="iluminacao" contagem="2" percentual_ranking="2.5">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="2.5">Serviços públicos</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="1.3">Energia</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.3">Meio ambiente</tema>
+      <tema categoria="obras_viario" contagem="21" percentual_ranking="25.3">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="19" percentual_ranking="22.9">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="15" percentual_ranking="18.1">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="8" percentual_ranking="9.6">Saúde</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="8.4">Transporte</tema>
+      <tema categoria="seguranca" contagem="3" percentual_ranking="3.6">Segurança</tema>
+      <tema categoria="assistencia_social" contagem="2" percentual_ranking="2.4">Assistência social</tema>
+      <tema categoria="esporte_lazer" contagem="2" percentual_ranking="2.4">Esporte e lazer</tema>
+      <tema categoria="iluminacao" contagem="2" percentual_ranking="2.4">Iluminação</tema>
+      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="2.4">Serviços públicos</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="1.2">Energia</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.2">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="38">Instagram</fonte>
-      <fonte contagem="12">taroba.com.br</fonte>
+      <fonte contagem="39">Instagram</fonte>
+      <fonte contagem="13">taroba.com.br</fonte>
       <fonte contagem="10">portalverdade.com.br</fonte>
       <fonte contagem="7">folhadelondrina.com.br</fonte>
+      <fonte contagem="7">pacocacomcebola.com.br</fonte>
+      <fonte contagem="6">bonde.com.br</fonte>
       <fonte contagem="6">Facebook</fonte>
-      <fonte contagem="6">pacocacomcebola.com.br</fonte>
-      <fonte contagem="5">bonde.com.br</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">gazetadoparana.com.br</fonte>
@@ -73,16 +73,16 @@
       <fonte contagem="1">temlondrina.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="57">noticias</canal>
-      <canal contagem="39">instagram</canal>
+      <canal contagem="60">noticias</canal>
+      <canal contagem="40">instagram</canal>
       <canal contagem="12">site_oficial</canal>
       <canal contagem="6">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="89">Londrina</cidade>
+      <cidade contagem="92">Londrina</cidade>
       <cidade contagem="11">Ibiporã</cidade>
-      <cidade contagem="7">Cambé</cidade>
+      <cidade contagem="8">Cambé</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
@@ -90,8 +90,8 @@
       <termo contagem="27">londrina</termo>
       <termo contagem="19">sanepar</termo>
       <termo contagem="16">falta de água</termo>
+      <termo contagem="12">coleta de lixo</termo>
       <termo contagem="10">buraco</termo>
-      <termo contagem="10">coleta de lixo</termo>
       <termo contagem="9">buracos</termo>
       <termo contagem="8">natal</termo>
       <termo contagem="8">taxa de lixo</termo>
@@ -101,39 +101,43 @@
       <termo contagem="5">cambé</termo>
       <termo contagem="5">drenagem</termo>
       <termo contagem="5">repasse</termo>
+      <termo contagem="5">santa casa</termo>
+      <termo contagem="5">transporte coletivo</termo>
       <termo contagem="5">vazamento</termo>
       <termo contagem="4">abastecimento</termo>
       <termo contagem="4">alagamento</termo>
+      <termo contagem="4">cmtu</termo>
       <termo contagem="4">fiscalização</termo>
+      <termo contagem="4">greve</termo>
       <termo contagem="4">ibiporã</termo>
+      <termo contagem="4">lixo acumulado</termo>
       <termo contagem="4">manutenção</termo>
       <termo contagem="4">paralisação</termo>
-      <termo contagem="4">santa casa</termo>
-      <termo contagem="4">transporte coletivo</termo>
       <termo contagem="4">ubs</termo>
       <termo contagem="3">câmara</termo>
       <termo contagem="3">câmara de londrina</termo>
-      <termo contagem="3">cmtu</termo>
       <termo contagem="3">copel</termo>
       <termo contagem="3">faltadeagua</termo>
-      <termo contagem="3">greve</termo>
-      <termo contagem="3">lixo acumulado</termo>
       <termo contagem="3">ministério público</termo>
       <termo contagem="3">onda de calor</termo>
       <termo contagem="3">saúde</termo>
       <termo contagem="3">segurança</termo>
       <termo contagem="3">tapa-buraco</termo>
       <termo contagem="3">zona sul</termo>
+      <termo contagem="2">13º salário</termo>
       <termo contagem="2">água</termo>
       <termo contagem="2">ana rosa</termo>
       <termo contagem="2">assembleia</termo>
       <termo contagem="2">assistência social</termo>
+      <termo contagem="2">atraso</termo>
+      <termo contagem="2">cambe</termo>
       <termo contagem="2">crateras</termo>
       <termo contagem="2">escola</termo>
       <termo contagem="2">espera</termo>
       <termo contagem="2">esporte</termo>
       <termo contagem="2">faltadagua</termo>
       <termo contagem="2">fiscalizacao</termo>
+      <termo contagem="2">frota</termo>
       <termo contagem="2">ibipora</termo>
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
@@ -145,6 +149,7 @@
       <termo contagem="2">recesso</termo>
       <termo contagem="2">recurso</termo>
       <termo contagem="2">saude</termo>
+      <termo contagem="2">subsídio</termo>
       <termo contagem="2">superlotação</termo>
       <termo contagem="2">transporte escolar</termo>
       <termo contagem="2">upa centro</termo>
@@ -152,7 +157,6 @@
       <termo contagem="2">vereadores</termo>
       <termo contagem="2">zona norte</termo>
       <termo contagem="1">13º</termo>
-      <termo contagem="1">13º salário</termo>
       <termo contagem="1">acessibilidade</termo>
       <termo contagem="1">acesso a bairros</termo>
       <termo contagem="1">acidente</termo>
@@ -169,7 +173,6 @@
       <termo contagem="1">atendimento a mulheres</termo>
       <termo contagem="1">aterro</termo>
       <termo contagem="1">atolamento</termo>
-      <termo contagem="1">atraso</termo>
       <termo contagem="1">atraso de salários</termo>
       <termo contagem="1">atraso salarial</termo>
       <termo contagem="1">auditoria</termo>
@@ -186,7 +189,6 @@
       <termo contagem="1">cafezal</termo>
       <termo contagem="1">caic</termo>
       <termo contagem="1">calçada</termo>
-      <termo contagem="1">cambe</termo>
       <termo contagem="1">caminhões-pipa</termo>
       <termo contagem="1">campo de futebol</termo>
       <termo contagem="1">cascalho</termo>
@@ -201,6 +203,7 @@
       <termo contagem="1">coletadelixo</termo>
       <termo contagem="1">coletores de lixo</termo>
       <termo contagem="1">comissão de justiça</termo>
+      <termo contagem="1">concessionárias</termo>
       <termo contagem="1">condições insalubres</termo>
       <termo contagem="1">conserto</termo>
       <termo contagem="1">contaminação</termo>
@@ -229,11 +232,11 @@
       <termo contagem="1">fechamento</termo>
       <termo contagem="1">feipe</termo>
       <termo contagem="1">festas de fim de ano</termo>
+      <termo contagem="1">fgts</termo>
       <termo contagem="1">fila</termo>
       <termo contagem="1">fila de espera</termo>
       <termo contagem="1">fogos com estampido</termo>
       <termo contagem="1">força-tarefa</termo>
-      <termo contagem="1">frota</termo>
       <termo contagem="1">furto de fiacao</termo>
       <termo contagem="1">gaeco</termo>
       <termo contagem="1">gerador</termo>
@@ -255,6 +258,7 @@
       <termo contagem="1">jardim campos verdes</termo>
       <termo contagem="1">jardim colúmbia</termo>
       <termo contagem="1">jardim olímpico</termo>
+      <termo contagem="1">jardim santa amaro</termo>
       <termo contagem="1">jardimolimpico</termo>
       <termo contagem="1">jet-ski</termo>
       <termo contagem="1">joão paz</termo>
@@ -323,6 +327,7 @@
       <termo contagem="1">prvias</termo>
       <termo contagem="1">quebec</termo>
       <termo contagem="1">queda de energia</termo>
+      <termo contagem="1">r$ 80 milhões</termo>
       <termo contagem="1">rachadura</termo>
       <termo contagem="1">recape</termo>
       <termo contagem="1">recapeamento</termo>
@@ -355,7 +360,7 @@
       <termo contagem="1">serviços municipais</termo>
       <termo contagem="1">servidores</termo>
       <termo contagem="1">sindserv</termo>
-      <termo contagem="1">subsídio</termo>
+      <termo contagem="1">sinsaúde</termo>
       <termo contagem="1">superlotacao</termo>
       <termo contagem="1">tarifa</termo>
       <termo contagem="1">terceirizadas</termo>
@@ -396,6 +401,7 @@
       <perfil contagem="1">Buracos em Londrina (@buracosemlondrina)</perfil>
       <perfil contagem="1">Carlos Galdeano (@carlosgaldeanotv)</perfil>
       <perfil contagem="1">Chiara Camargo (@chiaracamargo_)</perfil>
+      <perfil contagem="1">Cláudio Osti</perfil>
       <perfil contagem="1">Duarte News (@duarte_news), relato de morador</perfil>
       <perfil contagem="1">DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)</perfil>
       <perfil contagem="1">Eric Fernandes</perfil>
@@ -416,6 +422,7 @@
       <perfil contagem="1">Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</perfil>
       <perfil contagem="1">Rafael Couto Piza</perfil>
       <perfil contagem="1">Redação Bonde</perfil>
+      <perfil contagem="1">Redação Bonde com N.Com</perfil>
       <perfil contagem="1">Redação Portal Verdade</perfil>
       <perfil contagem="1">Repórter do Direito do Consumidor Paulo</perfil>
       <perfil contagem="1">Repórter Gazeta do Paraná</perfil>
@@ -427,10 +434,24 @@
       <perfil contagem="1">Só TOP Londrina (@so_top_londrina)</perfil>
       <perfil contagem="1">Vander De Silvio Martins (@vanderdesilviomartins)</perfil>
       <perfil contagem="1">Você Viu Isso (@voceviuissonoticias)</perfil>
+      <perfil contagem="1">Wagner Aoyagui (@wagnerkeijiaoyagui)</perfil>
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="80" resolvidas="1" cobranca_ativa="4" com_resposta="29" somente_indicacao="3" sem_resposta_registrada="43" respostas_oficiais="13" indicacoes="12" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="83" resolvidas="1" cobranca_ativa="4" com_resposta="32" somente_indicacao="3" sem_resposta_registrada="43" respostas_oficiais="14" indicacoes="12" respostas_sem_demanda_correspondente="8"/>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/londrina/funcionarios-da-santa-casa-de-londrina-entram-em-greve-no-dia-5/</url></demanda>
+        <resposta id="londrina-santa-casa-deficit-reorganizacao-2026-12-29" cluster_id="saude-londrina-santa-casa-pagamentos" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes</url></resposta>
+        <resposta id="londrina-santa-casa-assembleia-transferida-2026-12-28" cluster_id="saude-londrina-santa-casa-pagamentos" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/</url></resposta>
+        <mesmo_fato id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></mesmo_fato>
+        <mesmo_fato id="londrina-santa-casa-paralisacao-pagamento" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5</url></mesmo_fato>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="cambe-lixo-acumulado-rua-toscana-santa-amaro-2026-12-31" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" status="aberto"><titulo>Lixo acumulado na Rua Toscana, Jardim Santa Amaro, em Cambé</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhnWwRyBPqK/</url></demanda>
+        <resposta id="cambe-coleta-lixo-vereador-gallego-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Gallego cobra coleta de lixo atrasada em Cambé em frente à Secretaria de Agricultura e Meio Ambiente</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhfk66PuPgp/</url></resposta>
+        <resposta id="cambe-forca-tarefa-coleta-lixo-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeitura de Cambé anuncia força-tarefa emergencial para normalizar a coleta de lixo em dois dias</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>cambe.pr.gov.br</fonte><url>https://www.cambe.pr.gov.br/index.php/prefeitura-de-cambe-anuncia-forca-tarefa-emergencial-para-normalizar-a-coleta-de-lixo-em-dois-dias/</url></resposta>
+        <mesmo_fato id="cambe-coleta-lixo-atrasada-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Relatos de vários dias sem coleta de lixo em bairros de Cambé cobram resposta da Prefeitura</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhfr2MEz0b5/</url></mesmo_fato>
+      </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-muitos-buracos-ruas-oyamada-2026-12-30" cluster_id="viario-londrina-generalizado" status="aberto"><titulo>Morador relata muitos buracos nas ruas de Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhlF7cJBPhi/</url></demanda>
         <mesmo_fato id="londrina-buracos-generalizados-uber" cluster_id="viario-londrina-generalizado" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Buracos generalizados e carro de aplicativo preso em cratera</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg8kkHrimkF/</url></mesmo_fato>
@@ -440,6 +461,7 @@
         <resposta id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></resposta>
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="provavel" motivo="mesma cidade e tema, termo em comum: londrina"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
         <mesmo_fato id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></mesmo_fato>
+        <mesmo_fato id="londrina-atraso-coleta-lixo-frota-taroba-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></mesmo_fato>
         <mesmo_fato id="londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Bairros de Londrina ficam sem coleta de lixo após feriado de Natal</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
       </par>
@@ -448,6 +470,7 @@
         <resposta id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></resposta>
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="provavel" motivo="mesma cidade e tema, termo em comum: londrina"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
         <mesmo_fato id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><fonte>Facebook</fonte><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></mesmo_fato>
+        <mesmo_fato id="londrina-atraso-coleta-lixo-frota-taroba-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></mesmo_fato>
         <mesmo_fato id="londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Bairros de Londrina ficam sem coleta de lixo após feriado de Natal</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
       </par>
@@ -456,6 +479,14 @@
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-ubs-maraba-furto-fiacao-2026-12-30" cluster_id="saude-londrina-ubs-maraba-fiacao" status="aberto"><titulo>Furto de fiação elétrica suspende atendimento na UBS Marabá</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitwFBVV95cUxPV0xxVHA0MWlBY0N0WG8zX0NUM2hqS0kxT1JZSDU1dmdvRHR4SWY4RlNSRF9jc1FYOXh2ZExkazdTT0FXQXhaSkpJM1VGVW5IRTdZUV9PcEN4UUN2YTdSOFRSX3FocE9iTk5EOTZOTGFqSG1TNnZzeFZWbW1sRHdidEFsYVRteGJOWjI5Y212ZC1VQWxPZ282NmNzQkNha1dSYk5ZZTh2LUV4RlhwelBHRVQ2N3JfTTA?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-atraso-coleta-lixo-frota-taroba-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto"><titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
+        <resposta id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></resposta>
+        <mesmo_fato id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><fonte>Facebook</fonte><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></mesmo_fato>
+        <mesmo_fato id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></mesmo_fato>
+        <mesmo_fato id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></mesmo_fato>
+        <mesmo_fato id="londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Bairros de Londrina ficam sem coleta de lixo após feriado de Natal</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
       </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-vazamento-rua-capivari-2026-12-29" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></demanda>
@@ -476,6 +507,7 @@
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="provavel" motivo="mesma cidade e tema, termo em comum: londrina"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
         <mesmo_fato id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><fonte>Facebook</fonte><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></mesmo_fato>
         <mesmo_fato id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></mesmo_fato>
+        <mesmo_fato id="londrina-atraso-coleta-lixo-frota-taroba-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Bairros de Londrina ficam sem coleta de lixo após feriado de Natal</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
       </par>
       <par desfecho="com_resposta">
@@ -483,6 +515,7 @@
         <resposta id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></resposta>
         <mesmo_fato id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><fonte>Facebook</fonte><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></mesmo_fato>
         <mesmo_fato id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></mesmo_fato>
+        <mesmo_fato id="londrina-atraso-coleta-lixo-frota-taroba-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></mesmo_fato>
       </par>
       <par desfecho="sem_resposta_registrada">
@@ -501,6 +534,7 @@
         <demanda id="cambe-coleta-lixo-atrasada-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" status="aberto"><titulo>Relatos de vários dias sem coleta de lixo em bairros de Cambé cobram resposta da Prefeitura</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhfr2MEz0b5/</url></demanda>
         <resposta id="cambe-coleta-lixo-vereador-gallego-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Gallego cobra coleta de lixo atrasada em Cambé em frente à Secretaria de Agricultura e Meio Ambiente</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhfk66PuPgp/</url></resposta>
         <resposta id="cambe-forca-tarefa-coleta-lixo-2026-12-28" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeitura de Cambé anuncia força-tarefa emergencial para normalizar a coleta de lixo em dois dias</titulo><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><fonte>cambe.pr.gov.br</fonte><url>https://www.cambe.pr.gov.br/index.php/prefeitura-de-cambe-anuncia-forca-tarefa-emergencial-para-normalizar-a-coleta-de-lixo-em-dois-dias/</url></resposta>
+        <mesmo_fato id="cambe-lixo-acumulado-rua-toscana-santa-amaro-2026-12-31" cluster_id="limpeza-cambe-coleta-atrasada-2026-12-28" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Lixo acumulado na Rua Toscana, Jardim Santa Amaro, em Cambé</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhnWwRyBPqK/</url></mesmo_fato>
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="ibipora-sem-agua-sete-dias-2026-12-28" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>Moradora de Ibiporã relata estar há 7 dias sem água no calor</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dhfh-Siu8m2/</url></demanda>
@@ -677,6 +711,7 @@
         <demanda id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></demanda>
         <resposta id="londrina-santa-casa-deficit-reorganizacao-2026-12-29" cluster_id="saude-londrina-santa-casa-pagamentos" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes</url></resposta>
         <resposta id="londrina-santa-casa-assembleia-transferida-2026-12-28" cluster_id="saude-londrina-santa-casa-pagamentos" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/</url></resposta>
+        <mesmo_fato id="londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/londrina/funcionarios-da-santa-casa-de-londrina-entram-em-greve-no-dia-5/</url></mesmo_fato>
         <mesmo_fato id="londrina-santa-casa-paralisacao-pagamento" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5</url></mesmo_fato>
       </par>
       <par desfecho="sem_resposta_registrada">
@@ -701,6 +736,7 @@
         <demanda id="londrina-santa-casa-paralisacao-pagamento" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5</url></demanda>
         <resposta id="londrina-santa-casa-deficit-reorganizacao-2026-12-29" cluster_id="saude-londrina-santa-casa-pagamentos" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes</url></resposta>
         <resposta id="londrina-santa-casa-assembleia-transferida-2026-12-28" cluster_id="saude-londrina-santa-casa-pagamentos" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Assembleia sobre possível greve na Santa Casa é transferida após pagamento parcial de salários</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/assembleia-sobre-possivel-greve-na-santa-casa-e-transferida/</url></resposta>
+        <mesmo_fato id="londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/londrina/funcionarios-da-santa-casa-de-londrina-entram-em-greve-no-dia-5/</url></mesmo_fato>
         <mesmo_fato id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></mesmo_fato>
       </par>
       <par desfecho="com_resposta">
@@ -728,6 +764,7 @@
       </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-subsidio-transporte-controle" cluster_id="transporte-londrina-subsidio" status="resposta_anunciada"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>orlandogonzalez.com.br</fonte><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></demanda>
+        <resposta id="londrina-transporte-subsidio-80-milhoes-estado-2026-12-31" cluster_id="transporte-londrina-subsidio" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/economia/ratinho-junior-manda-r-80-milhoes-a-londrina-para-o-transporte-coletivo</url></resposta>
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-via-san-lake-recanto-salto" cluster_id="viario-londrina-san-lake" status="aberto"><titulo>Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhG_nLbtYfD/</url></demanda>
@@ -863,7 +900,7 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <sintese_agrupamentos total_agrupamentos="9" itens_agrupados="55" itens_ranking="80" itens_sem_agrupamento="25">
+    <sintese_agrupamentos total_agrupamentos="9" itens_agrupados="57" itens_ranking="83" itens_sem_agrupamento="26">
       <criterio>Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.</criterio>
       <agrupamento cidade="Londrina" categoria="obras_viario" mencoes="12" evidencias_comentarios="0" urgencias_altas="7" dias_recorrencia="7" primeira_data="2026-12-14" ultima_data="2026-12-30">
         <rotulo>Obras e viário</rotulo>
@@ -884,14 +921,15 @@
         <item id="londrina-estrada-limoeiro-manutencao" cluster_id="viario-londrina-estrada-limoeiro" status="aberto"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-bueiro-entupido-tres-anos" cluster_id="drenagem-londrina-bueiro-tres-anos" status="aberto"><titulo>Bueiro entupido há três anos provoca buraco em rua de Londrina</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
       </agrupamento>
-      <agrupamento cidade="Londrina" categoria="limpeza_urbana" mencoes="10" evidencias_comentarios="0" urgencias_altas="4" dias_recorrencia="8" primeira_data="2026-11-30" ultima_data="2026-12-30">
+      <agrupamento cidade="Londrina" categoria="limpeza_urbana" mencoes="11" evidencias_comentarios="0" urgencias_altas="5" dias_recorrencia="8" primeira_data="2026-11-30" ultima_data="2026-12-30">
         <rotulo>Limpeza urbana</rotulo>
         <fontes_distintas><fonte>Facebook</fonte><fonte>Instagram</fonte><fonte>taroba.com.br</fonte><fonte>folhadelondrina.com.br</fonte><fonte>pacocacomcebola.com.br</fonte><fonte>newclique.com.br</fonte><fonte>pontocardial.com.br</fonte></fontes_distintas>
         <canais><canal>facebook</canal><canal>instagram</canal><canal>noticias</canal></canais>
-        <status><aberto>9</aberto><resolvido>1</resolvido></status>
-        <desfechos><com_resposta>9</com_resposta><sem_resposta_registrada>1</sem_resposta_registrada></desfechos>
+        <status><aberto>10</aberto><resolvido>1</resolvido></status>
+        <desfechos><com_resposta>10</com_resposta><sem_resposta_registrada>1</sem_resposta_registrada></desfechos>
         <item id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><fonte>Facebook</fonte><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></item>
         <item id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></item>
+        <item id="londrina-atraso-coleta-lixo-frota-taroba-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto"><titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto"><titulo>Bairros de Londrina ficam sem coleta de lixo após feriado de Natal</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-coletores-acidentes-material-cortante-2026-12-28" cluster_id="limpeza-londrina-coletores-acidentes" status="aberto"><titulo>Acidentes de coletores com material cortante triplicam em Londrina</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
@@ -917,12 +955,13 @@
         <item id="londrina-falta-agua-natal-continua-2026-12-25" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhYKiZOxYjv/</url></item>
         <item id="londrina-falta-agua-vespera-natal-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Falta de água em vários bairros de Londrina na véspera de Natal</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhWIlPCR39I/</url></item>
       </agrupamento>
-      <agrupamento cidade="Londrina" categoria="saude" mencoes="6" evidencias_comentarios="0" urgencias_altas="6" dias_recorrencia="5" primeira_data="2026-12-15" ultima_data="2026-12-30">
+      <agrupamento cidade="Londrina" categoria="saude" mencoes="7" evidencias_comentarios="0" urgencias_altas="7" dias_recorrencia="6" primeira_data="2026-12-15" ultima_data="2026-12-31">
         <rotulo>Saúde</rotulo>
-        <fontes_distintas><fonte>portalverdade.com.br</fonte><fonte>folhadelondrina.com.br</fonte><fonte>taroba.com.br</fonte><fonte>Threads</fonte><fonte>Instagram</fonte></fontes_distintas>
+        <fontes_distintas><fonte>pacocacomcebola.com.br</fonte><fonte>portalverdade.com.br</fonte><fonte>folhadelondrina.com.br</fonte><fonte>taroba.com.br</fonte><fonte>Threads</fonte><fonte>Instagram</fonte></fontes_distintas>
         <canais><canal>noticias</canal><canal>threads</canal><canal>instagram</canal></canais>
-        <status><aberto>5</aberto><em_atendimento>1</em_atendimento></status>
-        <desfechos><sem_resposta_registrada>2</sem_resposta_registrada><com_resposta>4</com_resposta></desfechos>
+        <status><aberto>6</aberto><em_atendimento>1</em_atendimento></status>
+        <desfechos><com_resposta>5</com_resposta><sem_resposta_registrada>2</sem_resposta_registrada></desfechos>
+        <item id="londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/londrina/funcionarios-da-santa-casa-de-londrina-entram-em-greve-no-dia-5/</url></item>
         <item id="londrina-upa-centro-demora-ventilacao-2026-12-30" cluster_id="saude-londrina-upa-centro-demora-ventilacao-2026-12-30" status="aberto"><titulo>Pacientes reclamam de demora e falta de ventilação em UPA de Londrina</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/</url></item>
         <item id="londrina-ubs-maraba-furto-fiacao-2026-12-30" cluster_id="saude-londrina-ubs-maraba-fiacao" status="aberto"><titulo>Furto de fiação elétrica suspende atendimento na UBS Marabá</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitwFBVV95cUxPV0xxVHA0MWlBY0N0WG8zX0NUM2hqS0kxT1JZSDU1dmdvRHR4SWY4RlNSRF9jc1FYOXh2ZExkazdTT0FXQXhaSkpJM1VGVW5IRTdZUV9PcEN4UUN2YTdSOFRSX3FocE9iTk5EOTZOTGFqSG1TNnZzeFZWbW1sRHdidEFsYVRteGJOWjI5Y212ZC1VQWxPZ282NmNzQkNha1dSYk5ZZTh2LUV4RlhwelBHRVQ2N3JfTTA?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></item>
@@ -991,8 +1030,9 @@
       <sinal_fraco id="londrina-pista-corrida-igapo-vergonha-2026-12-28" cluster_id="esporte-londrina-pista-igapo" confianca="baixa" status="aberto"><titulo>Morador classifica pista de corrida do Igapó como &apos;uma vergonha&apos; em vídeo</titulo><cidade>Londrina</cidade><categoria>esporte_lazer</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhefY_6u9dh/</url></sinal_fraco>
       <sinal_fraco id="londrina-falta-agua-recorrente-threads-2026-12-24" cluster_id="agua-londrina-falta-recorrente-2026-12-24" confianca="baixa" status="aberto"><titulo>Moradora relata falta de água recorrente em Londrina</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Threads</fonte><url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url></sinal_fraco>
     </sinais_fracos>
-    <gestao_oficial total="25">
+    <gestao_oficial total="26">
       <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
+      <registro id="londrina-transporte-subsidio-80-milhoes-estado-2026-12-31"><titulo>Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo</titulo><data_publicacao>2026-12-31</data_publicacao><cidade>Londrina</cidade><categoria>transporte</categoria><canal>noticias</canal><fonte>bonde.com.br</fonte><autor>Redação Bonde com N.Com</autor><sentimento>favoravel</sentimento><urgencia>media</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.bonde.com.br/bondenews/economia/ratinho-junior-manda-r-80-milhoes-a-londrina-para-o-transporte-coletivo</url></registro>
       <registro id="londrina-taxa-lixo-emendas-oguido-2026-12-30"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><data_publicacao>2026-12-30T17:05:59-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Marcelo Oguido (@marcelooguido)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>resposta_anunciada</status><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></registro>
       <registro id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><data_publicacao>2026-12-30T16:35:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>bonde.com.br</fonte><autor>Redação Bonde</autor><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></registro>
       <registro id="londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30"><titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>temlondrina.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url></registro>
@@ -1019,8 +1059,10 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="58">
+    <cobrancas_populacao total="60">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31"><titulo>Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro</titulo><data_publicacao>2026-12-31</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor>Cláudio Osti</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.pacocacomcebola.com.br/londrina/funcionarios-da-santa-casa-de-londrina-entram-em-greve-no-dia-5/</url></registro>
+      <registro id="cambe-lixo-acumulado-rua-toscana-santa-amaro-2026-12-31"><titulo>Lixo acumulado na Rua Toscana, Jardim Santa Amaro, em Cambé</titulo><data_publicacao>2026-12-31</data_publicacao><cidade>Cambé</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Wagner Aoyagui (@wagnerkeijiaoyagui)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhnWwRyBPqK/</url></registro>
       <registro id="londrina-muitos-buracos-ruas-oyamada-2026-12-30"><titulo>Morador relata muitos buracos nas ruas de Londrina</titulo><data_publicacao>2026-12-30T13:35:01-03:00</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Oyamada (@marcos.oyamada)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhlF7cJBPhi/</url></registro>
       <registro id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Léo José</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></registro>
       <registro id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>larissa Brito (@larissa_britooficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></registro>
@@ -1081,12 +1123,12 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 117 registros coletados, o tema dominante no ranking é Obras e viário (21 de 80 itens do ranking), e Londrina concentra o maior volume (89 registros). A percepção predominante é crítico (75.2% dos registros), com 55 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (38 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 12 menções em 7 dia(s); 9 agrupamento(s) reúnem 55 dos 80 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 121 registros coletados, o tema dominante no ranking é Obras e viário (21 de 83 itens do ranking), e Londrina concentra o maior volume (92 registros). A percepção predominante é crítico (75.2% dos registros), com 58 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (39 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 32 com resposta ou atendimento registrado, 3 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 12 menções em 7 dia(s); 9 agrupamento(s) reúnem 57 dos 83 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="21">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="89">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="92">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>55</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="38">Instagram</fonte_maior_repercussao>
+      <urgencias_altas_abertas>58</urgencias_altas_abertas>
+      <fonte_maior_repercussao contagem="39">Instagram</fonte_maior_repercussao>
       <maior_agrupamento cidade="Londrina" categoria="obras_viario" mencoes="12" evidencias_comentarios="0" dias_recorrencia="7">Obras e viário</maior_agrupamento>
       <sinais_fracos_na_fila>4</sinais_fracos_na_fila>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
@@ -1094,6 +1136,109 @@
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31</id>
+    <titulo>Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro</titulo>
+    <resumo>Assembleia em 30/12 aprovou greve a partir de 5 de janeiro de 2027 (111 de 114 votos), cobrando pagamento integral do 13º salário, férias e depósitos de FGTS; matéria cita ainda descontos de empréstimo consignado supostamente não repassados e plano de saúde inativo apesar dos descontos.</resumo>
+    <data_publicacao>2026-12-31</data_publicacao>
+    <data_fato>2026-12-30</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>pacocacomcebola.com.br</fonte>
+    <autor>Cláudio Osti</autor>
+    <url>https://www.pacocacomcebola.com.br/londrina/funcionarios-da-santa-casa-de-londrina-entram-em-greve-no-dia-5/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>Santa Casa de Londrina</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>greve funcionários Santa Casa salários</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-londrina-santa-casa-pagamentos</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>Santa Casa</palavra>
+      <palavra>greve</palavra>
+      <palavra>13º salário</palavra>
+      <palavra>FGTS</palavra>
+      <palavra>Sinsaúde</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>tribunafm.com.br</nome><titulo>Funcionários da Santa Casa de Londrina aprovam greve para janeiro</titulo><canal>noticias</canal><data>2026-12-31</data><url>https://tribunafm.com.br/noticias/funcionarios-da-santa-casa-de-londrina-aprovam-greve-para-janeiro-1186446</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-transporte-subsidio-80-milhoes-estado-2026-12-31</id>
+    <titulo>Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo</titulo>
+    <resumo>Prefeitura recebeu R$ 80 milhões do Governo do Paraná para o subsídio ao transporte coletivo, parte de R$ 120 milhões pagos às concessionárias no ano passado; matéria cita ainda convênios de obras de R$ 136 milhões.</resumo>
+    <data_publicacao>2026-12-31</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>bonde.com.br</fonte>
+    <autor>Redação Bonde com N.Com</autor>
+    <url>https://www.bonde.com.br/bondenews/economia/ratinho-junior-manda-r-80-milhoes-a-londrina-para-o-transporte-coletivo</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>transporte</categoria>
+    <subcategoria>subsídio transporte coletivo repasse estadual</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>positivo</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>media</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>transporte-londrina-subsidio</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>transporte coletivo</palavra>
+      <palavra>subsídio</palavra>
+      <palavra>R$ 80 milhões</palavra>
+      <palavra>concessionárias</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada><nome>taroba.com.br</nome><titulo>Londrina recebe R$ 80 milhões para subsídio ao transporte</titulo><canal>noticias</canal><data>2026-12-31</data><url>https://news.google.com/read/CBMimgFBVV95cUxNYmY2d2xrXy1VUUZMbjVTcW1yTkxHZ2JzNTBCejE2NnE1TG0zc0NKcjJoNzlHczNEUGhIWEwxSlVIUW5ZTnhSOHNfcDRXczhKcDdTenNWUTFCVTE5eXd1ZDN3dXJJTXZkRnEweWU1eUpuZ0lNcjBFTXFKdW5hUWRHQTBUTV9HWWljM0R5OFhqMml2bHVSZER4WDJ3?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>cambe-lixo-acumulado-rua-toscana-santa-amaro-2026-12-31</id>
+    <titulo>Lixo acumulado na Rua Toscana, Jardim Santa Amaro, em Cambé</titulo>
+    <resumo>Vídeo publicado em 31/12 mostra grande quantidade de lixo acumulado na calçada da Rua Toscana, no Jardim Santa Amaro, em Cambé, três dias após a Prefeitura anunciar força-tarefa para normalizar a coleta em dois dias.</resumo>
+    <data_publicacao>2026-12-31</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Wagner Aoyagui (@wagnerkeijiaoyagui)</autor>
+    <url>https://www.instagram.com/reel/DhnWwRyBPqK/</url>
+    <cidade>Cambé</cidade>
+    <bairro>Jardim Santa Amaro</bairro>
+    <local_detalhe>Rua Toscana</local_detalhe>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>lixo acumulado coleta atrasada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>3 curtidas, 0 comentários</engajamento>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-cambe-coleta-atrasada-2026-12-28</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coleta de lixo</palavra>
+      <palavra>lixo acumulado</palavra>
+      <palavra>Jardim Santa Amaro</palavra>
+      <palavra>#cambe</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-taxa-lixo-emendas-oguido-2026-12-30</id>
     <titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo>
@@ -1465,6 +1610,40 @@
     </palavras_chave>
     <fontes_relacionadas>
       <fonte_relacionada tipo="fonte"><nome>Você Viu Isso (Facebook)</nome><resumo>Replica do mesmo post sobre a UPA do Centro.</resumo><autor>Você Viu Isso</autor><canal>facebook</canal><data>2026-12-30</data><url>https://www.facebook.com/voceviuissonoticias/posts/pfbid02s8JdqFgMpdVWR6BGS1YC99AUTPKpyV1pkKCYDM6cE17u2YBKPTkcA1WQpoN32Lh1l</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-atraso-coleta-lixo-frota-taroba-2026-12-30</id>
+    <titulo>Atraso na coleta de lixo em Londrina expõe problemas na frota</titulo>
+    <resumo>Manchete do Tarobá via Google Notícias (cerca de 15h antes da coleta de 31/12) aponta que o atraso na coleta de lixo em Londrina expõe problemas na frota; detalhe além da manchete não confirmado nesta via.</resumo>
+    <data_publicacao>2026-12-30</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>atraso coleta lixo frota</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-londrina-coleta-pos-natal-2026-12-29</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coleta de lixo</palavra>
+      <palavra>atraso</palavra>
+      <palavra>frota</palavra>
+      <palavra>CMTU</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
     </fontes_relacionadas>
   </item>
   <item>
