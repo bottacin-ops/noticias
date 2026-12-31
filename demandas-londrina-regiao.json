@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-31T15:50:15.002Z",
+  "gerado_em": "2026-12-31T21:50:14.073Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -213,23 +213,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 121,
-  "total_ranking": 83,
+  "total": 123,
+  "total_ranking": 84,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 121,
+      "total": 123,
       "favoravel": {
         "contagem": 4,
         "percentual": 3.3
       },
       "neutro": {
-        "contagem": 26,
-        "percentual": 21.5
+        "contagem": 28,
+        "percentual": 22.8
       },
       "critico": {
         "contagem": 91,
-        "percentual": 75.2
+        "percentual": 74
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -239,31 +239,31 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 21,
-        "percentual_ranking": 25.3
+        "percentual_ranking": 25
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 19,
-        "percentual_ranking": 22.9
+        "percentual_ranking": 22.6
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
-        "contagem": 15,
-        "percentual_ranking": 18.1
+        "contagem": 16,
+        "percentual_ranking": 19
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 8,
-        "percentual_ranking": 9.6
+        "percentual_ranking": 9.5
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 8.4
+        "percentual_ranking": 8.3
       },
       {
         "categoria": "seguranca",
@@ -311,7 +311,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 39
+        "contagem": 41
       },
       {
         "fonte": "taroba.com.br",
@@ -421,7 +421,7 @@
       },
       {
         "canal": "instagram",
-        "contagem": 40
+        "contagem": 42
       },
       {
         "canal": "site_oficial",
@@ -439,7 +439,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 92
+        "contagem": 94
       },
       {
         "cidade": "Ibiporã",
@@ -461,7 +461,7 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 27
+        "contagem": 29
       },
       {
         "termo": "sanepar",
@@ -473,10 +473,14 @@
       },
       {
         "termo": "coleta de lixo",
-        "contagem": 12
+        "contagem": 13
       },
       {
         "termo": "buraco",
+        "contagem": 10
+      },
+      {
+        "termo": "taxa de lixo",
         "contagem": 10
       },
       {
@@ -485,10 +489,6 @@
       },
       {
         "termo": "natal",
-        "contagem": 8
-      },
-      {
-        "termo": "taxa de lixo",
         "contagem": 8
       },
       {
@@ -732,6 +732,10 @@
         "contagem": 2
       },
       {
+        "termo": "veto",
+        "contagem": 2
+      },
+      {
         "termo": "zona norte",
         "contagem": 2
       },
@@ -908,6 +912,10 @@
         "contagem": 1
       },
       {
+        "termo": "cobrança",
+        "contagem": 1
+      },
+      {
         "termo": "coleta",
         "contagem": 1
       },
@@ -989,6 +997,10 @@
       },
       {
         "termo": "distrito industrial",
+        "contagem": 1
+      },
+      {
+        "termo": "emendas",
         "contagem": 1
       },
       {
@@ -1265,6 +1277,10 @@
       },
       {
         "termo": "moradores",
+        "contagem": 1
+      },
+      {
+        "termo": "moradores cobram",
         "contagem": 1
       },
       {
@@ -1608,10 +1624,6 @@
         "contagem": 1
       },
       {
-        "termo": "veto",
-        "contagem": 1
-      },
-      {
         "termo": "via",
         "contagem": 1
       },
@@ -1658,6 +1670,10 @@
         "contagem": 2
       },
       {
+        "autor": "Marcelo Oguido (@marcelooguido)",
+        "contagem": 2
+      },
+      {
         "autor": "Reproduções",
         "contagem": 2
       },
@@ -1691,6 +1707,10 @@
       },
       {
         "autor": "Boca Aberta",
+        "contagem": 1
+      },
+      {
+        "autor": "BOCA ABERTA (@bocaabertaoficial)",
         "contagem": 1
       },
       {
@@ -1751,10 +1771,6 @@
       },
       {
         "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
-        "contagem": 1
-      },
-      {
-        "autor": "Marcelo Oguido (@marcelooguido)",
         "contagem": 1
       },
       {
@@ -1849,17 +1865,301 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 83,
+        "demandas_ranking": 84,
         "resolvidas": 1,
-        "cobranca_ativa": 4,
-        "com_resposta": 32,
+        "cobranca_ativa": 14,
+        "com_resposta": 23,
         "somente_indicacao": 3,
         "sem_resposta_registrada": 43,
         "respostas_oficiais": 14,
-        "indicacoes": 12,
+        "indicacoes": 13,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+            "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+            "data_publicacao": "2026-12-31T12:07:46-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "BOCA ABERTA (@bocaabertaoficial)",
+            "sentimento": "neutro",
+            "urgencia": "media",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+            "cluster_id": "limpeza-londrina-taxa-lixo"
+          },
+          "desfecho": "cobranca_ativa",
+          "respostas": [
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30",
+              "titulo": "Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "temlondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",
+              "titulo": "Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%",
+              "data_publicacao": "2026-12-29T21:15:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-comissao-justica-parecer-2026-12-29",
+              "titulo": "Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0",
+              "data_publicacao": "2026-12-29",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: coleta de lixo"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
+            {
+              "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+              "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+              "data_publicacao": "2026-12-29T15:28:45-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim Colúmbia",
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
+            {
+              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
+              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-coleta-lixo",
+              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "newclique.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resolvido",
+              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
+        },
         {
           "demanda": {
             "id": "londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31",
@@ -2100,7 +2400,7 @@
             "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
             {
               "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
@@ -2120,6 +2420,25 @@
               "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
               "vinculo": "confirmado",
               "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
             },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
@@ -2142,6 +2461,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
             {
               "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
               "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
@@ -2215,7 +2552,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -2235,7 +2591,7 @@
             "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
             {
               "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
@@ -2255,6 +2611,25 @@
               "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
               "vinculo": "confirmado",
               "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
             },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
@@ -2277,6 +2652,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
             {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
               "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
@@ -2350,7 +2743,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -2416,7 +2828,7 @@
             "url": "https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
             {
               "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
@@ -2512,7 +2924,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -2738,7 +3169,7 @@
             "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
             {
               "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
@@ -2758,6 +3189,25 @@
               "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
               "vinculo": "confirmado",
               "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
             },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
@@ -2780,6 +3230,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
             {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
               "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
@@ -2853,7 +3321,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -2873,7 +3360,7 @@
             "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
             {
               "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
@@ -2969,7 +3456,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -3415,6 +3921,25 @@
           "desfecho": "com_resposta",
           "respostas": [
             {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            },
+            {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
               "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
               "data_publicacao": "2026-12-30T17:05:59-03:00",
@@ -3474,8 +3999,27 @@
             "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
               "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
@@ -3555,6 +4099,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
               "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
               "data_publicacao": "2026-12-27T10:09:00-03:00",
@@ -3609,7 +4171,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -4276,8 +4857,27 @@
             "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
               "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
@@ -4357,6 +4957,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
               "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
               "data_publicacao": "2026-12-28",
@@ -4411,7 +5029,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -6071,8 +6708,27 @@
             "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
               "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
@@ -6171,6 +6827,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
               "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
               "data_publicacao": "2026-12-28",
@@ -6225,7 +6899,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -6438,8 +7131,27 @@
             "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
             "cluster_id": "limpeza-londrina-taxa-lixo"
           },
-          "desfecho": "com_resposta",
+          "desfecho": "cobranca_ativa",
           "respostas": [
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
               "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
@@ -6519,6 +7231,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
               "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
               "data_publicacao": "2026-12-28",
@@ -6573,7 +7303,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "cobrancas_ativas": []
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
         },
         {
           "demanda": {
@@ -7694,10 +8443,252 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 9,
-      "itens_agrupados": 57,
-      "itens_ranking": 83,
+      "itens_agrupados": 58,
+      "itens_ranking": 84,
       "itens_sem_agrupamento": 26,
       "agrupamentos": [
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "rotulo": "Limpeza urbana",
+          "mencoes": 12,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Instagram",
+            "Facebook",
+            "taroba.com.br",
+            "folhadelondrina.com.br",
+            "pacocacomcebola.com.br",
+            "newclique.com.br",
+            "pontocardial.com.br"
+          ],
+          "canais": [
+            "instagram",
+            "facebook",
+            "noticias"
+          ],
+          "urgencias_altas": 5,
+          "status": {
+            "aberto": 11,
+            "resolvido": 1
+          },
+          "desfechos": {
+            "cobranca_ativa": 9,
+            "com_resposta": 2,
+            "sem_resposta_registrada": 1
+          },
+          "primeira_data": "2026-11-30",
+          "ultima_data": "2026-12-31",
+          "dias_recorrencia": 9,
+          "itens": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-atraso-coleta-lixo-frota-taroba-2026-12-30",
+              "titulo": "Atraso na coleta de lixo em Londrina expõe problemas na frota",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
+            {
+              "id": "londrina-coletores-acidentes-material-cortante-2026-12-28",
+              "titulo": "Acidentes de coletores com material cortante triplicam em Londrina",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coletores-acidentes"
+            },
+            {
+              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
+              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
+              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
+              "data_publicacao": "2026-12-27T10:09:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pacocacomcebola.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
+              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "folhadelondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-taxa-coleta-lixo",
+              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "newclique.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resolvido",
+              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
+              "cluster_id": "limpeza-londrina-taxa-lixo"
+            },
+            {
+              "id": "londrina-mato-alto-norte-shopping",
+              "titulo": "Mato alto no entorno do Londrina Norte Shopping",
+              "data_publicacao": "2026-12-13",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Maicon Denis (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
+              "cluster_id": "limpeza-londrina-norte-shopping"
+            },
+            {
+              "id": "londrina-mp-descarte-lixo",
+              "titulo": "MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias",
+              "data_publicacao": "2026-11-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "pontocardial.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
+              "cluster_id": "limpeza-londrina-descarte-irregular"
+            }
+          ]
+        },
         {
           "cidade": "Londrina",
           "bairro": null,
@@ -7931,230 +8922,6 @@
               "status": "aberto",
               "url": "https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
               "cluster_id": "drenagem-londrina-bueiro-tres-anos"
-            }
-          ]
-        },
-        {
-          "cidade": "Londrina",
-          "bairro": null,
-          "categoria": "limpeza_urbana",
-          "rotulo": "Limpeza urbana",
-          "mencoes": 11,
-          "evidencias_comentarios": 0,
-          "bairros_afetados": [],
-          "fontes_distintas": [
-            "Facebook",
-            "Instagram",
-            "taroba.com.br",
-            "folhadelondrina.com.br",
-            "pacocacomcebola.com.br",
-            "newclique.com.br",
-            "pontocardial.com.br"
-          ],
-          "canais": [
-            "facebook",
-            "instagram",
-            "noticias"
-          ],
-          "urgencias_altas": 5,
-          "status": {
-            "aberto": 10,
-            "resolvido": 1
-          },
-          "desfechos": {
-            "com_resposta": 10,
-            "sem_resposta_registrada": 1
-          },
-          "primeira_data": "2026-11-30",
-          "ultima_data": "2026-12-30",
-          "dias_recorrencia": 8,
-          "itens": [
-            {
-              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
-              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
-              "data_publicacao": "2026-12-30",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "facebook",
-              "fonte": "Facebook",
-              "autor": "Léo José",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
-              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
-            },
-            {
-              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
-              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
-              "data_publicacao": "2026-12-30",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "larissa Brito (@larissa_britooficial)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
-              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
-            },
-            {
-              "id": "londrina-atraso-coleta-lixo-frota-taroba-2026-12-30",
-              "titulo": "Atraso na coleta de lixo em Londrina expõe problemas na frota",
-              "data_publicacao": "2026-12-30",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
-            },
-            {
-              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
-              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
-              "data_publicacao": "2026-12-29T11:24:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
-            },
-            {
-              "id": "londrina-coletores-acidentes-material-cortante-2026-12-28",
-              "titulo": "Acidentes de coletores com material cortante triplicam em Londrina",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMixAFBVV95cUxNcFg4WWN4VU1TZkVaMm5xNk53V045dm1IQUhxYlBLWmxLN2xDVVIyWWlxUHNUX01iMUN4dE5IbmNJRG1lSHBLZjdQRkt1bzdiR3c0cnJxWHRlZ0labzlESXMtcE1fVXNXbmNTdmV1VUMzN2ZQd3V6d0VqdERDRWlENl9fMDNhRlZiN3A4WFAwV3JnVWxveElIOGhaTWxsMU1OR3lPdWQ5ajZSUTNGaUM4QlBBT1h6V2FpbG9WSm14elZnYVAt0gHMAUFVX3lxTFBYalhkLVZ0Y3UzcTJKZGV4bmoydjZBaVk4MVE4ZjhVd3Bfa21oRkZ6Z0JwclZLeWdaamZqZS1Sa29JOEl3bGRLSUt2aW51NlhQVjEwTFpLTVd6eW9pM1dnTzNQSlk1N2E4c3pNanVidjBXMy11dmpRZUluV2NTbkw2bkROU3FiNjZsY0lvWFlQejE1THg5NW44OVpEUkVOdUx2RFlFc0l1TjRLVmVEZTdDcWRBN1NqWWxUZlZaaDA5eXZkczg5NGhBVy05VQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-coletores-acidentes"
-            },
-            {
-              "id": "londrina-taxa-lixo-camara-analisa-recurso-2026-12-28",
-              "titulo": "Câmara de Londrina analisa recurso sobre a Taxa de Lixo",
-              "data_publicacao": "2026-12-28",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-taxa-lixo-opiniao-pacoca-2026-12-27",
-              "titulo": "Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos",
-              "data_publicacao": "2026-12-27T10:09:00-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pacocacomcebola.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-taxa-lixo-votacao-recurso-vereadores",
-              "titulo": "Votação da taxa de lixo trava após recurso de 11 vereadores",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "folhadelondrina.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-taxa-coleta-lixo",
-              "titulo": "Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo",
-              "data_publicacao": "2026-12-18",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "newclique.com.br",
-              "autor": null,
-              "sentimento": "neutro",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "resolvido",
-              "url": "https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/",
-              "cluster_id": "limpeza-londrina-taxa-lixo"
-            },
-            {
-              "id": "londrina-mato-alto-norte-shopping",
-              "titulo": "Mato alto no entorno do Londrina Norte Shopping",
-              "data_publicacao": "2026-12-13",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Maicon Denis (@maicondenis.oficial)",
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://www.instagram.com/p/Dg5_yrsjtDm/",
-              "cluster_id": "limpeza-londrina-norte-shopping"
-            },
-            {
-              "id": "londrina-mp-descarte-lixo",
-              "titulo": "MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias",
-              "data_publicacao": "2026-11-30",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "limpeza_urbana",
-              "canal": "noticias",
-              "fonte": "pontocardial.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
-              "cluster_id": "limpeza-londrina-descarte-irregular"
             }
           ]
         },
@@ -9042,8 +9809,24 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 26,
+      "total": 27,
       "itens": [
+        {
+          "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+          "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+          "data_publicacao": "2026-12-31T13:55:16-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Marcelo Oguido (@marcelooguido)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "proxy_legislativo",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhnsoLfvZQm/"
+        },
         {
           "id": "londrina-transporte-subsidio-80-milhoes-estado-2026-12-31",
           "titulo": "Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo",
@@ -9464,8 +10247,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 60,
+      "total": 61,
       "itens": [
+        {
+          "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+          "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+          "data_publicacao": "2026-12-31T12:07:46-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "BOCA ABERTA (@bocaabertaoficial)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://www.instagram.com/p/DhngzLAKcyZ/"
+        },
         {
           "id": "londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31",
           "titulo": "Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro",
@@ -10429,31 +11228,31 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 121 registros coletados, o tema dominante no ranking é Obras e viário (21 de 83 itens do ranking), e Londrina concentra o maior volume (92 registros). A percepção predominante é crítico (75.2% dos registros), com 58 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (39 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 32 com resposta ou atendimento registrado, 3 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 12 menções em 7 dia(s); 9 agrupamento(s) reúnem 57 dos 83 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 123 registros coletados, o tema dominante no ranking é Obras e viário (21 de 84 itens do ranking), e Londrina concentra o maior volume (94 registros). A percepção predominante é crítico (74% dos registros), com 58 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (41 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 23 com resposta ou atendimento registrado, 3 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é limpeza urbana em Londrina, com 12 menções em 9 dia(s); 9 agrupamento(s) reúnem 58 dos 84 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 21,
-        "percentual_ranking": 25.3
+        "percentual_ranking": 25
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 92
+        "contagem": 94
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 58,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 39
+        "contagem": 41
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
         "bairro": null,
-        "categoria": "obras_viario",
-        "rotulo": "Obras e viário",
+        "categoria": "limpeza_urbana",
+        "rotulo": "Limpeza urbana",
         "mencoes": 12,
         "evidencias_comentarios": 0,
-        "dias_recorrencia": 7
+        "dias_recorrencia": 9
       },
       "sinais_fracos_na_fila": 4,
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
@@ -10462,6 +11261,71 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+      "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+      "resumo": "O vereador Marcelo Oguido afirma que o prefeito vetou as emendas que protegiam o contribuinte na taxa de coleta de lixo de Londrina — teto ligado ao IPTU, limite de 25% ao ano e regras de cálculo — deixando a população sem previsibilidade. Diz que defenderá as emendas com outros vereadores para tentar derrubar o veto em plenário no próximo ano.",
+      "data_publicacao": "2026-12-31T13:55:16-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Marcelo Oguido (@marcelooguido)",
+      "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa de coleta de lixo e veto",
+      "urgencia": "media",
+      "sentimento": "preocupacao",
+      "engajamento": null,
+      "palavras_chave": [
+        "taxa de lixo",
+        "veto",
+        "emendas",
+        "Londrina",
+        "moradores cobram"
+      ],
+      "tipo_sinal": "proxy_legislativo",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+      "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+      "resumo": "Post em tom de sátira política critica o prefeito de Londrina pelo aumento da taxa de coleta de lixo anunciado para janeiro, enquadrando a cobrança como 'presente' de Natal e Ano Novo aos moradores. É cobrança/crítica sobre a taxa já sancionada com veto ao limite de 25%, sem fato novo de serviço.",
+      "data_publicacao": "2026-12-31T12:07:46-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "BOCA ABERTA (@bocaabertaoficial)",
+      "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "taxa de coleta de lixo",
+      "urgencia": "media",
+      "sentimento": "indignacao",
+      "engajamento": "25 curtidas, 15 comentários",
+      "palavras_chave": [
+        "taxa de lixo",
+        "coleta de lixo",
+        "cobrança",
+        "Londrina"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-taxa-lixo",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-santa-casa-greve-aprovada-5-janeiro-2026-12-31",
       "titulo": "Funcionários da Santa Casa de Londrina aprovam greve a partir de 5 de janeiro",
