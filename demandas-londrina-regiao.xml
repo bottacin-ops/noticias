@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-30T21:50:11.931Z" total="113" total_ranking="79">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2026-12-31T09:50:23.776Z" total="117" total_ranking="80">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -23,19 +23,19 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>113</total>
-      <favoravel contagem="3" percentual="2.7"/>
-      <neutro contagem="26" percentual="23"/>
-      <critico contagem="84" percentual="74.3"/>
+      <total>117</total>
+      <favoravel contagem="3" percentual="2.6"/>
+      <neutro contagem="26" percentual="22.2"/>
+      <critico contagem="88" percentual="75.2"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="21" percentual_ranking="26.6">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="19" percentual_ranking="24.1">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="13" percentual_ranking="16.5">Limpeza urbana</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="8.9">Transporte</tema>
-      <tema categoria="saude" contagem="6" percentual_ranking="7.6">Saúde</tema>
+      <tema categoria="obras_viario" contagem="21" percentual_ranking="26.3">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="19" percentual_ranking="23.8">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="13" percentual_ranking="16.3">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="7" percentual_ranking="8.8">Saúde</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="8.8">Transporte</tema>
       <tema categoria="seguranca" contagem="3" percentual_ranking="3.8">Segurança</tema>
       <tema categoria="assistencia_social" contagem="2" percentual_ranking="2.5">Assistência social</tema>
       <tema categoria="esporte_lazer" contagem="2" percentual_ranking="2.5">Esporte e lazer</tema>
@@ -45,13 +45,13 @@
       <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.3">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="37">Instagram</fonte>
+      <fonte contagem="38">Instagram</fonte>
       <fonte contagem="12">taroba.com.br</fonte>
       <fonte contagem="10">portalverdade.com.br</fonte>
-      <fonte contagem="6">folhadelondrina.com.br</fonte>
+      <fonte contagem="7">folhadelondrina.com.br</fonte>
+      <fonte contagem="6">Facebook</fonte>
       <fonte contagem="6">pacocacomcebola.com.br</fonte>
       <fonte contagem="5">bonde.com.br</fonte>
-      <fonte contagem="5">Facebook</fonte>
       <fonte contagem="4">Câmara Municipal de Londrina (cml.pr.gov.br)</fonte>
       <fonte contagem="4">cml.pr.gov.br</fonte>
       <fonte contagem="4">gazetadoparana.com.br</fonte>
@@ -70,16 +70,17 @@
       <fonte contagem="1">portalrolandia.com.br</fonte>
       <fonte contagem="1">Prefeitura/Blog de Londrina (blog.londrina.pr.gov.br)</fonte>
       <fonte contagem="1">sanepar.com.br</fonte>
+      <fonte contagem="1">temlondrina.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="55">noticias</canal>
-      <canal contagem="38">instagram</canal>
+      <canal contagem="57">noticias</canal>
+      <canal contagem="39">instagram</canal>
       <canal contagem="12">site_oficial</canal>
-      <canal contagem="5">facebook</canal>
+      <canal contagem="6">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="85">Londrina</cidade>
+      <cidade contagem="89">Londrina</cidade>
       <cidade contagem="11">Ibiporã</cidade>
       <cidade contagem="7">Cambé</cidade>
       <cidade contagem="6">Arapongas</cidade>
@@ -90,10 +91,10 @@
       <termo contagem="19">sanepar</termo>
       <termo contagem="16">falta de água</termo>
       <termo contagem="10">buraco</termo>
+      <termo contagem="10">coleta de lixo</termo>
       <termo contagem="9">buracos</termo>
-      <termo contagem="9">coleta de lixo</termo>
       <termo contagem="8">natal</termo>
-      <termo contagem="7">taxa de lixo</termo>
+      <termo contagem="8">taxa de lixo</termo>
       <termo contagem="6">asfalto</termo>
       <termo contagem="6">maicondenis</termo>
       <termo contagem="6">samae</termo>
@@ -143,8 +144,10 @@
       <termo contagem="2">pronto atendimento 18h</termo>
       <termo contagem="2">recesso</termo>
       <termo contagem="2">recurso</termo>
+      <termo contagem="2">saude</termo>
       <termo contagem="2">superlotação</termo>
       <termo contagem="2">transporte escolar</termo>
+      <termo contagem="2">upa centro</termo>
       <termo contagem="2">vereador</termo>
       <termo contagem="2">vereadores</termo>
       <termo contagem="2">zona norte</termo>
@@ -201,11 +204,14 @@
       <termo contagem="1">condições insalubres</termo>
       <termo contagem="1">conserto</termo>
       <termo contagem="1">contaminação</termo>
+      <termo contagem="1">contrato</termo>
       <termo contagem="1">conveniadas</termo>
+      <termo contagem="1">covid</termo>
       <termo contagem="1">cratera</termo>
       <termo contagem="1">curva</termo>
       <termo contagem="1">déficit</termo>
       <termo contagem="1">demora atendimento</termo>
+      <termo contagem="1">denuncia</termo>
       <termo contagem="1">denúncias</termo>
       <termo contagem="1">desaparecido</termo>
       <termo contagem="1">descarte irregular</termo>
@@ -218,6 +224,7 @@
       <termo contagem="1">enxurrada</termo>
       <termo contagem="1">estrada do limoeiro</termo>
       <termo contagem="1">estrada rural</termo>
+      <termo contagem="1">falta de medico</termo>
       <termo contagem="1">falta de pagamento</termo>
       <termo contagem="1">fechamento</termo>
       <termo contagem="1">feipe</termo>
@@ -227,6 +234,8 @@
       <termo contagem="1">fogos com estampido</termo>
       <termo contagem="1">força-tarefa</termo>
       <termo contagem="1">frota</termo>
+      <termo contagem="1">furto de fiacao</termo>
+      <termo contagem="1">gaeco</termo>
       <termo contagem="1">gerador</termo>
       <termo contagem="1">goteira</termo>
       <termo contagem="1">grama alta</termo>
@@ -312,6 +321,7 @@
       <termo contagem="1">progov</termo>
       <termo contagem="1">proibição de nadar</termo>
       <termo contagem="1">prvias</termo>
+      <termo contagem="1">quebec</termo>
       <termo contagem="1">queda de energia</termo>
       <termo contagem="1">rachadura</termo>
       <termo contagem="1">recape</termo>
@@ -338,6 +348,7 @@
       <termo contagem="1">rua vasco da gama</termo>
       <termo contagem="1">ruas deterioradas</termo>
       <termo contagem="1">salários atrasados</termo>
+      <termo contagem="1">sancao</termo>
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde pública</termo>
       <termo contagem="1">segurança viária</termo>
@@ -345,17 +356,20 @@
       <termo contagem="1">servidores</termo>
       <termo contagem="1">sindserv</termo>
       <termo contagem="1">subsídio</termo>
+      <termo contagem="1">superlotacao</termo>
       <termo contagem="1">tarifa</termo>
       <termo contagem="1">terceirizadas</termo>
+      <termo contagem="1">teto de 25%</termo>
       <termo contagem="1">teto de 50%</termo>
       <termo contagem="1">traves</termo>
       <termo contagem="1">uber preso</termo>
-      <termo contagem="1">upa centro</termo>
+      <termo contagem="1">ubs maraba</termo>
       <termo contagem="1">urgência</termo>
       <termo contagem="1">varrição</termo>
       <termo contagem="1">ventilação</termo>
       <termo contagem="1">vergonha</termo>
       <termo contagem="1">véspera de natal</termo>
+      <termo contagem="1">veto</termo>
       <termo contagem="1">via</termo>
       <termo contagem="1">vigilância sanitária</termo>
       <termo contagem="1">vila romana</termo>
@@ -377,6 +391,7 @@
       <perfil contagem="1">Andre Luz (@andreluzoficial)</perfil>
       <perfil contagem="1">Antonio Souza (@oantonio_souza)</perfil>
       <perfil contagem="1">Áquilla (@ahbassaco)</perfil>
+      <perfil contagem="1">Boca Aberta</perfil>
       <perfil contagem="1">Bruno Souza</perfil>
       <perfil contagem="1">Buracos em Londrina (@buracosemlondrina)</perfil>
       <perfil contagem="1">Carlos Galdeano (@carlosgaldeanotv)</perfil>
@@ -411,10 +426,11 @@
       <perfil contagem="1">Shop do Berna</perfil>
       <perfil contagem="1">Só TOP Londrina (@so_top_londrina)</perfil>
       <perfil contagem="1">Vander De Silvio Martins (@vanderdesilviomartins)</perfil>
+      <perfil contagem="1">Você Viu Isso (@voceviuissonoticias)</perfil>
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="79" resolvidas="1" cobranca_ativa="4" com_resposta="29" somente_indicacao="3" sem_resposta_registrada="42" respostas_oficiais="12" indicacoes="12" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="80" resolvidas="1" cobranca_ativa="4" com_resposta="29" somente_indicacao="3" sem_resposta_registrada="43" respostas_oficiais="13" indicacoes="12" respostas_sem_demanda_correspondente="8"/>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-muitos-buracos-ruas-oyamada-2026-12-30" cluster_id="viario-londrina-generalizado" status="aberto"><titulo>Morador relata muitos buracos nas ruas de Londrina</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhlF7cJBPhi/</url></demanda>
         <mesmo_fato id="londrina-buracos-generalizados-uber" cluster_id="viario-londrina-generalizado" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Buracos generalizados e carro de aplicativo preso em cratera</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg8kkHrimkF/</url></mesmo_fato>
@@ -437,6 +453,9 @@
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-upa-centro-demora-ventilacao-2026-12-30" cluster_id="saude-londrina-upa-centro-demora-ventilacao-2026-12-30" status="aberto"><titulo>Pacientes reclamam de demora e falta de ventilação em UPA de Londrina</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/</url></demanda>
+      </par>
+      <par desfecho="sem_resposta_registrada">
+        <demanda id="londrina-ubs-maraba-furto-fiacao-2026-12-30" cluster_id="saude-londrina-ubs-maraba-fiacao" status="aberto"><titulo>Furto de fiação elétrica suspende atendimento na UBS Marabá</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitwFBVV95cUxPV0xxVHA0MWlBY0N0WG8zX0NUM2hqS0kxT1JZSDU1dmdvRHR4SWY4RlNSRF9jc1FYOXh2ZExkazdTT0FXQXhaSkpJM1VGVW5IRTdZUV9PcEN4UUN2YTdSOFRSX3FocE9iTk5EOTZOTGFqSG1TNnZzeFZWbW1sRHdidEFsYVRteGJOWjI5Y212ZC1VQWxPZ282NmNzQkNha1dSYk5ZZTh2LUV4RlhwelBHRVQ2N3JfTTA?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
       </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-vazamento-rua-capivari-2026-12-29" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></demanda>
@@ -508,6 +527,7 @@
       <par desfecho="com_resposta">
         <demanda id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
+        <resposta id="londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>temlondrina.com.br</fonte><url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url></resposta>
         <resposta id="londrina-taxa-lixo-aprovada-teto-50-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/</url></resposta>
         <resposta id="londrina-taxa-lixo-comissao-justica-parecer-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/</url></resposta>
         <mesmo_fato id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></mesmo_fato>
@@ -561,6 +581,7 @@
       <par desfecho="com_resposta">
         <demanda id="londrina-taxa-lixo-opiniao-pacoca-2026-12-27" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Opinião critica vereadora por travar projeto da taxa de lixo e manter impostos altos</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/opiniao/vereadora-ganha-milhares-de-likes-ao-travar-projeto-e-manter-milhoes-em-impostos-na-lata-de-lixo/</url></demanda>
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
+        <resposta id="londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>temlondrina.com.br</fonte><url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url></resposta>
         <resposta id="londrina-taxa-lixo-aprovada-teto-50-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/</url></resposta>
         <resposta id="londrina-taxa-lixo-comissao-justica-parecer-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/</url></resposta>
         <mesmo_fato id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
@@ -685,6 +706,7 @@
       <par desfecho="com_resposta">
         <demanda id="londrina-taxa-lixo-votacao-recurso-vereadores" cluster_id="limpeza-londrina-taxa-lixo" status="aberto"><titulo>Votação da taxa de lixo trava após recurso de 11 vereadores</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMiuAFBVV95cUxQeHJLalQ4ZVcxWWhFOGRyd0pIOEd5bGUzTElqS2FTbVVaZzh2RWZUMXB6YVhMRGtNTzZOcnEyN0N2Tlc2cVBzNEhGS2t2R09iaEFDTTJNNHY5ZGtuQ21QOGJfalVxekpyYlVydDVWTTFXbEU5MWNtWG5pNXhqV2ZOMFhlOGhMaTFieFl0QUw0Y1loTE5tZ3FoejNtcmw4bkxmYkFRNC1WTkV0b1Q1d1ByOFVFZ1JZT1VC0gHAAUFVX3lxTE9LRVU4VDB4SnRkMmsyN2tTSHZaYURkczlxT0VzMWlsbEZOeDA5XzZYSkgzUlp4OFpqSGlfSkI3ME9fbDZDZVgtcENlREhjeWxlcm1oVktEWTYxbENtbG1JckswQmRDQkNQLVJjcXVVZXdBYjFCXzR3MVFnQTJQakFaOElPQUV1dWZpYVk0bU5sNmJ2OFNHVTJ2SEVfRUpHUUNxS1Z1LU84bTJvejJISDJvY0cwMkFqTjdicTZNUE52Rg?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></demanda>
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
+        <resposta id="londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>temlondrina.com.br</fonte><url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url></resposta>
         <resposta id="londrina-taxa-lixo-aprovada-teto-50-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/</url></resposta>
         <resposta id="londrina-taxa-lixo-comissao-justica-parecer-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/</url></resposta>
         <resposta id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="provavel" motivo="mesma cidade e tema, termo em comum: londrina"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></resposta>
@@ -713,6 +735,7 @@
       <par desfecho="com_resposta">
         <demanda id="londrina-taxa-coleta-lixo" cluster_id="limpeza-londrina-taxa-lixo" status="resolvido"><titulo>Câmara de Londrina rejeita o aumento no custo da Taxa de Coleta do Lixo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>newclique.com.br</fonte><url>https://www.newclique.com.br/post/camara-de-londrina-rejeita-o-aumento-no-custo-da-taxa-de-coleta-do-lixo/</url></demanda>
         <resposta id="londrina-taxa-lixo-emendas-oguido-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></resposta>
+        <resposta id="londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>temlondrina.com.br</fonte><url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url></resposta>
         <resposta id="londrina-taxa-lixo-aprovada-teto-50-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>pacocacomcebola.com.br</fonte><url>https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/</url></resposta>
         <resposta id="londrina-taxa-lixo-comissao-justica-parecer-2026-12-29" cluster_id="limpeza-londrina-taxa-lixo" tipo_sinal="proxy_legislativo" status="aberto" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Comissão de Justiça aprova parecer contrário ao recurso sobre a Taxa de Lixo por 4 a 0</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/2026/12/29/comissao-de-justica-aprova-parecer-contrario-ao-recurso-sobre-a-taxa-de-lixo-por-4-a-0/</url></resposta>
         <mesmo_fato id="londrina-taxa-lixo-camara-analisa-recurso-2026-12-28" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Câmara de Londrina analisa recurso sobre a Taxa de Lixo</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMilgFBVV95cUxONlhDbDZKMUdldm01cGlxZmV0eXYxTndGaEpOMzdRSjVwYk9QQmRRbU1idHdjZGt1X1lnSDRVcnVuTEpTVkl1eklUSFRuM2gwZ3VCV0ROOVB2eTJiR1VzU2NuTEhVVVpsNWlObkhoQm9rdGFiRF9MRkdzTkhtRUx2bmp2aDM0NGlfUThEUDZ5WEFYSkt6cmc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
@@ -840,7 +863,7 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <sintese_agrupamentos total_agrupamentos="9" itens_agrupados="54" itens_ranking="79" itens_sem_agrupamento="25">
+    <sintese_agrupamentos total_agrupamentos="9" itens_agrupados="55" itens_ranking="80" itens_sem_agrupamento="25">
       <criterio>Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.</criterio>
       <agrupamento cidade="Londrina" categoria="obras_viario" mencoes="12" evidencias_comentarios="0" urgencias_altas="7" dias_recorrencia="7" primeira_data="2026-12-14" ultima_data="2026-12-30">
         <rotulo>Obras e viário</rotulo>
@@ -894,13 +917,14 @@
         <item id="londrina-falta-agua-natal-continua-2026-12-25" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Moradores de Londrina seguem sem água no dia de Natal e cobram previsão da Sanepar</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhYKiZOxYjv/</url></item>
         <item id="londrina-falta-agua-vespera-natal-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Falta de água em vários bairros de Londrina na véspera de Natal</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhWIlPCR39I/</url></item>
       </agrupamento>
-      <agrupamento cidade="Londrina" categoria="saude" mencoes="5" evidencias_comentarios="0" urgencias_altas="5" dias_recorrencia="5" primeira_data="2026-12-15" ultima_data="2026-12-30">
+      <agrupamento cidade="Londrina" categoria="saude" mencoes="6" evidencias_comentarios="0" urgencias_altas="6" dias_recorrencia="5" primeira_data="2026-12-15" ultima_data="2026-12-30">
         <rotulo>Saúde</rotulo>
-        <fontes_distintas><fonte>portalverdade.com.br</fonte><fonte>taroba.com.br</fonte><fonte>Threads</fonte><fonte>Instagram</fonte></fontes_distintas>
+        <fontes_distintas><fonte>portalverdade.com.br</fonte><fonte>folhadelondrina.com.br</fonte><fonte>taroba.com.br</fonte><fonte>Threads</fonte><fonte>Instagram</fonte></fontes_distintas>
         <canais><canal>noticias</canal><canal>threads</canal><canal>instagram</canal></canais>
-        <status><aberto>4</aberto><em_atendimento>1</em_atendimento></status>
-        <desfechos><sem_resposta_registrada>1</sem_resposta_registrada><com_resposta>4</com_resposta></desfechos>
+        <status><aberto>5</aberto><em_atendimento>1</em_atendimento></status>
+        <desfechos><sem_resposta_registrada>2</sem_resposta_registrada><com_resposta>4</com_resposta></desfechos>
         <item id="londrina-upa-centro-demora-ventilacao-2026-12-30" cluster_id="saude-londrina-upa-centro-demora-ventilacao-2026-12-30" status="aberto"><titulo>Pacientes reclamam de demora e falta de ventilação em UPA de Londrina</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/</url></item>
+        <item id="londrina-ubs-maraba-furto-fiacao-2026-12-30" cluster_id="saude-londrina-ubs-maraba-fiacao" status="aberto"><titulo>Furto de fiação elétrica suspende atendimento na UBS Marabá</titulo><fonte>folhadelondrina.com.br</fonte><url>https://news.google.com/read/CBMitwFBVV95cUxPV0xxVHA0MWlBY0N0WG8zX0NUM2hqS0kxT1JZSDU1dmdvRHR4SWY4RlNSRF9jc1FYOXh2ZExkazdTT0FXQXhaSkpJM1VGVW5IRTdZUV9PcEN4UUN2YTdSOFRSX3FocE9iTk5EOTZOTGFqSG1TNnZzeFZWbW1sRHdidEFsYVRteGJOWjI5Y212ZC1VQWxPZ282NmNzQkNha1dSYk5ZZTh2LUV4RlhwelBHRVQ2N3JfTTA?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-santa-casa-protesto-assembleia-greve-2026-12-24" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina protestam contra atraso de salários e do 13º; assembleia para discutir greve é convocada para segunda-feira (28)</titulo><fonte>portalverdade.com.br</fonte><url>https://portalverdade.com.br/funcionarios-da-santa-casa-de-londrina-protestam-contra-atraso-de-salarios-e-do-13o/</url></item>
         <item id="londrina-santa-casa-paralisacao-pagamento" cluster_id="saude-londrina-santa-casa-pagamentos" status="aberto"><titulo>Funcionários da Santa Casa de Londrina fazem paralisação por falta de pagamento</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWV5T1RrV0JjVW5JOHR0bW9mYVRnNEh4WkJ2eFFmYjV4TWQ0NzdjSFl3bV91TVR6b3lMckZ6ZWY4WmRjTkp2N1F6WmJmS3hKdnk5cXlhMkJwNlI0b0FqT1hZV1hHc2V3b0x6b0JqV1hHc2V3b3NnNWJmS3h3b0x6b0Jq?oc=5</url></item>
         <item id="londrina-medicamentos-ubs-medicos" cluster_id="saude-londrina-centrofarma-medicamentos" status="em_atendimento"><titulo>Falta de medicamentos, fechamento de UBS e falta de médicos</titulo><fonte>Threads</fonte><url>https://www.threads.com/@adrikadr/post/DhBOcptkSjy</url></item>
@@ -960,15 +984,18 @@
         <item id="londrina-repasse-entidades-idosos" cluster_id="assistencia-londrina-idosos-repasse" status="resposta_anunciada"><titulo>Londrina terá de pagar R$ 947 mil a entidades que atendem idosos em 48 horas</titulo><fonte>gazetadoparana.com.br</fonte><url>https://gazetadoparana.com.br/publico/londrina-tera-de-pagar-r-947-mil-a-entidades-que-atendem-idosos-em-48-horas</url></item>
       </agrupamento>
     </sintese_agrupamentos>
-    <sinais_fracos total="2">
+    <sinais_fracos total="4">
       <criterio>Demanda (direta, sinal agregado ou cobrança institucional) com confianca=baixa fora do ranking principal: fica guardada e é promovida ao ranking se o mesmo cluster_id repetir em coleta posterior com confiança média/alta, ou se o mesmo item for reenviado com confiança maior. Resposta oficial, proxy legislativo e contexto ficam fora do ranking por desenho e não são sinais fracos.</criterio>
+      <sinal_fraco id="londrina-contrato-coleta-lixo-quebec-denuncia-2026-12-30" cluster_id="limpeza-londrina-contrato-coleta-quebec" confianca="baixa" status="aberto"><titulo>Boca Aberta denuncia suposto sobrepreço em contrato de coleta de lixo e pede apuração do GAECo</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/reel/1806940017056064/</url></sinal_fraco>
+      <sinal_fraco id="londrina-upa-centro-superlotada-covid-2026-12-30" cluster_id="saude-londrina-upa-centro-demora-ventilacao-2026-12-30" confianca="baixa" status="aberto"><titulo>Perfil afirma que UPA do Centro de Londrina está superlotada com pacientes de Covid</titulo><cidade>Londrina</cidade><categoria>saude</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhlyGnPo4eC/</url></sinal_fraco>
       <sinal_fraco id="londrina-pista-corrida-igapo-vergonha-2026-12-28" cluster_id="esporte-londrina-pista-igapo" confianca="baixa" status="aberto"><titulo>Morador classifica pista de corrida do Igapó como &apos;uma vergonha&apos; em vídeo</titulo><cidade>Londrina</cidade><categoria>esporte_lazer</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhefY_6u9dh/</url></sinal_fraco>
       <sinal_fraco id="londrina-falta-agua-recorrente-threads-2026-12-24" cluster_id="agua-londrina-falta-recorrente-2026-12-24" confianca="baixa" status="aberto"><titulo>Moradora relata falta de água recorrente em Londrina</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Threads</fonte><url>https://www.threads.com/@ahbassaco/post/DhWF_iamrIx</url></sinal_fraco>
     </sinais_fracos>
-    <gestao_oficial total="24">
+    <gestao_oficial total="25">
       <criterio>tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal</criterio>
       <registro id="londrina-taxa-lixo-emendas-oguido-2026-12-30"><titulo>Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%</titulo><data_publicacao>2026-12-30T17:05:59-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Marcelo Oguido (@marcelooguido)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>resposta_anunciada</status><url>https://www.instagram.com/reel/DhldhaCy5i8/</url></registro>
       <registro id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><data_publicacao>2026-12-30T16:35:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>bonde.com.br</fonte><autor>Redação Bonde</autor><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></registro>
+      <registro id="londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30"><titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>temlondrina.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url></registro>
       <registro id="londrina-taxa-lixo-aprovada-teto-50-2026-12-29"><titulo>Câmara aprova aumento da taxa de lixo de Londrina com teto de 50%</titulo><data_publicacao>2026-12-29T21:15:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.pacocacomcebola.com.br/camara-aprova-aumento-da-taxa-de-lixo-de-londrina-com-teto-de-50/</url></registro>
       <registro id="londrina-santa-casa-deficit-reorganizacao-2026-12-29"><titulo>Santa Casa de Londrina tenta reorganizar gestão com déficit de R$ 5 mi por mês</titulo><data_publicacao>2026-12-29T18:33:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>bonde.com.br</fonte><autor>Bruno Souza</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.bonde.com.br/bondenews/londrina/santa-casa-de-londrina-tenta-reorganizar-gestao-com-deficit-de-r-5-mi-por-mes</url></registro>
       <registro id="londrina-cirurgias-eletivas-fila-zerada-2026-12-29"><titulo>Secretaria de Saúde de Londrina diz ter zerado fila de espera de cirurgias eletivas em 2026</titulo><data_publicacao>2026-12-29T11:04:00-03:00</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>pacocacomcebola.com.br</fonte><autor/><sentimento>favoravel</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>em_atendimento</status><url>https://www.pacocacomcebola.com.br/politica/londrina-avanca-na-realizacao-de-cirurgias-eletivas-e-zera-fila-de-espera-em-2026</url></registro>
@@ -992,12 +1019,13 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="57">
+    <cobrancas_populacao total="58">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
       <registro id="londrina-muitos-buracos-ruas-oyamada-2026-12-30"><titulo>Morador relata muitos buracos nas ruas de Londrina</titulo><data_publicacao>2026-12-30T13:35:01-03:00</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Oyamada (@marcos.oyamada)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhlF7cJBPhi/</url></registro>
       <registro id="londrina-coleta-lixo-desde-23-dezembro-2026-12-30"><titulo>Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Léo José</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl</url></registro>
       <registro id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>larissa Brito (@larissa_britooficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></registro>
       <registro id="londrina-upa-centro-demora-ventilacao-2026-12-30"><titulo>Pacientes reclamam de demora e falta de ventilação em UPA de Londrina</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/</url></registro>
+      <registro id="londrina-contrato-coleta-lixo-quebec-denuncia-2026-12-30"><titulo>Boca Aberta denuncia suposto sobrepreço em contrato de coleta de lixo e pede apuração do GAECo</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Boca Aberta</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.facebook.com/reel/1806940017056064/</url></registro>
       <registro id="londrina-vazamento-rua-capivari-2026-12-29"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><data_publicacao>2026-12-29T18:05:28-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>LondrinaPod (@londrinapod)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></registro>
       <registro id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><data_publicacao>2026-12-29T15:28:45-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></registro>
       <registro id="londrina-entidades-pagamentos-janeiro-2026-12-29"><titulo>Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro</titulo><data_publicacao>2026-12-29</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
@@ -1053,14 +1081,14 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 113 registros coletados, o tema dominante no ranking é Obras e viário (21 de 79 itens do ranking), e Londrina concentra o maior volume (85 registros). A percepção predominante é crítico (74.3% dos registros), com 53 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (37 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 12 menções em 7 dia(s); 9 agrupamento(s) reúnem 54 dos 79 itens do ranking. 2 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 117 registros coletados, o tema dominante no ranking é Obras e viário (21 de 80 itens do ranking), e Londrina concentra o maior volume (89 registros). A percepção predominante é crítico (75.2% dos registros), com 55 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (38 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 4 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 12 menções em 7 dia(s); 9 agrupamento(s) reúnem 55 dos 80 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="21">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="85">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="89">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>53</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="37">Instagram</fonte_maior_repercussao>
+      <urgencias_altas_abertas>55</urgencias_altas_abertas>
+      <fonte_maior_repercussao contagem="38">Instagram</fonte_maior_repercussao>
       <maior_agrupamento cidade="Londrina" categoria="obras_viario" mencoes="12" evidencias_comentarios="0" dias_recorrencia="7">Obras e viário</maior_agrupamento>
-      <sinais_fracos_na_fila>2</sinais_fracos_na_fila>
+      <sinais_fracos_na_fila>4</sinais_fracos_na_fila>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
       <ressalva>Leitura dos registros coletados em conteúdo público indexado; não é pesquisa de opinião nem projeção de intenção de voto.</ressalva>
     </recomendacao_inteligencia>
@@ -1300,6 +1328,143 @@
     </palavras_chave>
     <fontes_relacionadas>
       <fonte_relacionada tipo="fonte"><nome>taroba.com.br (via Google Notícias)</nome><titulo>Pacientes reclamam de demora e falta de ventilação em UPA de Londrina</titulo><resumo>Mesmo fato, versão original do Tarobá exibida no Google Notícias como de 22 horas antes da coleta.</resumo><canal>noticias</canal><data/><url>https://news.google.com/read/CBMiqwFBVV95cUxQdkp1eXdhMHV4bFc0WHB1alpYSk9yejBoMDY4elZ2bVhYM1FteUVSaXJPTXdtdllNV3VCZmxFSURhZVlqQjdMWWRMTk5lZHMxQ2xRdFZOUXAzWm9WMEk0dEhtRDZRZGpvdk9fRDFtNUh0N3d6VXpOUlNFWXZfZlFydExCTkpNZ2wxc1c0eGhIR084anNiTWNoeUNPNGwyWS1PaU1BdFVpWC0zaFk?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-taxa-lixo-sancao-veto-teto-25-2026-12-30</id>
+    <titulo>Prefeito sanciona lei da taxa de lixo, mas veta limite de 25% para o aumento</titulo>
+    <resumo>Desfecho da votação da Taxa de Coleta de Lixo: segundo a Folha de Londrina via Google Notícias (&apos;10 horas atrás&apos; na manhã de 31/12) e o Tem Londrina (30/12), a lei que altera a taxa foi sancionada, com veto ao limite de 25% para o aumento aprovado nas emendas. Não é resolução da demanda contra o aumento; é o desfecho legislativo anunciado.</resumo>
+    <data_publicacao>2026-12-30</data_publicacao>
+    <data_fato>2026-12-30</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>temlondrina.com.br</fonte>
+    <autor/>
+    <url>https://temlondrina.com.br/cidade/lei-que-altera-taxa-da-coleta-de-lixo-em-londrina-e-sancionada-veja-o-que-muda/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>taxa de coleta de lixo</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>resposta_oficial</tipo_sinal>
+    <confianca>media</confianca>
+    <status>resposta_anunciada</status>
+    <cluster_id>limpeza-londrina-taxa-lixo</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>taxa de lixo</palavra>
+      <palavra>sancao</palavra>
+      <palavra>veto</palavra>
+      <palavra>teto de 25%</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-ubs-maraba-furto-fiacao-2026-12-30</id>
+    <titulo>Furto de fiação elétrica suspende atendimento na UBS Marabá</titulo>
+    <resumo>Manchete da Folha de Londrina exibida no Google Notícias (&apos;16 horas atrás&apos; na manhã de 31/12, dentro das 48h): furto de fiação elétrica suspendeu o atendimento na UBS Marabá, em Londrina. Título/resumo montados só com a manchete visível na busca, sem detalhe adicional confirmado.</resumo>
+    <data_publicacao>2026-12-30</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>folhadelondrina.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMitwFBVV95cUxPV0xxVHA0MWlBY0N0WG8zX0NUM2hqS0kxT1JZSDU1dmdvRHR4SWY4RlNSRF9jc1FYOXh2ZExkazdTT0FXQXhaSkpJM1VGVW5IRTdZUV9PcEN4UUN2YTdSOFRSX3FocE9iTk5EOTZOTGFqSG1TNnZzeFZWbW1sRHdidEFsYVRteGJOWjI5Y212ZC1VQWxPZ282NmNzQkNha1dSYk5ZZTh2LUV4RlhwelBHRVQ2N3JfTTA?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>UBS Marabá</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>suspensao de atendimento em UBS</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-londrina-ubs-maraba-fiacao</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>UBS Maraba</palavra>
+      <palavra>furto de fiacao</palavra>
+      <palavra>saude</palavra>
+      <palavra>falta de medico</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-contrato-coleta-lixo-quebec-denuncia-2026-12-30</id>
+    <titulo>Boca Aberta denuncia suposto sobrepreço em contrato de coleta de lixo e pede apuração do GAECo</titulo>
+    <resumo>Alegação não verificada de forma independente nesta coleta: em vídeo no Facebook na noite de 30/12, Boca Aberta afirma que Londrina renovou contrato de coleta de lixo com a empresa Quebec por valor acima do mercado e pede apuração do GAECo/MPPR. Sem confirmação em outra fonte; guardado como sinal fraco fora do ranking.</resumo>
+    <data_publicacao>2026-12-30</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>facebook</canal>
+    <fonte>Facebook</fonte>
+    <autor>Boca Aberta</autor>
+    <url>https://www.facebook.com/reel/1806940017056064/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>limpeza_urbana</categoria>
+    <subcategoria>contrato de coleta de lixo</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento>180 curtidas, 21 comentarios (busca social)</engajamento>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>limpeza-londrina-contrato-coleta-quebec</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>coleta de lixo</palavra>
+      <palavra>contrato</palavra>
+      <palavra>Quebec</palavra>
+      <palavra>GAECo</palavra>
+      <palavra>denuncia</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-upa-centro-superlotada-covid-2026-12-30</id>
+    <titulo>Perfil afirma que UPA do Centro de Londrina está superlotada com pacientes de Covid</titulo>
+    <resumo>Alegação não corroborada em outra fonte nesta coleta: post do perfil Você Viu Isso no Instagram (30/12, 20h, com réplica no Facebook) afirma superlotação da UPA do Centro com pacientes de Covid. Sem confirmação oficial ou de veículo local localizado; guardado como sinal fraco fora do ranking, no mesmo cluster da demora/falta de ventilação já salva na UPA Centro.</resumo>
+    <data_publicacao>2026-12-30</data_publicacao>
+    <data_fato>2026-12-30</data_fato>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>Você Viu Isso (@voceviuissonoticias)</autor>
+    <url>https://www.instagram.com/p/DhlyGnPo4eC/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>UPA do Centro</local_detalhe>
+    <categoria>saude</categoria>
+    <subcategoria>superlotacao UPA</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>aberto</status>
+    <cluster_id>saude-londrina-upa-centro-demora-ventilacao-2026-12-30</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>UPA Centro</palavra>
+      <palavra>superlotacao</palavra>
+      <palavra>Covid</palavra>
+      <palavra>saude</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada tipo="fonte"><nome>Você Viu Isso (Facebook)</nome><resumo>Replica do mesmo post sobre a UPA do Centro.</resumo><autor>Você Viu Isso</autor><canal>facebook</canal><data>2026-12-30</data><url>https://www.facebook.com/voceviuissonoticias/posts/pfbid02s8JdqFgMpdVWR6BGS1YC99AUTPKpyV1pkKCYDM6cE17u2YBKPTkcA1WQpoN32Lh1l</url></fonte_relacionada>
     </fontes_relacionadas>
   </item>
   <item>
