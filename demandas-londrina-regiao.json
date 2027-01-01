@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2026-12-31T21:50:14.073Z",
+  "gerado_em": "2027-01-01T09:50:10.562Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -213,23 +213,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 123,
-  "total_ranking": 84,
+  "total": 126,
+  "total_ranking": 86,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 123,
+      "total": 126,
       "favoravel": {
         "contagem": 4,
-        "percentual": 3.3
+        "percentual": 3.2
       },
       "neutro": {
-        "contagem": 28,
-        "percentual": 22.8
+        "contagem": 31,
+        "percentual": 24.6
       },
       "critico": {
         "contagem": 91,
-        "percentual": 74
+        "percentual": 72.2
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -238,62 +238,62 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 21,
-        "percentual_ranking": 25
+        "contagem": 22,
+        "percentual_ranking": 25.6
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
-        "contagem": 19,
-        "percentual_ranking": 22.6
+        "contagem": 20,
+        "percentual_ranking": 23.3
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 16,
-        "percentual_ranking": 19
+        "percentual_ranking": 18.6
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 8,
-        "percentual_ranking": 9.5
+        "percentual_ranking": 9.3
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 8.3
+        "percentual_ranking": 8.1
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 3,
-        "percentual_ranking": 3.6
+        "percentual_ranking": 3.5
       },
       {
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 2,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 2,
-        "percentual_ranking": 2.4
+        "percentual_ranking": 2.3
       },
       {
         "categoria": "energia",
@@ -311,7 +311,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 41
+        "contagem": 42
       },
       {
         "fonte": "taroba.com.br",
@@ -320,6 +320,10 @@
       {
         "fonte": "portalverdade.com.br",
         "contagem": 10
+      },
+      {
+        "fonte": "Facebook",
+        "contagem": 7
       },
       {
         "fonte": "folhadelondrina.com.br",
@@ -331,10 +335,6 @@
       },
       {
         "fonte": "bonde.com.br",
-        "contagem": 6
-      },
-      {
-        "fonte": "Facebook",
         "contagem": 6
       },
       {
@@ -350,11 +350,11 @@
         "contagem": 4
       },
       {
-        "fonte": "Threads",
-        "contagem": 3
+        "fonte": "tudoibipora.com.br",
+        "contagem": 4
       },
       {
-        "fonte": "tudoibipora.com.br",
+        "fonte": "Threads",
         "contagem": 3
       },
       {
@@ -417,11 +417,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 60
+        "contagem": 61
       },
       {
         "canal": "instagram",
-        "contagem": 42
+        "contagem": 43
       },
       {
         "canal": "site_oficial",
@@ -429,7 +429,7 @@
       },
       {
         "canal": "facebook",
-        "contagem": 6
+        "contagem": 7
       },
       {
         "canal": "threads",
@@ -439,11 +439,11 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 94
+        "contagem": 95
       },
       {
         "cidade": "Ibiporã",
-        "contagem": 11
+        "contagem": 13
       },
       {
         "cidade": "Cambé",
@@ -477,6 +477,10 @@
       },
       {
         "termo": "buraco",
+        "contagem": 11
+      },
+      {
+        "termo": "buracos",
         "contagem": 10
       },
       {
@@ -484,11 +488,11 @@
         "contagem": 10
       },
       {
-        "termo": "buracos",
-        "contagem": 9
+        "termo": "natal",
+        "contagem": 8
       },
       {
-        "termo": "natal",
+        "termo": "samae",
         "contagem": 8
       },
       {
@@ -500,8 +504,8 @@
         "contagem": 6
       },
       {
-        "termo": "samae",
-        "contagem": 6
+        "termo": "abastecimento",
+        "contagem": 5
       },
       {
         "termo": "cambé",
@@ -526,10 +530,6 @@
       {
         "termo": "vazamento",
         "contagem": 5
-      },
-      {
-        "termo": "abastecimento",
-        "contagem": 4
       },
       {
         "termo": "alagamento",
@@ -584,11 +584,19 @@
         "contagem": 3
       },
       {
+        "termo": "iptu",
+        "contagem": 3
+      },
+      {
         "termo": "ministério público",
         "contagem": 3
       },
       {
         "termo": "onda de calor",
+        "contagem": 3
+      },
+      {
+        "termo": "reservatórios",
         "contagem": 3
       },
       {
@@ -684,6 +692,10 @@
         "contagem": 2
       },
       {
+        "termo": "manutenção viária",
+        "contagem": 2
+      },
+      {
         "termo": "mato alto",
         "contagem": 2
       },
@@ -701,6 +713,10 @@
       },
       {
         "termo": "recurso",
+        "contagem": 2
+      },
+      {
+        "termo": "rua esburacada",
         "contagem": 2
       },
       {
@@ -932,6 +948,10 @@
         "contagem": 1
       },
       {
+        "termo": "comunicado",
+        "contagem": 1
+      },
+      {
         "termo": "concessionárias",
         "contagem": 1
       },
@@ -953,6 +973,10 @@
       },
       {
         "termo": "conveniadas",
+        "contagem": 1
+      },
+      {
+        "termo": "corte de água",
         "contagem": 1
       },
       {
@@ -1132,10 +1156,6 @@
         "contagem": 1
       },
       {
-        "termo": "iptu",
-        "contagem": 1
-      },
-      {
         "termo": "jacutinga",
         "contagem": 1
       },
@@ -1232,10 +1252,6 @@
         "contagem": 1
       },
       {
-        "termo": "manutenção viária",
-        "contagem": 1
-      },
-      {
         "termo": "marcelooguido",
         "contagem": 1
       },
@@ -1257,6 +1273,10 @@
       },
       {
         "termo": "médicos",
+        "contagem": 1
+      },
+      {
+        "termo": "meme",
         "contagem": 1
       },
       {
@@ -1325,6 +1345,10 @@
       },
       {
         "termo": "pagamentos de janeiro",
+        "contagem": 1
+      },
+      {
+        "termo": "pausa no abastecimento",
         "contagem": 1
       },
       {
@@ -1408,6 +1432,10 @@
         "contagem": 1
       },
       {
+        "termo": "prefeituradelondrina",
+        "contagem": 1
+      },
+      {
         "termo": "pressão da rede",
         "contagem": 1
       },
@@ -1480,10 +1508,6 @@
         "contagem": 1
       },
       {
-        "termo": "reservatórios",
-        "contagem": 1
-      },
-      {
         "termo": "resíduos",
         "contagem": 1
       },
@@ -1501,10 +1525,6 @@
       },
       {
         "termo": "rua canadá",
-        "contagem": 1
-      },
-      {
-        "termo": "rua esburacada",
         "contagem": 1
       },
       {
@@ -1536,6 +1556,10 @@
         "contagem": 1
       },
       {
+        "termo": "ruasdelondrina",
+        "contagem": 1
+      },
+      {
         "termo": "salários atrasados",
         "contagem": 1
       },
@@ -1553,6 +1577,10 @@
       },
       {
         "termo": "segurança viária",
+        "contagem": 1
+      },
+      {
+        "termo": "sem água",
         "contagem": 1
       },
       {
@@ -1691,6 +1719,10 @@
       },
       {
         "autor": "Adriana Adami (@adrikadr)",
+        "contagem": 1
+      },
+      {
+        "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
         "contagem": 1
       },
       {
@@ -1838,6 +1870,10 @@
         "contagem": 1
       },
       {
+        "autor": "Sandra Santos (@sandrafogaca_)",
+        "contagem": 1
+      },
+      {
         "autor": "Sanepar",
         "contagem": 1
       },
@@ -1865,17 +1901,211 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 84,
+        "demandas_ranking": 86,
         "resolvidas": 1,
         "cobranca_ativa": 14,
-        "com_resposta": 23,
+        "com_resposta": 29,
         "somente_indicacao": 3,
-        "sem_resposta_registrada": 43,
-        "respostas_oficiais": 14,
+        "sem_resposta_registrada": 39,
+        "respostas_oficiais": 15,
         "indicacoes": 13,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+            "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+            "data_publicacao": "2026-12-31T23:55:35-03:00",
+            "cidade": "Ibiporã",
+            "bairro": null,
+            "categoria": "agua_esgoto",
+            "canal": "noticias",
+            "fonte": "tudoibipora.com.br",
+            "autor": null,
+            "sentimento": "neutro",
+            "urgencia": "alta",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+            "cluster_id": "agua-ibipora-samae-abastecimento"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+              "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+              "data_publicacao": "2026-12-31T22:35:07-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "ibipora-sem-agua-sete-dias-2026-12-28",
+              "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
+              "data_publicacao": "2026-12-28T09:44:04-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Nossa Ibiporã (@nossa.ibipora)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/Dhfh-Siu8m2/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "ibipora-falta-agua-dias-portalverdade-2026-12-28",
+              "titulo": "Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média",
+              "data_publicacao": "2026-12-28",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": "Reproduções",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "ibipora-sem-gerador-falta-agua-2026-12-26",
+              "titulo": "Sem gerador de energia, Ibiporã fica mais uma vez sem água",
+              "data_publicacao": "2026-12-26T20:12:36-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "ibipora-falta-agua-oscila-natal-samae-2026-12-26",
+              "titulo": "Em Ibiporã, água vai e volta nas torneiras há cerca de 15 dias; Samae diz que bairros estavam abastecidos na noite de 25/12",
+              "data_publicacao": "2026-12-26T12:35:39-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "estacaosul.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "ibipora-samae-interrupcao-abastecimento-2026-12-23",
+              "titulo": "Mesmo com recorde de chuva, Samae de Ibiporã interrompe abastecimento",
+              "data_publicacao": "2026-12-23T20:50:51-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-buracos-aniversario-rua-2026-12-31",
+            "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
+            "data_publicacao": "2026-12-31T18:34:01-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "obras_viario",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Sandra Santos (@sandrafogaca_)",
+            "sentimento": "neutro",
+            "urgencia": "media",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhoMtYCulK4/",
+            "cluster_id": "viario-londrina-generalizado"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+              "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+              "data_publicacao": "2026-12-30T13:35:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Oyamada (@marcos.oyamada)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
+              "cluster_id": "viario-londrina-generalizado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-buracos-generalizados-uber",
+              "titulo": "Buracos generalizados e carro de aplicativo preso em cratera",
+              "data_publicacao": "2026-12-14",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Janete (@janete_em_londrina)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dg8kkHrimkF/",
+              "cluster_id": "viario-londrina-generalizado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
@@ -2361,6 +2591,24 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [
+            {
+              "id": "londrina-buracos-aniversario-rua-2026-12-31",
+              "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
+              "data_publicacao": "2026-12-31T18:34:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Sandra Santos (@sandrafogaca_)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhoMtYCulK4/",
+              "cluster_id": "viario-londrina-generalizado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-buracos-generalizados-uber",
               "titulo": "Buracos generalizados e carro de aplicativo preso em cratera",
@@ -3703,9 +3951,47 @@
             "url": "https://www.instagram.com/p/Dhfh-Siu8m2/",
             "cluster_id": "agua-ibipora-samae-abastecimento"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+              "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+              "data_publicacao": "2026-12-31T22:35:07-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+              "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+              "data_publicacao": "2026-12-31T23:55:35-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-falta-agua-dias-portalverdade-2026-12-28",
               "titulo": "Moradores ficam dias sem água no calor; Samae de Ibiporã cita consumo muito acima da média",
@@ -3822,9 +4108,47 @@
             "url": "https://portalverdade.com.br/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias/",
             "cluster_id": "agua-ibipora-samae-abastecimento"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+              "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+              "data_publicacao": "2026-12-31T22:35:07-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+              "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+              "data_publicacao": "2026-12-31T23:55:35-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-sem-agua-sete-dias-2026-12-28",
               "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
@@ -5068,9 +5392,47 @@
             "url": "https://tudoibipora.com.br/sem-gerador-de-energia-ibipora-fica-mais-uma-vez-sem-agua/",
             "cluster_id": "agua-ibipora-samae-abastecimento"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+              "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+              "data_publicacao": "2026-12-31T22:35:07-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+              "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+              "data_publicacao": "2026-12-31T23:55:35-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-sem-agua-sete-dias-2026-12-28",
               "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
@@ -5187,9 +5549,47 @@
             "url": "https://estacaosul.com.br/news/viewAuto/em-meio-a-recordes-de-calor-e-festas-de-fim-de-ano-milhares-de-paranaenses-ficam-sem-agua-por-dias",
             "cluster_id": "agua-ibipora-samae-abastecimento"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+              "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+              "data_publicacao": "2026-12-31T22:35:07-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+              "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+              "data_publicacao": "2026-12-31T23:55:35-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-sem-agua-sete-dias-2026-12-28",
               "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
@@ -6406,9 +6806,47 @@
             "url": "https://tudoibipora.com.br/mesmo-com-recorde-de-chuva-samae-de-ibipora-interrompe-abastecimento/",
             "cluster_id": "agua-ibipora-samae-abastecimento"
           },
-          "desfecho": "sem_resposta_registrada",
-          "respostas": [],
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+              "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+              "data_publicacao": "2026-12-31T22:35:07-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "resposta_anunciada",
+              "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "mesmo_fato": [
+            {
+              "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+              "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+              "data_publicacao": "2026-12-31T23:55:35-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "ibipora-sem-agua-sete-dias-2026-12-28",
               "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
@@ -7800,6 +8238,24 @@
           "respostas": [],
           "mesmo_fato": [
             {
+              "id": "londrina-buracos-aniversario-rua-2026-12-31",
+              "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
+              "data_publicacao": "2026-12-31T18:34:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Sandra Santos (@sandrafogaca_)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhoMtYCulK4/",
+              "cluster_id": "viario-londrina-generalizado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
               "titulo": "Morador relata muitos buracos nas ruas de Londrina",
               "data_publicacao": "2026-12-30T13:35:01-03:00",
@@ -8443,10 +8899,263 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 9,
-      "itens_agrupados": 58,
-      "itens_ranking": 84,
+      "itens_agrupados": 60,
+      "itens_ranking": 86,
       "itens_sem_agrupamento": 26,
       "agrupamentos": [
+        {
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "rotulo": "Obras e viário",
+          "mencoes": 13,
+          "evidencias_comentarios": 0,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Instagram",
+            "taroba.com.br",
+            "Facebook"
+          ],
+          "canais": [
+            "instagram",
+            "noticias",
+            "facebook"
+          ],
+          "urgencias_altas": 7,
+          "status": {
+            "aberto": 13
+          },
+          "desfechos": {
+            "sem_resposta_registrada": 11,
+            "somente_indicacao": 2
+          },
+          "primeira_data": "2026-12-14",
+          "ultima_data": "2026-12-31",
+          "dias_recorrencia": 8,
+          "itens": [
+            {
+              "id": "londrina-buracos-aniversario-rua-2026-12-31",
+              "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
+              "data_publicacao": "2026-12-31T18:34:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Sandra Santos (@sandrafogaca_)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhoMtYCulK4/",
+              "cluster_id": "viario-londrina-generalizado"
+            },
+            {
+              "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
+              "titulo": "Morador relata muitos buracos nas ruas de Londrina",
+              "data_publicacao": "2026-12-30T13:35:01-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Oyamada (@marcos.oyamada)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
+              "cluster_id": "viario-londrina-generalizado"
+            },
+            {
+              "id": "londrina-buracos-rua-vasco-da-gama",
+              "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
+              "data_publicacao": "2026-12-25T10:52:25-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Buracos em Londrina (@buracosemlondrina)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhX7amPJEtg/",
+              "cluster_id": "viario-londrina-vasco-da-gama"
+            },
+            {
+              "id": "londrina-buraco-curva-seis-meses-taroba",
+              "titulo": "Buraco em curva há seis meses preocupa moradores em Londrina",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "viario-londrina-buraco-curva-seis-meses"
+            },
+            {
+              "id": "londrina-via-san-lake-recanto-salto",
+              "titulo": "Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Andre Luz (@andreluzoficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhG_nLbtYfD/",
+              "cluster_id": "viario-londrina-san-lake"
+            },
+            {
+              "id": "londrina-crateras-avenida-das-torres",
+              "titulo": "Crateras na Avenida das Torres e danos a veículos",
+              "data_publicacao": "2026-12-17",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Felipe Macedo/Macedão TV (@emacedao)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhEEw6Ov-l-/",
+              "cluster_id": "viario-londrina-avenida-torres"
+            },
+            {
+              "id": "londrina-buraco-rua-camilo-simoes",
+              "titulo": "Buraco com água na Rua Camilo Simões",
+              "data_publicacao": "2026-12-16",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Chiara Camargo (@chiaracamargo_)",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhAtkuhRXNY/",
+              "cluster_id": "viario-londrina-camilo-simoes"
+            },
+            {
+              "id": "londrina-buracos-tampa-bueiro",
+              "titulo": "Buracos e tampa de bueiro afundada em via movimentada",
+              "data_publicacao": "2026-12-16",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Modo Chef (@mariano_modochef)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhBaz-2hH8e/",
+              "cluster_id": "viario-londrina-bueiro"
+            },
+            {
+              "id": "londrina-avenida-maringa-drenagem",
+              "titulo": "Avenida Maringá com asfalto deteriorado e acúmulo de água",
+              "data_publicacao": "2026-12-14",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Shop do Berna",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/reel/1002321389224399/",
+              "cluster_id": "viario-londrina-avenida-maringa"
+            },
+            {
+              "id": "londrina-buracos-generalizados-uber",
+              "titulo": "Buracos generalizados e carro de aplicativo preso em cratera",
+              "data_publicacao": "2026-12-14",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Janete (@janete_em_londrina)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dg8kkHrimkF/",
+              "cluster_id": "viario-londrina-generalizado"
+            },
+            {
+              "id": "londrina-buraco-perto-escola-taroba",
+              "titulo": "Buraco no asfalto preocupa motoristas perto de escola em Londrina",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipgFBVV95cUxPQVRUR0ZpWTNjVWFmQldiS1VRWWtLa2RIV0w4aUQ3V3VPb19NNVE5MV9WLXhhVkRzRHJyUDItYWRPTTItZTB3cFFTRWxNS3hDTDF5UDZ6ZXYyZTUxcm9QNDI2a19qSFAxem5YdXV4b2tWZDUtZ2RqTzlaZGhRVTRCc0hkb3NXUkFHX2xQanN4YVl1dEVJcWpocF9nTmJtQzVxZW96ckdB?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "viario-londrina-buraco-escola-taroba"
+            },
+            {
+              "id": "londrina-estrada-limoeiro-manutencao",
+              "titulo": "Associação cobra manutenção na Estrada do Limoeiro, em Londrina",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "viario-londrina-estrada-limoeiro"
+            },
+            {
+              "id": "londrina-bueiro-entupido-tres-anos",
+              "titulo": "Bueiro entupido há três anos provoca buraco em rua de Londrina",
+              "data_publicacao": null,
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "drenagem-londrina-bueiro-tres-anos"
+            }
+          ]
+        },
         {
           "cidade": "Londrina",
           "bairro": null,
@@ -8686,242 +9395,6 @@
               "status": "aberto",
               "url": "https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias",
               "cluster_id": "limpeza-londrina-descarte-irregular"
-            }
-          ]
-        },
-        {
-          "cidade": "Londrina",
-          "bairro": null,
-          "categoria": "obras_viario",
-          "rotulo": "Obras e viário",
-          "mencoes": 12,
-          "evidencias_comentarios": 0,
-          "bairros_afetados": [],
-          "fontes_distintas": [
-            "Instagram",
-            "taroba.com.br",
-            "Facebook"
-          ],
-          "canais": [
-            "instagram",
-            "noticias",
-            "facebook"
-          ],
-          "urgencias_altas": 7,
-          "status": {
-            "aberto": 12
-          },
-          "desfechos": {
-            "sem_resposta_registrada": 10,
-            "somente_indicacao": 2
-          },
-          "primeira_data": "2026-12-14",
-          "ultima_data": "2026-12-30",
-          "dias_recorrencia": 7,
-          "itens": [
-            {
-              "id": "londrina-muitos-buracos-ruas-oyamada-2026-12-30",
-              "titulo": "Morador relata muitos buracos nas ruas de Londrina",
-              "data_publicacao": "2026-12-30T13:35:01-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Oyamada (@marcos.oyamada)",
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhlF7cJBPhi/",
-              "cluster_id": "viario-londrina-generalizado"
-            },
-            {
-              "id": "londrina-buracos-rua-vasco-da-gama",
-              "titulo": "Buracos na Rua Vasco da Gama, perto do HU, estouram dois pneus de cidadão",
-              "data_publicacao": "2026-12-25T10:52:25-03:00",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Buracos em Londrina (@buracosemlondrina)",
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/p/DhX7amPJEtg/",
-              "cluster_id": "viario-londrina-vasco-da-gama"
-            },
-            {
-              "id": "londrina-buraco-curva-seis-meses-taroba",
-              "titulo": "Buraco em curva há seis meses preocupa moradores em Londrina",
-              "data_publicacao": "2026-12-23",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMinwFBVV95cUxPUmlSOEZCWDhaN0RCLTRUZS1JQjU0b1NwTGJCekF0NWFLTDd0T2lEaVJWTG10YnZ4eGpuTl8wOW40RTNlb1JMRkhQMkRCNUF3QlVEVHY4MmMwTzhXemNlRVBEWFdDTWtYQmRrSVR3bktLTVJuODQxR1k3TFg3OFlGb0d4SlpmbWxpOXJFVXNOWmRWZERUekpRaWRrTFdTOUU?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "viario-londrina-buraco-curva-seis-meses"
-            },
-            {
-              "id": "londrina-via-san-lake-recanto-salto",
-              "titulo": "Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada",
-              "data_publicacao": "2026-12-18",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Andre Luz (@andreluzoficial)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhG_nLbtYfD/",
-              "cluster_id": "viario-londrina-san-lake"
-            },
-            {
-              "id": "londrina-crateras-avenida-das-torres",
-              "titulo": "Crateras na Avenida das Torres e danos a veículos",
-              "data_publicacao": "2026-12-17",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Felipe Macedo/Macedão TV (@emacedao)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhEEw6Ov-l-/",
-              "cluster_id": "viario-londrina-avenida-torres"
-            },
-            {
-              "id": "londrina-buraco-rua-camilo-simoes",
-              "titulo": "Buraco com água na Rua Camilo Simões",
-              "data_publicacao": "2026-12-16",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Chiara Camargo (@chiaracamargo_)",
-              "sentimento": "neutro",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhAtkuhRXNY/",
-              "cluster_id": "viario-londrina-camilo-simoes"
-            },
-            {
-              "id": "londrina-buracos-tampa-bueiro",
-              "titulo": "Buracos e tampa de bueiro afundada em via movimentada",
-              "data_publicacao": "2026-12-16",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Modo Chef (@mariano_modochef)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/DhBaz-2hH8e/",
-              "cluster_id": "viario-londrina-bueiro"
-            },
-            {
-              "id": "londrina-avenida-maringa-drenagem",
-              "titulo": "Avenida Maringá com asfalto deteriorado e acúmulo de água",
-              "data_publicacao": "2026-12-14",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "facebook",
-              "fonte": "Facebook",
-              "autor": "Shop do Berna",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.facebook.com/reel/1002321389224399/",
-              "cluster_id": "viario-londrina-avenida-maringa"
-            },
-            {
-              "id": "londrina-buracos-generalizados-uber",
-              "titulo": "Buracos generalizados e carro de aplicativo preso em cratera",
-              "data_publicacao": "2026-12-14",
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "instagram",
-              "fonte": "Instagram",
-              "autor": "Janete (@janete_em_londrina)",
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "demanda_cidada_direta",
-              "status": "aberto",
-              "url": "https://www.instagram.com/reel/Dg8kkHrimkF/",
-              "cluster_id": "viario-londrina-generalizado"
-            },
-            {
-              "id": "londrina-buraco-perto-escola-taroba",
-              "titulo": "Buraco no asfalto preocupa motoristas perto de escola em Londrina",
-              "data_publicacao": null,
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMipgFBVV95cUxPQVRUR0ZpWTNjVWFmQldiS1VRWWtLa2RIV0w4aUQ3V3VPb19NNVE5MV9WLXhhVkRzRHJyUDItYWRPTTItZTB3cFFTRWxNS3hDTDF5UDZ6ZXYyZTUxcm9QNDI2a19qSFAxem5YdXV4b2tWZDUtZ2RqTzlaZGhRVTRCc0hkb3NXUkFHX2xQanN4YVl1dEVJcWpocF9nTmJtQzVxZW96ckdB?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "viario-londrina-buraco-escola-taroba"
-            },
-            {
-              "id": "londrina-estrada-limoeiro-manutencao",
-              "titulo": "Associação cobra manutenção na Estrada do Limoeiro, em Londrina",
-              "data_publicacao": null,
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "media",
-              "tipo_sinal": "cobranca_institucional",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "viario-londrina-estrada-limoeiro"
-            },
-            {
-              "id": "londrina-bueiro-entupido-tres-anos",
-              "titulo": "Bueiro entupido há três anos provoca buraco em rua de Londrina",
-              "data_publicacao": null,
-              "cidade": "Londrina",
-              "bairro": null,
-              "categoria": "obras_viario",
-              "canal": "noticias",
-              "fonte": "taroba.com.br",
-              "autor": null,
-              "sentimento": "critico",
-              "urgencia": "alta",
-              "tipo_sinal": "sinal_agregado",
-              "status": "aberto",
-              "url": "https://news.google.com/read/CBMiogFBVV95cUxOckFVOGJfUDFvU2hXMHIyNmVOWVhMY3FqSGtjVWVlclViVXlOQXJpRGE1TlM5TFI3Q0ZvMWNzUElwM0hua25LU3JKM0pVMzVpUm5GUE0tcVY1X2IxMS0tM2ZmOVgxUlVBS2drNWxnSG5KNFJudm01c3ZyekU3NHhLNEFwV0EwX0QwSXAxUkRqUHpRRUdhWXNYaE5nc1RLLVFtaEE?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-              "cluster_id": "drenagem-londrina-bueiro-tres-anos"
             }
           ]
         },
@@ -9269,30 +9742,47 @@
           "bairro": null,
           "categoria": "agua_esgoto",
           "rotulo": "Água e esgoto",
-          "mencoes": 5,
+          "mencoes": 6,
           "evidencias_comentarios": 0,
           "bairros_afetados": [],
           "fontes_distintas": [
+            "tudoibipora.com.br",
             "Instagram",
             "portalverdade.com.br",
-            "tudoibipora.com.br",
             "estacaosul.com.br"
           ],
           "canais": [
-            "instagram",
-            "noticias"
+            "noticias",
+            "instagram"
           ],
-          "urgencias_altas": 5,
+          "urgencias_altas": 6,
           "status": {
-            "aberto": 5
+            "aberto": 6
           },
           "desfechos": {
-            "sem_resposta_registrada": 5
+            "com_resposta": 6
           },
           "primeira_data": "2026-12-23",
-          "ultima_data": "2026-12-28",
-          "dias_recorrencia": 3,
+          "ultima_data": "2026-12-31",
+          "dias_recorrencia": 4,
           "itens": [
+            {
+              "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+              "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+              "data_publicacao": "2026-12-31T23:55:35-03:00",
+              "cidade": "Ibiporã",
+              "bairro": null,
+              "categoria": "agua_esgoto",
+              "canal": "noticias",
+              "fonte": "tudoibipora.com.br",
+              "autor": null,
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+              "cluster_id": "agua-ibipora-samae-abastecimento"
+            },
             {
               "id": "ibipora-sem-agua-sete-dias-2026-12-28",
               "titulo": "Moradora de Ibiporã relata estar há 7 dias sem água no calor",
@@ -9809,8 +10299,24 @@
     },
     "gestao_oficial": {
       "criterio": "tipo_sinal resposta_oficial ou proxy_legislativo (respostas oficiais e indicações/pedidos de vereadores), fora do ranking principal",
-      "total": 27,
+      "total": 28,
       "itens": [
+        {
+          "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+          "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+          "data_publicacao": "2026-12-31T22:35:07-03:00",
+          "cidade": "Ibiporã",
+          "bairro": null,
+          "categoria": "agua_esgoto",
+          "canal": "facebook",
+          "fonte": "Facebook",
+          "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+          "sentimento": "neutro",
+          "urgencia": "alta",
+          "tipo_sinal": "resposta_oficial",
+          "status": "resposta_anunciada",
+          "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l"
+        },
         {
           "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
           "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
@@ -10247,8 +10753,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 61,
+      "total": 62,
       "itens": [
+        {
+          "id": "londrina-buracos-aniversario-rua-2026-12-31",
+          "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
+          "data_publicacao": "2026-12-31T18:34:01-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Sandra Santos (@sandrafogaca_)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhoMtYCulK4/"
+        },
         {
           "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
           "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -11228,31 +11750,31 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 123 registros coletados, o tema dominante no ranking é Obras e viário (21 de 84 itens do ranking), e Londrina concentra o maior volume (94 registros). A percepção predominante é crítico (74% dos registros), com 58 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (41 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 23 com resposta ou atendimento registrado, 3 só com indicação de vereador e 43 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é limpeza urbana em Londrina, com 12 menções em 9 dia(s); 9 agrupamento(s) reúnem 58 dos 84 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 126 registros coletados, o tema dominante no ranking é Obras e viário (22 de 86 itens do ranking), e Londrina concentra o maior volume (95 registros). A percepção predominante é crítico (72.2% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (42 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 39 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 13 menções em 8 dia(s); 9 agrupamento(s) reúnem 60 dos 86 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 21,
-        "percentual_ranking": 25
+        "contagem": 22,
+        "percentual_ranking": 25.6
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 94
+        "contagem": 95
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 58,
+      "urgencias_altas_abertas": 59,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 41
+        "contagem": 42
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
         "bairro": null,
-        "categoria": "limpeza_urbana",
-        "rotulo": "Limpeza urbana",
-        "mencoes": 12,
+        "categoria": "obras_viario",
+        "rotulo": "Obras e viário",
+        "mencoes": 13,
         "evidencias_comentarios": 0,
-        "dias_recorrencia": 9
+        "dias_recorrencia": 8
       },
       "sinais_fracos_na_fila": 4,
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
@@ -11261,6 +11783,120 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
+      "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
+      "resumo": "O Samae anunciou nova pausa no abastecimento de Ibiporã na madrugada de 1º/1, com corte previsto para 1h e religação em todo o município a partir das 6h; o comunicado saiu nos stories do Instagram por volta das 21h30 de 31/12, menos de quatro horas antes do corte. É o quinto episódio em 11 dias, com justificativa de alto consumo e necessidade de recuperar os reservatórios; no pico, a cidade pediu cerca de 1,5 milhão de litros por hora contra produção de 900 mil. O veículo cobra resposta do Samae e da Prefeitura.",
+      "data_publicacao": "2026-12-31T23:55:35-03:00",
+      "data_fato": "2027-01-01",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "tudoibipora.com.br",
+      "autor": null,
+      "url": "https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/",
+      "cidade": "Ibiporã",
+      "bairro": null,
+      "local_detalhe": "todo o município",
+      "categoria": "agua_esgoto",
+      "subcategoria": "interrupção de abastecimento",
+      "urgencia": "alta",
+      "sentimento": "revolta",
+      "engajamento": null,
+      "palavras_chave": [
+        "sem água",
+        "Samae",
+        "abastecimento",
+        "reservatórios",
+        "corte de água"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "agua-ibipora-samae-abastecimento",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "tudoibipora.com.br",
+          "titulo": "Na virada de Ano-Novo, Ibiporã amanhece com torneiras secas",
+          "canal": "noticias",
+          "data": "2026-12-31",
+          "url": "https://tudoibipora.com.br/na-virada-de-ano-novo-ibipora-amanhece-com-torneiras-secas/",
+          "tipo": "fonte",
+          "resumo": "Episódio anterior do mesmo fato: Samae cortou o abastecimento na madrugada de 31/12, com aviso no Instagram por volta das 23h30 de 30/12 e previsão de retorno a partir das 5h.",
+          "bairro": null,
+          "autor": null
+        }
+      ]
+    },
+    {
+      "id": "ibipora-samae-comunicado-pausa-agua-2027-01-01",
+      "titulo": "Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios",
+      "resumo": "Print de story do perfil samaeibipora divulgado no Facebook na noite de 31/12 traz comunicado oficial: devido ao alto consumo dos últimos dias, o Samae pausará o abastecimento na madrugada para permitir captação contínua e recuperar os reservatórios, com interrupção prevista para 1h e retorno em todo o município a partir das 6h de sexta-feira, 1º/1, para garantir o fornecimento regular nos próximos dias. É anúncio de medida, não confirmação de normalização.",
+      "data_publicacao": "2026-12-31T22:35:07-03:00",
+      "data_fato": "2027-01-01",
+      "periodo": "principal",
+      "canal": "facebook",
+      "fonte": "Facebook",
+      "autor": "Adriana Jacobowski (print de story de @samaeibipora)",
+      "url": "https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l",
+      "cidade": "Ibiporã",
+      "bairro": null,
+      "local_detalhe": "todo o município",
+      "categoria": "agua_esgoto",
+      "subcategoria": "comunicado de interrupção de abastecimento",
+      "urgencia": "alta",
+      "sentimento": "neutro",
+      "engajamento": "0 curtidas, 0 comentários",
+      "palavras_chave": [
+        "Samae",
+        "comunicado",
+        "pausa no abastecimento",
+        "reservatórios"
+      ],
+      "tipo_sinal": "resposta_oficial",
+      "confianca": "media",
+      "status": "resposta_anunciada",
+      "cluster_id": "agua-ibipora-samae-abastecimento",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-buracos-aniversario-rua-2026-12-31",
+      "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
+      "resumo": "Em vídeo publicado na noite de 31/12, moradora mostra rua residencial de Londrina com grandes buracos cheios de cascalho em frente à sua casa, diz que os buracos aumentam com a passagem dos carros, que paga o IPTU em dia e questiona se os buracos continuarão no ano novo, desejando ruas boas para 2027. Bairro e rua não são informados no post.",
+      "data_publicacao": "2026-12-31T18:34:01-03:00",
+      "data_fato": "2026-12-31",
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Sandra Santos (@sandrafogaca_)",
+      "url": "https://www.instagram.com/reel/DhoMtYCulK4/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "obras_viario",
+      "subcategoria": "buracos em rua residencial",
+      "urgencia": "media",
+      "sentimento": "revolta",
+      "engajamento": "44 curtidas, 6 comentários",
+      "palavras_chave": [
+        "buracos",
+        "rua esburacada",
+        "IPTU",
+        "manutenção viária",
+        "#meme",
+        "#prefeituradelondrina",
+        "#buraco",
+        "#ruasdelondrina",
+        "#iptu"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-generalizado",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
       "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
