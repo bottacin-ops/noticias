@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2027-01-01T09:50:10.562Z",
+  "gerado_em": "2027-01-01T15:50:15.457Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -213,23 +213,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 126,
-  "total_ranking": 86,
+  "total": 128,
+  "total_ranking": 87,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 126,
+      "total": 128,
       "favoravel": {
         "contagem": 4,
-        "percentual": 3.2
+        "percentual": 3.1
       },
       "neutro": {
-        "contagem": 31,
-        "percentual": 24.6
+        "contagem": 33,
+        "percentual": 25.8
       },
       "critico": {
         "contagem": 91,
-        "percentual": 72.2
+        "percentual": 71.1
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -239,37 +239,43 @@
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 22,
-        "percentual_ranking": 25.6
+        "percentual_ranking": 25.3
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 20,
-        "percentual_ranking": 23.3
+        "percentual_ranking": 23
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 16,
-        "percentual_ranking": 18.6
+        "percentual_ranking": 18.4
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 8,
-        "percentual_ranking": 9.3
+        "percentual_ranking": 9.2
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 8.1
+        "percentual_ranking": 8
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 3,
-        "percentual_ranking": 3.5
+        "percentual_ranking": 3.4
+      },
+      {
+        "categoria": "servicos_publicos",
+        "rotulo": "Serviços públicos",
+        "contagem": 3,
+        "percentual_ranking": 3.4
       },
       {
         "categoria": "assistencia_social",
@@ -290,32 +296,26 @@
         "percentual_ranking": 2.3
       },
       {
-        "categoria": "servicos_publicos",
-        "rotulo": "Serviços públicos",
-        "contagem": 2,
-        "percentual_ranking": 2.3
-      },
-      {
         "categoria": "energia",
         "rotulo": "Energia",
         "contagem": 1,
-        "percentual_ranking": 1.2
+        "percentual_ranking": 1.1
       },
       {
         "categoria": "meio_ambiente",
         "rotulo": "Meio ambiente",
         "contagem": 1,
-        "percentual_ranking": 1.2
+        "percentual_ranking": 1.1
       }
     ],
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 42
+        "contagem": 43
       },
       {
         "fonte": "taroba.com.br",
-        "contagem": 13
+        "contagem": 14
       },
       {
         "fonte": "portalverdade.com.br",
@@ -417,11 +417,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 61
+        "contagem": 62
       },
       {
         "canal": "instagram",
-        "contagem": 43
+        "contagem": 44
       },
       {
         "canal": "site_oficial",
@@ -439,7 +439,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 95
+        "contagem": 97
       },
       {
         "cidade": "Ibiporã",
@@ -480,11 +480,11 @@
         "contagem": 11
       },
       {
-        "termo": "buracos",
-        "contagem": 10
+        "termo": "taxa de lixo",
+        "contagem": 11
       },
       {
-        "termo": "taxa de lixo",
+        "termo": "buracos",
         "contagem": 10
       },
       {
@@ -504,6 +504,10 @@
         "contagem": 6
       },
       {
+        "termo": "repasse",
+        "contagem": 6
+      },
+      {
         "termo": "abastecimento",
         "contagem": 5
       },
@@ -513,10 +517,6 @@
       },
       {
         "termo": "drenagem",
-        "contagem": 5
-      },
-      {
-        "termo": "repasse",
         "contagem": 5
       },
       {
@@ -724,6 +724,10 @@
         "contagem": 2
       },
       {
+        "termo": "segurança viária",
+        "contagem": 2
+      },
+      {
         "termo": "subsídio",
         "contagem": 2
       },
@@ -785,6 +789,10 @@
       },
       {
         "termo": "agepar",
+        "contagem": 1
+      },
+      {
+        "termo": "agoraemlondrina",
         "contagem": 1
       },
       {
@@ -1053,6 +1061,10 @@
       },
       {
         "termo": "estrada rural",
+        "contagem": 1
+      },
+      {
+        "termo": "excesso de velocidade",
         "contagem": 1
       },
       {
@@ -1336,7 +1348,15 @@
         "contagem": 1
       },
       {
+        "termo": "newslondrina",
+        "contagem": 1
+      },
+      {
         "termo": "nova olinda",
+        "contagem": 1
+      },
+      {
+        "termo": "obras",
         "contagem": 1
       },
       {
@@ -1472,6 +1492,10 @@
         "contagem": 1
       },
       {
+        "termo": "ratinhojr",
+        "contagem": 1
+      },
+      {
         "termo": "recape",
         "contagem": 1
       },
@@ -1576,15 +1600,15 @@
         "contagem": 1
       },
       {
-        "termo": "segurança viária",
-        "contagem": 1
-      },
-      {
         "termo": "sem água",
         "contagem": 1
       },
       {
         "termo": "serviços municipais",
+        "contagem": 1
+      },
+      {
+        "termo": "serviços públicos",
         "contagem": 1
       },
       {
@@ -1620,6 +1644,14 @@
         "contagem": 1
       },
       {
+        "termo": "tiagoamaral",
+        "contagem": 1
+      },
+      {
+        "termo": "trânsito",
+        "contagem": 1
+      },
+      {
         "termo": "traves",
         "contagem": 1
       },
@@ -1629,6 +1661,10 @@
       },
       {
         "termo": "ubs maraba",
+        "contagem": 1
+      },
+      {
+        "termo": "umnovotempoparalondrina",
         "contagem": 1
       },
       {
@@ -1699,6 +1735,10 @@
       },
       {
         "autor": "Marcelo Oguido (@marcelooguido)",
+        "contagem": 2
+      },
+      {
+        "autor": "News Londrina | Maurão (@newslondrinaoficial)",
         "contagem": 2
       },
       {
@@ -1818,10 +1858,6 @@
         "contagem": 1
       },
       {
-        "autor": "News Londrina | Maurão (@newslondrinaoficial)",
-        "contagem": 1
-      },
-      {
         "autor": "Nossa Ibiporã (@nossa.ibipora)",
         "contagem": 1
       },
@@ -1901,10 +1937,10 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 86,
+        "demandas_ranking": 87,
         "resolvidas": 1,
         "cobranca_ativa": 14,
-        "com_resposta": 29,
+        "com_resposta": 30,
         "somente_indicacao": 3,
         "sem_resposta_registrada": 39,
         "respostas_oficiais": 15,
@@ -3192,6 +3228,68 @@
               "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
             }
           ]
+        },
+        {
+          "demanda": {
+            "id": "londrina-repasse-80-milhoes-cobranca-obras-2026-12-30",
+            "titulo": "Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina",
+            "data_publicacao": "2026-12-30",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "servicos_publicos",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+            "sentimento": "neutro",
+            "urgencia": "media",
+            "tipo_sinal": "cobranca_institucional",
+            "status": "aberto",
+            "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+            "cluster_id": "transporte-londrina-subsidio"
+          },
+          "desfecho": "com_resposta",
+          "respostas": [
+            {
+              "id": "londrina-transporte-subsidio-80-milhoes-estado-2026-12-31",
+              "titulo": "Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo",
+              "data_publicacao": "2026-12-31",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde com N.Com",
+              "sentimento": "favoravel",
+              "urgencia": "media",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/economia/ratinho-junior-manda-r-80-milhoes-a-londrina-para-o-transporte-coletivo",
+              "cluster_id": "transporte-londrina-subsidio",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-subsidio-transporte-controle",
+              "titulo": "Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina",
+              "data_publicacao": "2026-12-18",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "transporte",
+              "canal": "noticias",
+              "fonte": "orlandogonzalez.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "resposta_anunciada",
+              "url": "https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html",
+              "cluster_id": "transporte-londrina-subsidio",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": []
         },
         {
           "demanda": {
@@ -7525,7 +7623,26 @@
               "motivo": "mesmo fato (cluster da coleta)"
             }
           ],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-repasse-80-milhoes-cobranca-obras-2026-12-30",
+              "titulo": "Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "servicos_publicos",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+              "cluster_id": "transporte-londrina-subsidio",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -8898,10 +9015,10 @@
     },
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
-      "total_agrupamentos": 9,
-      "itens_agrupados": 60,
-      "itens_ranking": 86,
-      "itens_sem_agrupamento": 26,
+      "total_agrupamentos": 10,
+      "itens_agrupados": 62,
+      "itens_ranking": 87,
+      "itens_sem_agrupamento": 25,
       "agrupamentos": [
         {
           "cidade": "Londrina",
@@ -10156,6 +10273,70 @@
         {
           "cidade": "Londrina",
           "bairro": null,
+          "categoria": "servicos_publicos",
+          "rotulo": "Serviços públicos",
+          "mencoes": 2,
+          "evidencias_comentarios": 4,
+          "bairros_afetados": [],
+          "fontes_distintas": [
+            "Instagram",
+            "newslondrina.com.br"
+          ],
+          "canais": [
+            "instagram",
+            "noticias"
+          ],
+          "urgencias_altas": 1,
+          "status": {
+            "aberto": 2
+          },
+          "desfechos": {
+            "com_resposta": 1,
+            "sem_resposta_registrada": 1
+          },
+          "primeira_data": "2026-12-01",
+          "ultima_data": "2026-12-30",
+          "dias_recorrencia": 2,
+          "itens": [
+            {
+              "id": "londrina-repasse-80-milhoes-cobranca-obras-2026-12-30",
+              "titulo": "Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "servicos_publicos",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+              "cluster_id": "transporte-londrina-subsidio"
+            },
+            {
+              "id": "londrina-servidores-reajuste-greve",
+              "titulo": "Servidores aprovam indicativo de greve após manutenção de reajuste para novembro de 2027",
+              "data_publicacao": "2026-12-01",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "servicos_publicos",
+              "canal": "noticias",
+              "fonte": "newslondrina.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://newslondrina.com.br/noticia/tiago-amaral-mantem-reajuste-servidores-greve",
+              "cluster_id": "servicos-londrina-servidores"
+            }
+          ]
+        },
+        {
+          "cidade": "Londrina",
+          "bairro": null,
           "categoria": "assistencia_social",
           "rotulo": "Assistência social",
           "mencoes": 2,
@@ -10753,7 +10934,7 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 62,
+      "total": 63,
       "itens": [
         {
           "id": "londrina-buracos-aniversario-rua-2026-12-31",
@@ -10898,6 +11079,22 @@
           "tipo_sinal": "cobranca_institucional",
           "status": "aberto",
           "url": "https://www.facebook.com/reel/1806940017056064/"
+        },
+        {
+          "id": "londrina-repasse-80-milhoes-cobranca-obras-2026-12-30",
+          "titulo": "Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina",
+          "data_publicacao": "2026-12-30",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "servicos_publicos",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+          "sentimento": "neutro",
+          "urgencia": "media",
+          "tipo_sinal": "cobranca_institucional",
+          "status": "aberto",
+          "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/"
         },
         {
           "id": "londrina-vazamento-rua-capivari-2026-12-29",
@@ -11750,22 +11947,22 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 126 registros coletados, o tema dominante no ranking é Obras e viário (22 de 86 itens do ranking), e Londrina concentra o maior volume (95 registros). A percepção predominante é crítico (72.2% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (42 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 39 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 13 menções em 8 dia(s); 9 agrupamento(s) reúnem 60 dos 86 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 128 registros coletados, o tema dominante no ranking é Obras e viário (22 de 87 itens do ranking), e Londrina concentra o maior volume (97 registros). A percepção predominante é crítico (71.1% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (43 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 39 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 13 menções em 8 dia(s); 10 agrupamento(s) reúnem 62 dos 87 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
         "contagem": 22,
-        "percentual_ranking": 25.6
+        "percentual_ranking": 25.3
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 95
+        "contagem": 97
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 59,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 42
+        "contagem": 43
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
@@ -12073,6 +12270,37 @@
       "status": "aberto",
       "cluster_id": "limpeza-cambe-coleta-atrasada-2026-12-28",
       "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-transito-excesso-velocidade-tragedias-taroba-2026-12-31",
+      "titulo": "Excesso de velocidade e tragédias marcam o trânsito de Londrina",
+      "resumo": "Manchete do Tarobá exibida no Google Notícias em 01/01/2027 como publicada há 23 horas, associando excesso de velocidade a tragédias no trânsito de Londrina; só manchete e horário estavam visíveis nessa via, sem detalhe adicional confirmado.",
+      "data_publicacao": "2026-12-31",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "taroba.com.br",
+      "autor": null,
+      "url": "https://news.google.com/read/CBMiowFBVV95cUxOaHNIXzhZQzRFczlrQmQ5aU1mdXI4SjZOcm9LRTY3NzJYMGo4OUlEdVptdFctRjRCcXRqdXZJbTgwRklydFIyalZTWDdjN0V3MGJQeWxXeXF5akJPaUEybGJEamw5QUktMHBET2xkWXlSVDR6M3B3UmZHRUhEcXVINUVEQ3RvWU10dzRKZTFLR3U3dV9rX2g1Z2YtVU9rYlZJRzBB?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "transito",
+      "subcategoria": "segurança viária e excesso de velocidade",
+      "urgencia": "media",
+      "sentimento": "alerta",
+      "engajamento": null,
+      "palavras_chave": [
+        "trânsito",
+        "excesso de velocidade",
+        "segurança viária"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "baixa",
+      "status": "nao_informado",
+      "cluster_id": "transito-londrina-excesso-velocidade",
+      "incluir_no_ranking": false,
       "fontes_relacionadas": []
     },
     {
@@ -12493,6 +12721,88 @@
       "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
       "incluir_no_ranking": true,
       "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-repasse-80-milhoes-cobranca-obras-2026-12-30",
+      "titulo": "Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina",
+      "resumo": "Post de 30/12/2026 do @newslondrinaoficial questiona se o prefeito seguirá alegando falta de dinheiro após repasse de R$ 80.136.580,00 a Londrina, contrasta o valor com o aumento da taxa de coleta de lixo e relata cobrança de moradores por obras prometidas e melhoria dos serviços públicos.",
+      "data_publicacao": "2026-12-30",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "News Londrina | Maurão (@newslondrinaoficial)",
+      "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "servicos_publicos",
+      "subcategoria": "repasse estadual e cobrança de obras/serviços",
+      "urgencia": "media",
+      "sentimento": "cobrança",
+      "engajamento": "629 curtidas, 165 comentários",
+      "palavras_chave": [
+        "#UmNovoTempoParaLondrina",
+        "#agoraemlondrina",
+        "#TiagoAmaral",
+        "#NewsLondrina",
+        "#ratinhojr",
+        "repasse",
+        "taxa de lixo",
+        "obras",
+        "serviços públicos"
+      ],
+      "tipo_sinal": "cobranca_institucional",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "transporte-londrina-subsidio",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "Comentário no post (walter_alm_fernandes)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2027-01-01",
+          "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+          "tipo": "comentario",
+          "resumo": "Pergunta para onde vão os R$ 80 milhões e a partir de quando vale o novo valor da taxa de coleta de lixo.",
+          "bairro": null,
+          "autor": "walter_alm_fernandes"
+        },
+        {
+          "nome": "Comentário no post (lorrayne_moraais)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2026-12-31",
+          "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+          "tipo": "comentario",
+          "resumo": "Espera que o dinheiro sirva para tapar os buracos de Londrina.",
+          "bairro": null,
+          "autor": "lorrayne_moraais"
+        },
+        {
+          "nome": "Comentário no post (natyventuri)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2026-12-31",
+          "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+          "tipo": "comentario",
+          "resumo": "Pergunta se agora serão tapados os buracos e cortado o mato alto.",
+          "bairro": null,
+          "autor": "natyventuri"
+        },
+        {
+          "nome": "Comentário no post (nichettic)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2026-12-31",
+          "url": "https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/",
+          "tipo": "comentario",
+          "resumo": "Pergunta quanto do repasse caberá às secretarias de Educação e de Saúde.",
+          "bairro": null,
+          "autor": "nichettic"
+        }
+      ]
     },
     {
       "id": "londrina-taxa-lixo-aprovada-teto-50-2026-12-29",

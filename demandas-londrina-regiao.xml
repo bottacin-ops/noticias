@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2027-01-01T09:50:10.562Z" total="126" total_ranking="86">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2027-01-01T15:50:15.457Z" total="128" total_ranking="87">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -23,30 +23,30 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>126</total>
-      <favoravel contagem="4" percentual="3.2"/>
-      <neutro contagem="31" percentual="24.6"/>
-      <critico contagem="91" percentual="72.2"/>
+      <total>128</total>
+      <favoravel contagem="4" percentual="3.1"/>
+      <neutro contagem="33" percentual="25.8"/>
+      <critico contagem="91" percentual="71.1"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="22" percentual_ranking="25.6">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="20" percentual_ranking="23.3">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="16" percentual_ranking="18.6">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="8" percentual_ranking="9.3">Saúde</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="8.1">Transporte</tema>
-      <tema categoria="seguranca" contagem="3" percentual_ranking="3.5">Segurança</tema>
+      <tema categoria="obras_viario" contagem="22" percentual_ranking="25.3">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="20" percentual_ranking="23">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="16" percentual_ranking="18.4">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="8" percentual_ranking="9.2">Saúde</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="8">Transporte</tema>
+      <tema categoria="seguranca" contagem="3" percentual_ranking="3.4">Segurança</tema>
+      <tema categoria="servicos_publicos" contagem="3" percentual_ranking="3.4">Serviços públicos</tema>
       <tema categoria="assistencia_social" contagem="2" percentual_ranking="2.3">Assistência social</tema>
       <tema categoria="esporte_lazer" contagem="2" percentual_ranking="2.3">Esporte e lazer</tema>
       <tema categoria="iluminacao" contagem="2" percentual_ranking="2.3">Iluminação</tema>
-      <tema categoria="servicos_publicos" contagem="2" percentual_ranking="2.3">Serviços públicos</tema>
-      <tema categoria="energia" contagem="1" percentual_ranking="1.2">Energia</tema>
-      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.2">Meio ambiente</tema>
+      <tema categoria="energia" contagem="1" percentual_ranking="1.1">Energia</tema>
+      <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.1">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="42">Instagram</fonte>
-      <fonte contagem="13">taroba.com.br</fonte>
+      <fonte contagem="43">Instagram</fonte>
+      <fonte contagem="14">taroba.com.br</fonte>
       <fonte contagem="10">portalverdade.com.br</fonte>
       <fonte contagem="7">Facebook</fonte>
       <fonte contagem="7">folhadelondrina.com.br</fonte>
@@ -73,14 +73,14 @@
       <fonte contagem="1">temlondrina.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="61">noticias</canal>
-      <canal contagem="43">instagram</canal>
+      <canal contagem="62">noticias</canal>
+      <canal contagem="44">instagram</canal>
       <canal contagem="12">site_oficial</canal>
       <canal contagem="7">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="95">Londrina</cidade>
+      <cidade contagem="97">Londrina</cidade>
       <cidade contagem="13">Ibiporã</cidade>
       <cidade contagem="8">Cambé</cidade>
       <cidade contagem="6">Arapongas</cidade>
@@ -92,16 +92,16 @@
       <termo contagem="16">falta de água</termo>
       <termo contagem="13">coleta de lixo</termo>
       <termo contagem="11">buraco</termo>
+      <termo contagem="11">taxa de lixo</termo>
       <termo contagem="10">buracos</termo>
-      <termo contagem="10">taxa de lixo</termo>
       <termo contagem="8">natal</termo>
       <termo contagem="8">samae</termo>
       <termo contagem="6">asfalto</termo>
       <termo contagem="6">maicondenis</termo>
+      <termo contagem="6">repasse</termo>
       <termo contagem="5">abastecimento</termo>
       <termo contagem="5">cambé</termo>
       <termo contagem="5">drenagem</termo>
-      <termo contagem="5">repasse</termo>
       <termo contagem="5">santa casa</termo>
       <termo contagem="5">transporte coletivo</termo>
       <termo contagem="5">vazamento</termo>
@@ -153,6 +153,7 @@
       <termo contagem="2">recurso</termo>
       <termo contagem="2">rua esburacada</termo>
       <termo contagem="2">saude</termo>
+      <termo contagem="2">segurança viária</termo>
       <termo contagem="2">subsídio</termo>
       <termo contagem="2">superlotação</termo>
       <termo contagem="2">transporte escolar</termo>
@@ -169,6 +170,7 @@
       <termo contagem="1">acil</termo>
       <termo contagem="1">acostamento</termo>
       <termo contagem="1">agepar</termo>
+      <termo contagem="1">agoraemlondrina</termo>
       <termo contagem="1">alerta de temporal</termo>
       <termo contagem="1">ana eliza iii</termo>
       <termo contagem="1">ano novo</termo>
@@ -236,6 +238,7 @@
       <termo contagem="1">enxurrada</termo>
       <termo contagem="1">estrada do limoeiro</termo>
       <termo contagem="1">estrada rural</termo>
+      <termo contagem="1">excesso de velocidade</termo>
       <termo contagem="1">falta de medico</termo>
       <termo contagem="1">falta de pagamento</termo>
       <termo contagem="1">fechamento</termo>
@@ -306,7 +309,9 @@
       <termo contagem="1">mulher paranaense</termo>
       <termo contagem="1">neurocirurgia</termo>
       <termo contagem="1">newscambé</termo>
+      <termo contagem="1">newslondrina</termo>
       <termo contagem="1">nova olinda</termo>
+      <termo contagem="1">obras</termo>
       <termo contagem="1">obras viário</termo>
       <termo contagem="1">pagamentos de janeiro</termo>
       <termo contagem="1">pausa no abastecimento</termo>
@@ -340,6 +345,7 @@
       <termo contagem="1">queda de energia</termo>
       <termo contagem="1">r$ 80 milhões</termo>
       <termo contagem="1">rachadura</termo>
+      <termo contagem="1">ratinhojr</termo>
       <termo contagem="1">recape</termo>
       <termo contagem="1">recapeamento</termo>
       <termo contagem="1">reclamações</termo>
@@ -366,9 +372,9 @@
       <termo contagem="1">sancao</termo>
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde pública</termo>
-      <termo contagem="1">segurança viária</termo>
       <termo contagem="1">sem água</termo>
       <termo contagem="1">serviços municipais</termo>
+      <termo contagem="1">serviços públicos</termo>
       <termo contagem="1">servidores</termo>
       <termo contagem="1">sindserv</termo>
       <termo contagem="1">sinsaúde</termo>
@@ -377,9 +383,12 @@
       <termo contagem="1">terceirizadas</termo>
       <termo contagem="1">teto de 25%</termo>
       <termo contagem="1">teto de 50%</termo>
+      <termo contagem="1">tiagoamaral</termo>
+      <termo contagem="1">trânsito</termo>
       <termo contagem="1">traves</termo>
       <termo contagem="1">uber preso</termo>
       <termo contagem="1">ubs maraba</termo>
+      <termo contagem="1">umnovotempoparalondrina</termo>
       <termo contagem="1">urgência</termo>
       <termo contagem="1">varrição</termo>
       <termo contagem="1">ventilação</termo>
@@ -399,6 +408,7 @@
       <perfil contagem="2">Maicon Denis (@maicondenis.oficial)</perfil>
       <perfil contagem="2">Maicon Denis | Londrina (@maicondenis.oficial)</perfil>
       <perfil contagem="2">Marcelo Oguido (@marcelooguido)</perfil>
+      <perfil contagem="2">News Londrina | Maurão (@newslondrinaoficial)</perfil>
       <perfil contagem="2">Reproduções</perfil>
       <perfil contagem="1">(@newslondrinaoficial)</perfil>
       <perfil contagem="1">@jovem_magnata011</perfil>
@@ -428,7 +438,6 @@
       <perfil contagem="1">Mariadelourdes Beraldo (@beraldomariadelourdes)</perfil>
       <perfil contagem="1">Modo Chef (@mariano_modochef)</perfil>
       <perfil contagem="1">News Cambé (@news_cambe)</perfil>
-      <perfil contagem="1">News Londrina | Maurão (@newslondrinaoficial)</perfil>
       <perfil contagem="1">Nossa Ibiporã (@nossa.ibipora)</perfil>
       <perfil contagem="1">Oyamada (@marcos.oyamada)</perfil>
       <perfil contagem="1">Paçoca com Cebola (@pacocacomcebola), coluna de Cláudio Osti</perfil>
@@ -451,7 +460,7 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="86" resolvidas="1" cobranca_ativa="14" com_resposta="29" somente_indicacao="3" sem_resposta_registrada="39" respostas_oficiais="15" indicacoes="13" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="87" resolvidas="1" cobranca_ativa="14" com_resposta="30" somente_indicacao="3" sem_resposta_registrada="39" respostas_oficiais="15" indicacoes="13" respostas_sem_demanda_correspondente="8"/>
       <par desfecho="com_resposta">
         <demanda id="ibipora-sem-agua-virada-ano-novo-2027-01-01" cluster_id="agua-ibipora-samae-abastecimento" status="aberto"><titulo>O ano é novo, mas a novela é antiga: Ibiporã ficará sem água</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>tudoibipora.com.br</fonte><url>https://tudoibipora.com.br/o-ano-e-novo-mas-a-novela-e-antiga-ibipora-ficara-sem-agua/</url></demanda>
         <resposta id="ibipora-samae-comunicado-pausa-agua-2027-01-01" cluster_id="agua-ibipora-samae-abastecimento" tipo_sinal="resposta_oficial" status="resposta_anunciada" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Samae de Ibiporã anuncia pausa no abastecimento na madrugada de 1º de janeiro para recuperar reservatórios</titulo><cidade>Ibiporã</cidade><categoria>agua_esgoto</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/adriana.jacobowski.3/posts/pfbid0fbPq4NU2pwYamxaAZbknHC2V6xtDtsNSxF5dHEC2UUCixNEXz4tsSqcGw8gCkD65l</url></resposta>
@@ -539,6 +548,11 @@
         <mesmo_fato id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></mesmo_fato>
         <mesmo_fato id="londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Bairros de Londrina ficam sem coleta de lixo após feriado de Natal</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <cobranca_ativa id="londrina-taxa-lixo-critica-boca-aberta-2026-12-31" cluster_id="limpeza-londrina-taxa-lixo" status="aberto" motivo="cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"><titulo>Boca Aberta critica aumento da taxa de lixo de Londrina como &apos;presente&apos; de fim de ano do prefeito</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/p/DhngzLAKcyZ/</url></cobranca_ativa>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-repasse-80-milhoes-cobranca-obras-2026-12-30" cluster_id="transporte-londrina-subsidio" status="aberto"><titulo>Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina</titulo><cidade>Londrina</cidade><categoria>servicos_publicos</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></demanda>
+        <resposta id="londrina-transporte-subsidio-80-milhoes-estado-2026-12-31" cluster_id="transporte-londrina-subsidio" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/economia/ratinho-junior-manda-r-80-milhoes-a-londrina-para-o-transporte-coletivo</url></resposta>
+        <mesmo_fato id="londrina-subsidio-transporte-controle" cluster_id="transporte-londrina-subsidio" status="resposta_anunciada" motivo="mesmo fato (cluster da coleta)"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><fonte>orlandogonzalez.com.br</fonte><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></mesmo_fato>
       </par>
       <par desfecho="com_resposta">
         <demanda id="londrina-vazamento-rua-capivari-2026-12-29" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></demanda>
@@ -841,6 +855,7 @@
       <par desfecho="com_resposta">
         <demanda id="londrina-subsidio-transporte-controle" cluster_id="transporte-londrina-subsidio" status="resposta_anunciada"><titulo>Projeto de lei prevê regras mais rigorosas de controle, fiscalização e transparência no transporte público de Londrina</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>orlandogonzalez.com.br</fonte><url>https://www.orlandogonzalez.com.br/2026/12/projeto-de-lei-preve-regras-mais.html</url></demanda>
         <resposta id="londrina-transporte-subsidio-80-milhoes-estado-2026-12-31" cluster_id="transporte-londrina-subsidio" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Londrina recebe R$ 80 milhões do Estado para subsídio ao transporte coletivo</titulo><cidade>Londrina</cidade><categoria>transporte</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/economia/ratinho-junior-manda-r-80-milhoes-a-londrina-para-o-transporte-coletivo</url></resposta>
+        <mesmo_fato id="londrina-repasse-80-milhoes-cobranca-obras-2026-12-30" cluster_id="transporte-londrina-subsidio" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></mesmo_fato>
       </par>
       <par desfecho="sem_resposta_registrada">
         <demanda id="londrina-via-san-lake-recanto-salto" cluster_id="viario-londrina-san-lake" status="aberto"><titulo>Via de acesso aos bairros San Lake, Recanto do Salto e Bom Tempo deteriorada</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhG_nLbtYfD/</url></demanda>
@@ -980,7 +995,7 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <sintese_agrupamentos total_agrupamentos="9" itens_agrupados="60" itens_ranking="86" itens_sem_agrupamento="26">
+    <sintese_agrupamentos total_agrupamentos="10" itens_agrupados="62" itens_ranking="87" itens_sem_agrupamento="25">
       <criterio>Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.</criterio>
       <agrupamento cidade="Londrina" categoria="obras_viario" mencoes="13" evidencias_comentarios="0" urgencias_altas="7" dias_recorrencia="8" primeira_data="2026-12-14" ultima_data="2026-12-31">
         <rotulo>Obras e viário</rotulo>
@@ -1096,6 +1111,15 @@
         <item id="arapongas-ruas-residenciais-buracos" cluster_id="viario-arapongas-residencial" status="aberto"><titulo>Ruas residenciais com grandes buracos e cascalho exposto</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/Dg-tLUgIxa1/</url></item>
         <item id="arapongas-br369-buracos" cluster_id="viario-arapongas-br369" status="aberto"><titulo>Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária</titulo><fonte>gazetadoparana.com.br</fonte><url>https://gazetadoparana.com.br/publico/buracos-br-369-arapongas-motiva-parana</url></item>
       </agrupamento>
+      <agrupamento cidade="Londrina" categoria="servicos_publicos" mencoes="2" evidencias_comentarios="4" urgencias_altas="1" dias_recorrencia="2" primeira_data="2026-12-01" ultima_data="2026-12-30">
+        <rotulo>Serviços públicos</rotulo>
+        <fontes_distintas><fonte>Instagram</fonte><fonte>newslondrina.com.br</fonte></fontes_distintas>
+        <canais><canal>instagram</canal><canal>noticias</canal></canais>
+        <status><aberto>2</aberto></status>
+        <desfechos><com_resposta>1</com_resposta><sem_resposta_registrada>1</sem_resposta_registrada></desfechos>
+        <item id="londrina-repasse-80-milhoes-cobranca-obras-2026-12-30" cluster_id="transporte-londrina-subsidio" status="aberto"><titulo>Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></item>
+        <item id="londrina-servidores-reajuste-greve" cluster_id="servicos-londrina-servidores" status="aberto"><titulo>Servidores aprovam indicativo de greve após manutenção de reajuste para novembro de 2027</titulo><fonte>newslondrina.com.br</fonte><url>https://newslondrina.com.br/noticia/tiago-amaral-mantem-reajuste-servidores-greve</url></item>
+      </agrupamento>
       <agrupamento cidade="Londrina" categoria="assistencia_social" mencoes="2" evidencias_comentarios="0" urgencias_altas="1" dias_recorrencia="2" primeira_data="2026-12-19" ultima_data="2026-12-29">
         <rotulo>Assistência social</rotulo>
         <fontes_distintas><fonte>taroba.com.br</fonte><fonte>gazetadoparana.com.br</fonte></fontes_distintas>
@@ -1144,7 +1168,7 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="62">
+    <cobrancas_populacao total="63">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
       <registro id="londrina-buracos-aniversario-rua-2026-12-31"><titulo>Moradora de Londrina &apos;canta parabéns&apos; para buracos em frente de casa e cobra manutenção das ruas</titulo><data_publicacao>2026-12-31T18:34:01-03:00</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Sandra Santos (@sandrafogaca_)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhoMtYCulK4/</url></registro>
       <registro id="londrina-taxa-lixo-critica-boca-aberta-2026-12-31"><titulo>Boca Aberta critica aumento da taxa de lixo de Londrina como &apos;presente&apos; de fim de ano do prefeito</titulo><data_publicacao>2026-12-31T12:07:46-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>BOCA ABERTA (@bocaabertaoficial)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.instagram.com/p/DhngzLAKcyZ/</url></registro>
@@ -1155,6 +1179,7 @@
       <registro id="londrina-lixo-nao-coletado-rua-residencial-2026-12-30"><titulo>Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>larissa Brito (@larissa_britooficial)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/Dhk0lUPhnI2/</url></registro>
       <registro id="londrina-upa-centro-demora-ventilacao-2026-12-30"><titulo>Pacientes reclamam de demora e falta de ventilação em UPA de Londrina</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalverdade.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://portalverdade.com.br/pacientes-reclamam-de-demora-e-falta-de-ventilacao-em-upa-de-londrina/</url></registro>
       <registro id="londrina-contrato-coleta-lixo-quebec-denuncia-2026-12-30"><titulo>Boca Aberta denuncia suposto sobrepreço em contrato de coleta de lixo e pede apuração do GAECo</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Boca Aberta</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.facebook.com/reel/1806940017056064/</url></registro>
+      <registro id="londrina-repasse-80-milhoes-cobranca-obras-2026-12-30"><titulo>Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina</titulo><data_publicacao>2026-12-30</data_publicacao><cidade>Londrina</cidade><categoria>servicos_publicos</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>News Londrina | Maurão (@newslondrinaoficial)</autor><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></registro>
       <registro id="londrina-vazamento-rua-capivari-2026-12-29"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><data_publicacao>2026-12-29T18:05:28-03:00</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>LondrinaPod (@londrinapod)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></registro>
       <registro id="londrina-lixo-nove-dias-jardim-columbia-2026-12-29"><titulo>Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina</titulo><data_publicacao>2026-12-29T15:28:45-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhiuMhIBk09/</url></registro>
       <registro id="londrina-entidades-pagamentos-janeiro-2026-12-29"><titulo>Entidades de Londrina pressionam Prefeitura por pagamentos de janeiro</titulo><data_publicacao>2026-12-29</data_publicacao><cidade>Londrina</cidade><categoria>assistencia_social</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiqwFBVV95cUxOVVVlT0pBZURCTENZbnNmR28tUmZaS0w1RWtpa2JJS3B6SU9wbFZCV2hxckptYXRFUWZDR1pFTlRYWEMtNWNwekJVZ3Y4Z3I0clVLTGo1aWNCQWpuY3Ezc1lQSzlWeVBBSkhNUHc0b0d2MElnU2d0LTFhMDFZSnhEN3FkQUlBNW5lZkI4UzhHSGFHNjVQQUpFd1FQOC14ZVhnbWxfUzUyaHlfTE0?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
@@ -1210,12 +1235,12 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 126 registros coletados, o tema dominante no ranking é Obras e viário (22 de 86 itens do ranking), e Londrina concentra o maior volume (95 registros). A percepção predominante é crítico (72.2% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (42 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 29 com resposta ou atendimento registrado, 3 só com indicação de vereador e 39 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 13 menções em 8 dia(s); 9 agrupamento(s) reúnem 60 dos 86 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 128 registros coletados, o tema dominante no ranking é Obras e viário (22 de 87 itens do ranking), e Londrina concentra o maior volume (97 registros). A percepção predominante é crítico (71.1% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (43 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 39 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 13 menções em 8 dia(s); 10 agrupamento(s) reúnem 62 dos 87 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="22">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="95">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="97">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
       <urgencias_altas_abertas>59</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="42">Instagram</fonte_maior_repercussao>
+      <fonte_maior_repercussao contagem="43">Instagram</fonte_maior_repercussao>
       <maior_agrupamento cidade="Londrina" categoria="obras_viario" mencoes="13" evidencias_comentarios="0" dias_recorrencia="8">Obras e viário</maior_agrupamento>
       <sinais_fracos_na_fila>4</sinais_fracos_na_fila>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
@@ -1498,6 +1523,39 @@
       <palavra>lixo acumulado</palavra>
       <palavra>Jardim Santa Amaro</palavra>
       <palavra>#cambe</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-transito-excesso-velocidade-tragedias-taroba-2026-12-31</id>
+    <titulo>Excesso de velocidade e tragédias marcam o trânsito de Londrina</titulo>
+    <resumo>Manchete do Tarobá exibida no Google Notícias em 01/01/2027 como publicada há 23 horas, associando excesso de velocidade a tragédias no trânsito de Londrina; só manchete e horário estavam visíveis nessa via, sem detalhe adicional confirmado.</resumo>
+    <data_publicacao>2026-12-31</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>taroba.com.br</fonte>
+    <autor/>
+    <url>https://news.google.com/read/CBMiowFBVV95cUxOaHNIXzhZQzRFczlrQmQ5aU1mdXI4SjZOcm9LRTY3NzJYMGo4OUlEdVptdFctRjRCcXRqdXZJbTgwRklydFIyalZTWDdjN0V3MGJQeWxXeXF5akJPaUEybGJEamw5QUktMHBET2xkWXlSVDR6M3B3UmZHRUhEcXVINUVEQ3RvWU10dzRKZTFLR3U3dV9rX2g1Z2YtVU9rYlZJRzBB?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>transito</categoria>
+    <subcategoria>segurança viária e excesso de velocidade</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>alerta</sentimento>
+    <engajamento/>
+    <tipo_sinal>contexto_prevencao</tipo_sinal>
+    <confianca>baixa</confianca>
+    <status>nao_informado</status>
+    <cluster_id>transito-londrina-excesso-velocidade</cluster_id>
+    <incluir_no_ranking>false</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>trânsito</palavra>
+      <palavra>excesso de velocidade</palavra>
+      <palavra>segurança viária</palavra>
     </palavras_chave>
     <fontes_relacionadas>
 
@@ -1908,6 +1966,48 @@
     </palavras_chave>
     <fontes_relacionadas>
 
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-repasse-80-milhoes-cobranca-obras-2026-12-30</id>
+    <titulo>Perfil cobra destino de repasse de R$ 80 milhões, obras prometidas e melhoria dos serviços em Londrina</titulo>
+    <resumo>Post de 30/12/2026 do @newslondrinaoficial questiona se o prefeito seguirá alegando falta de dinheiro após repasse de R$ 80.136.580,00 a Londrina, contrasta o valor com o aumento da taxa de coleta de lixo e relata cobrança de moradores por obras prometidas e melhoria dos serviços públicos.</resumo>
+    <data_publicacao>2026-12-30</data_publicacao>
+    <data_fato/>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>News Londrina | Maurão (@newslondrinaoficial)</autor>
+    <url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe/>
+    <categoria>servicos_publicos</categoria>
+    <subcategoria>repasse estadual e cobrança de obras/serviços</subcategoria>
+    <urgencia>media</urgencia>
+    <sentimento>cobrança</sentimento>
+    <engajamento>629 curtidas, 165 comentários</engajamento>
+    <tipo_sinal>cobranca_institucional</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>transporte-londrina-subsidio</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>#UmNovoTempoParaLondrina</palavra>
+      <palavra>#agoraemlondrina</palavra>
+      <palavra>#TiagoAmaral</palavra>
+      <palavra>#NewsLondrina</palavra>
+      <palavra>#ratinhojr</palavra>
+      <palavra>repasse</palavra>
+      <palavra>taxa de lixo</palavra>
+      <palavra>obras</palavra>
+      <palavra>serviços públicos</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post (walter_alm_fernandes)</nome><titulo>Comentário de morador</titulo><resumo>Pergunta para onde vão os R$ 80 milhões e a partir de quando vale o novo valor da taxa de coleta de lixo.</resumo><autor>walter_alm_fernandes</autor><canal>instagram</canal><data>2027-01-01</data><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></fonte_relacionada>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post (lorrayne_moraais)</nome><titulo>Comentário de morador</titulo><resumo>Espera que o dinheiro sirva para tapar os buracos de Londrina.</resumo><autor>lorrayne_moraais</autor><canal>instagram</canal><data>2026-12-31</data><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></fonte_relacionada>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post (natyventuri)</nome><titulo>Comentário de morador</titulo><resumo>Pergunta se agora serão tapados os buracos e cortado o mato alto.</resumo><autor>natyventuri</autor><canal>instagram</canal><data>2026-12-31</data><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></fonte_relacionada>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post (nichettic)</nome><titulo>Comentário de morador</titulo><resumo>Pergunta quanto do repasse caberá às secretarias de Educação e de Saúde.</resumo><autor>nichettic</autor><canal>instagram</canal><data>2026-12-31</data><url>https://www.instagram.com/newslondrinaoficial/p/Dhlfu0luZp_/</url></fonte_relacionada>
     </fontes_relacionadas>
   </item>
   <item>
