@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2027-01-01T15:50:15.457Z",
+  "gerado_em": "2027-01-01T21:50:11.608Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -37,6 +37,23 @@
       "handle": "@newslondrinaoficial",
       "url": "https://www.instagram.com/newslondrinaoficial",
       "observacao": "Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica."
+    },
+    "perfis_instagram_acompanhados": {
+      "perfis": [
+        {
+          "handle": "@newslondrinaoficial",
+          "url": "https://www.instagram.com/newslondrinaoficial"
+        },
+        {
+          "handle": "@frentesocialdosulglobal",
+          "url": "https://www.instagram.com/frentesocialdosulglobal/"
+        },
+        {
+          "handle": "@londrinapod",
+          "url": "https://www.instagram.com/londrinapod/"
+        }
+      ],
+      "observacao": "Perfis do Instagram abertos a cada coleta (06:00, 12:00 e 18:00 e no 'Verificar agora') como fontes obrigatórias de demandas dos munícipes: @newslondrinaoficial desde 2026-12-24; @frentesocialdosulglobal e @londrinapod desde 2027-01-01, tratados do mesmo jeito. Varredura dos posts recentes das sete cidades do escopo (demanda ainda não salva entra dentro das últimas 48 horas), só post com demanda de serviço público local, itens com canal instagram e fonte Instagram, autor com o @ do perfil de origem e hashtags reais em palavras_chave. Mesmo fato entre perfis ou contra outra fonte não duplica (outra via em fontes_relacionadas); a nota de cada coleta registra quantos itens novos vieram de cada perfil. O campo perfil_instagram_newslondrina acima é mantido por compatibilidade."
     },
     "hashtags_monitoradas": {
       "redes": [
@@ -104,7 +121,7 @@
     },
     "pacote_economico_captura": {
       "desde": "2026-12-29",
-      "observacao": "Captura reforçada mantendo exatamente as fontes atuais e as 3 coletas ao dia (06:00, 12:00 e 18:00), sem fonte nova: comentários apenas dos posts novos de maior repercussão das fontes atuais, como evidência agrupada ao item (fontes_relacionadas com tipo=comentario, bairro/rua quando citados); busca por termos de demanda cruzando cidade × tema dentro das mesmas fontes, com a matriz rotacionando entre coletas e hashtags-base em toda coleta; cota mínima de busca em toda coleta para as cidades sub-representadas; síntese por agrupamento tema + bairro/cidade em agregados.sintese_agrupamentos; fila de sinais fracos (confiança baixa fora do ranking, promovida se repetir) em agregados.sinais_fracos.",
+      "observacao": "Captura reforçada mantendo exatamente as fontes atuais e as 3 coletas ao dia (06:00, 12:00 e 18:00), sem fonte nova: comentários apenas dos posts novos de maior repercussão das fontes atuais, como evidência agrupada ao item (fontes_relacionadas com tipo=comentario, bairro/rua quando citados); busca por termos de demanda cruzando cidade × tema dentro das mesmas fontes, com a matriz rotacionando entre coletas e hashtags-base em toda coleta; cota mínima de busca em toda coleta para as cidades sub-representadas; síntese por agrupamento tema + bairro/cidade em agregados.sintese_agrupamentos; fila de sinais fracos (confiança baixa fora do ranking, promovida se repetir) em agregados.sinais_fracos. Os perfis @frentesocialdosulglobal e @londrinapod foram acrescentados depois, em 2027-01-01, a pedido do usuário, como fontes obrigatórias do mesmo jeito que o @newslondrinaoficial (lista completa em escopo.perfis_instagram_acompanhados), sem mudar horários nem frequência.",
       "cidades_cota_minima": [
         "Jataizinho",
         "Bela Vista do Paraíso",
@@ -213,23 +230,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 128,
-  "total_ranking": 87,
+  "total": 131,
+  "total_ranking": 89,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 128,
+      "total": 131,
       "favoravel": {
         "contagem": 4,
         "percentual": 3.1
       },
       "neutro": {
         "contagem": 33,
-        "percentual": 25.8
+        "percentual": 25.2
       },
       "critico": {
-        "contagem": 91,
-        "percentual": 71.1
+        "contagem": 94,
+        "percentual": 71.8
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -238,38 +255,38 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 22,
-        "percentual_ranking": 25.3
+        "contagem": 23,
+        "percentual_ranking": 25.8
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 20,
-        "percentual_ranking": 23
+        "percentual_ranking": 22.5
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
         "contagem": 16,
-        "percentual_ranking": 18.4
+        "percentual_ranking": 18
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 8,
-        "percentual_ranking": 9.2
+        "percentual_ranking": 9
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 8
+        "percentual_ranking": 7.9
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
-        "contagem": 3,
-        "percentual_ranking": 3.4
+        "contagem": 4,
+        "percentual_ranking": 4.5
       },
       {
         "categoria": "servicos_publicos",
@@ -281,19 +298,19 @@
         "categoria": "assistencia_social",
         "rotulo": "Assistência social",
         "contagem": 2,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       },
       {
         "categoria": "esporte_lazer",
         "rotulo": "Esporte e lazer",
         "contagem": 2,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       },
       {
         "categoria": "iluminacao",
         "rotulo": "Iluminação",
         "contagem": 2,
-        "percentual_ranking": 2.3
+        "percentual_ranking": 2.2
       },
       {
         "categoria": "energia",
@@ -311,7 +328,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 43
+        "contagem": 45
       },
       {
         "fonte": "taroba.com.br",
@@ -320,6 +337,10 @@
       {
         "fonte": "portalverdade.com.br",
         "contagem": 10
+      },
+      {
+        "fonte": "bonde.com.br",
+        "contagem": 7
       },
       {
         "fonte": "Facebook",
@@ -332,10 +353,6 @@
       {
         "fonte": "pacocacomcebola.com.br",
         "contagem": 7
-      },
-      {
-        "fonte": "bonde.com.br",
-        "contagem": 6
       },
       {
         "fonte": "Câmara Municipal de Londrina (cml.pr.gov.br)",
@@ -417,11 +434,11 @@
     "canais": [
       {
         "canal": "noticias",
-        "contagem": 62
+        "contagem": 63
       },
       {
         "canal": "instagram",
-        "contagem": 44
+        "contagem": 46
       },
       {
         "canal": "site_oficial",
@@ -439,7 +456,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 97
+        "contagem": 99
       },
       {
         "cidade": "Ibiporã",
@@ -447,7 +464,7 @@
       },
       {
         "cidade": "Cambé",
-        "contagem": 8
+        "contagem": 9
       },
       {
         "cidade": "Arapongas",
@@ -461,11 +478,11 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 29
+        "contagem": 30
       },
       {
         "termo": "sanepar",
-        "contagem": 19
+        "contagem": 20
       },
       {
         "termo": "falta de água",
@@ -500,6 +517,10 @@
         "contagem": 6
       },
       {
+        "termo": "cambé",
+        "contagem": 6
+      },
+      {
         "termo": "maicondenis",
         "contagem": 6
       },
@@ -512,11 +533,11 @@
         "contagem": 5
       },
       {
-        "termo": "cambé",
+        "termo": "drenagem",
         "contagem": 5
       },
       {
-        "termo": "drenagem",
+        "termo": "fiscalização",
         "contagem": 5
       },
       {
@@ -537,10 +558,6 @@
       },
       {
         "termo": "cmtu",
-        "contagem": 4
-      },
-      {
-        "termo": "fiscalização",
         "contagem": 4
       },
       {
@@ -585,6 +602,10 @@
       },
       {
         "termo": "iptu",
+        "contagem": 3
+      },
+      {
+        "termo": "manutenção viária",
         "contagem": 3
       },
       {
@@ -688,11 +709,19 @@
         "contagem": 2
       },
       {
-        "termo": "londrisul",
+        "termo": "londrinando",
         "contagem": 2
       },
       {
-        "termo": "manutenção viária",
+        "termo": "londrinaofficial",
+        "contagem": 2
+      },
+      {
+        "termo": "londrinapr",
+        "contagem": 2
+      },
+      {
+        "termo": "londrisul",
         "contagem": 2
       },
       {
@@ -701,6 +730,10 @@
       },
       {
         "termo": "ônibus",
+        "contagem": 2
+      },
+      {
+        "termo": "perturbação do sossego",
         "contagem": 2
       },
       {
@@ -804,6 +837,14 @@
         "contagem": 1
       },
       {
+        "termo": "anarosa",
+        "contagem": 1
+      },
+      {
+        "termo": "anarosanews",
+        "contagem": 1
+      },
+      {
         "termo": "ano novo",
         "contagem": 1
       },
@@ -893,6 +934,10 @@
       },
       {
         "termo": "calçada",
+        "contagem": 1
+      },
+      {
+        "termo": "calçada danificada",
         "contagem": 1
       },
       {
@@ -1005,6 +1050,10 @@
       },
       {
         "termo": "demora atendimento",
+        "contagem": 1
+      },
+      {
+        "termo": "dengue",
         "contagem": 1
       },
       {
@@ -1168,6 +1217,10 @@
         "contagem": 1
       },
       {
+        "termo": "investigação",
+        "contagem": 1
+      },
+      {
         "termo": "jacutinga",
         "contagem": 1
       },
@@ -1208,6 +1261,10 @@
         "contagem": 1
       },
       {
+        "termo": "lacen",
+        "contagem": 1
+      },
+      {
         "termo": "lazer",
         "contagem": 1
       },
@@ -1228,15 +1285,7 @@
         "contagem": 1
       },
       {
-        "termo": "londrinando",
-        "contagem": 1
-      },
-      {
-        "termo": "londrinaofficial",
-        "contagem": 1
-      },
-      {
-        "termo": "londrinapr",
+        "termo": "londrinaparaná",
         "contagem": 1
       },
       {
@@ -1332,6 +1381,14 @@
         "contagem": 1
       },
       {
+        "termo": "motos barulhentas",
+        "contagem": 1
+      },
+      {
+        "termo": "motosbarulhentas",
+        "contagem": 1
+      },
+      {
         "termo": "mulher brasileira",
         "contagem": 1
       },
@@ -1353,6 +1410,10 @@
       },
       {
         "termo": "nova olinda",
+        "contagem": 1
+      },
+      {
+        "termo": "óbito adolescente",
         "contagem": 1
       },
       {
@@ -1384,7 +1445,7 @@
         "contagem": 1
       },
       {
-        "termo": "perturbação do sossego",
+        "termo": "perturbaçãodosossego",
         "contagem": 1
       },
       {
@@ -1600,6 +1661,10 @@
         "contagem": 1
       },
       {
+        "termo": "secretaria de saúde",
+        "contagem": 1
+      },
+      {
         "termo": "sem água",
         "contagem": 1
       },
@@ -1714,15 +1779,15 @@
     ],
     "perfis_destaque": [
       {
+        "autor": "LondrinaPod (@londrinapod)",
+        "contagem": 3
+      },
+      {
         "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
         "contagem": 3
       },
       {
         "autor": "Duarte News (@duarte_news)",
-        "contagem": 2
-      },
-      {
-        "autor": "LondrinaPod (@londrinapod)",
         "contagem": 2
       },
       {
@@ -1922,6 +1987,10 @@
         "contagem": 1
       },
       {
+        "autor": "Taíse Souza | Ana Rosa News (@taise.anarosanews)",
+        "contagem": 1
+      },
+      {
         "autor": "Vander De Silvio Martins (@vanderdesilviomartins)",
         "contagem": 1
       },
@@ -1937,17 +2006,63 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 87,
+        "demandas_ranking": 89,
         "resolvidas": 1,
         "cobranca_ativa": 14,
         "com_resposta": 30,
         "somente_indicacao": 3,
-        "sem_resposta_registrada": 39,
+        "sem_resposta_registrada": 41,
         "respostas_oficiais": 15,
         "indicacoes": 13,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-calcada-danificada-sanepar-2027-01-01",
+            "titulo": "Calçada danificada em Londrina vira cobrança à Sanepar em vídeo",
+            "data_publicacao": "2027-01-01T13:53:44-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "obras_viario",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "LondrinaPod (@londrinapod)",
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+            "cluster_id": "viario-londrina-calcada-sanepar-2027-01-01"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "cambe-motos-barulhentas-ana-rosa-2027-01-01",
+            "titulo": "Moradores do Ana Rosa, em Cambé, reclamam de motos barulhentas e perturbação do sossego",
+            "data_publicacao": "2027-01-01T12:47:43-03:00",
+            "cidade": "Cambé",
+            "bairro": "Ana Rosa",
+            "categoria": "seguranca",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Taíse Souza | Ana Rosa News (@taise.anarosanews)",
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.instagram.com/reel/DhqKCEIzxzM/",
+            "cluster_id": "seguranca-cambe-ana-rosa-motos-barulhentas"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
         {
           "demanda": {
             "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
@@ -9016,17 +9131,17 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 10,
-      "itens_agrupados": 62,
-      "itens_ranking": 87,
-      "itens_sem_agrupamento": 25,
+      "itens_agrupados": 63,
+      "itens_ranking": 89,
+      "itens_sem_agrupamento": 26,
       "agrupamentos": [
         {
           "cidade": "Londrina",
           "bairro": null,
           "categoria": "obras_viario",
           "rotulo": "Obras e viário",
-          "mencoes": 13,
-          "evidencias_comentarios": 0,
+          "mencoes": 14,
+          "evidencias_comentarios": 5,
           "bairros_afetados": [],
           "fontes_distintas": [
             "Instagram",
@@ -9040,16 +9155,33 @@
           ],
           "urgencias_altas": 7,
           "status": {
-            "aberto": 13
+            "aberto": 14
           },
           "desfechos": {
-            "sem_resposta_registrada": 11,
+            "sem_resposta_registrada": 12,
             "somente_indicacao": 2
           },
           "primeira_data": "2026-12-14",
-          "ultima_data": "2026-12-31",
-          "dias_recorrencia": 8,
+          "ultima_data": "2027-01-01",
+          "dias_recorrencia": 9,
           "itens": [
+            {
+              "id": "londrina-calcada-danificada-sanepar-2027-01-01",
+              "titulo": "Calçada danificada em Londrina vira cobrança à Sanepar em vídeo",
+              "data_publicacao": "2027-01-01T13:53:44-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "LondrinaPod (@londrinapod)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+              "cluster_id": "viario-londrina-calcada-sanepar-2027-01-01"
+            },
             {
               "id": "londrina-buracos-aniversario-rua-2026-12-31",
               "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
@@ -10934,8 +11066,40 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 63,
+      "total": 65,
       "itens": [
+        {
+          "id": "londrina-calcada-danificada-sanepar-2027-01-01",
+          "titulo": "Calçada danificada em Londrina vira cobrança à Sanepar em vídeo",
+          "data_publicacao": "2027-01-01T13:53:44-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "obras_viario",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "LondrinaPod (@londrinapod)",
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhqRq6dO7ej/"
+        },
+        {
+          "id": "cambe-motos-barulhentas-ana-rosa-2027-01-01",
+          "titulo": "Moradores do Ana Rosa, em Cambé, reclamam de motos barulhentas e perturbação do sossego",
+          "data_publicacao": "2027-01-01T12:47:43-03:00",
+          "cidade": "Cambé",
+          "bairro": "Ana Rosa",
+          "categoria": "seguranca",
+          "canal": "instagram",
+          "fonte": "Instagram",
+          "autor": "Taíse Souza | Ana Rosa News (@taise.anarosanews)",
+          "sentimento": "critico",
+          "urgencia": "media",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.instagram.com/reel/DhqKCEIzxzM/"
+        },
         {
           "id": "londrina-buracos-aniversario-rua-2026-12-31",
           "titulo": "Moradora de Londrina 'canta parabéns' para buracos em frente de casa e cobra manutenção das ruas",
@@ -11947,31 +12111,31 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 128 registros coletados, o tema dominante no ranking é Obras e viário (22 de 87 itens do ranking), e Londrina concentra o maior volume (97 registros). A percepção predominante é crítico (71.1% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (43 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 39 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 13 menções em 8 dia(s); 10 agrupamento(s) reúnem 62 dos 87 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 131 registros coletados, o tema dominante no ranking é Obras e viário (23 de 89 itens do ranking), e Londrina concentra o maior volume (99 registros). A percepção predominante é crítico (71.8% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (45 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 41 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 14 menções em 9 dia(s) e 5 evidência(s) de comentários; 10 agrupamento(s) reúnem 63 dos 89 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 22,
-        "percentual_ranking": 25.3
+        "contagem": 23,
+        "percentual_ranking": 25.8
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 97
+        "contagem": 99
       },
       "sentimento_predominante": "critico",
       "urgencias_altas_abertas": 59,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 43
+        "contagem": 45
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
         "bairro": null,
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "mencoes": 13,
-        "evidencias_comentarios": 0,
-        "dias_recorrencia": 8
+        "mencoes": 14,
+        "evidencias_comentarios": 5,
+        "dias_recorrencia": 9
       },
       "sinais_fracos_na_fila": 4,
       "pauta_sugerida": "Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.",
@@ -11980,6 +12144,179 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "londrina-calcada-danificada-sanepar-2027-01-01",
+      "titulo": "Calçada danificada em Londrina vira cobrança à Sanepar em vídeo",
+      "resumo": "Vídeo do LondrinaPod mostra calçada de concreto danificada ao lado de muro em Londrina, com legenda irônica sobre a Sanepar; bairro e rua não são informados no post. Nos comentários, moradores relatam asfalto afundando e vazamentos em outras ruas da cidade (evidências agrupadas).",
+      "data_publicacao": "2027-01-01T13:53:44-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "LondrinaPod (@londrinapod)",
+      "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "obras_viario",
+      "subcategoria": "calcada_danificada",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": "85 curtidas e 19 comentários na captura",
+      "palavras_chave": [
+        "#londrina",
+        "#londrinando",
+        "#londrinaofficial",
+        "#londrinapr",
+        "#londrinaparaná",
+        "calçada danificada",
+        "Sanepar",
+        "manutenção viária"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-calcada-sanepar-2027-01-01",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "Comentário no post (eliana)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2027-01-01",
+          "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+          "tipo": "comentario",
+          "resumo": "Relata asfalto afundando há 2 meses na Rua Capivari, atrás da Contur, nº 83. (Rua Capivari, nº 83, atrás da Contur)",
+          "bairro": null,
+          "autor": "eliana"
+        },
+        {
+          "nome": "Comentário no post (ricardo)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": null,
+          "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+          "tipo": "comentario",
+          "resumo": "Relata o mesmo tipo de problema na rua dele há 2 meses e diz já ter ligado 8 vezes cobrando providências; rua não nomeada no comentário visível.",
+          "bairro": null,
+          "autor": "ricardo"
+        },
+        {
+          "nome": "Comentário no post (davi)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": null,
+          "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+          "tipo": "comentario",
+          "resumo": "Relata problema há mais de 1 mês na Rua José Spoladore, nº 371. (Rua José Spoladore, nº 371)",
+          "bairro": null,
+          "autor": "davi"
+        },
+        {
+          "nome": "Comentário no post (marli)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2027-01-01",
+          "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+          "tipo": "comentario",
+          "resumo": "Relata esgoto vazando na região e, separadamente, falta de água nas casas.",
+          "bairro": null,
+          "autor": "marli"
+        },
+        {
+          "nome": "Comentário no post (zberinha)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": null,
+          "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
+          "tipo": "comentario",
+          "resumo": "Relata vazamento há mais de 2 meses na Rua João Correia dos Santos, nº 196. (Rua João Correia dos Santos, nº 196)",
+          "bairro": null,
+          "autor": "zberinha"
+        }
+      ]
+    },
+    {
+      "id": "cambe-motos-barulhentas-ana-rosa-2027-01-01",
+      "titulo": "Moradores do Ana Rosa, em Cambé, reclamam de motos barulhentas e perturbação do sossego",
+      "resumo": "Post do Ana Rosa News traz reclamação de moradores do Ana Rosa, em Cambé, contra o barulho excessivo de motocicletas, que afetaria bebês, crianças autistas, idosos e trabalhadores que acordam de madrugada; a cobrança é por respeito e fiscalização da perturbação do sossego, sem ser contra os motociclistas em si.",
+      "data_publicacao": "2027-01-01T12:47:43-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Taíse Souza | Ana Rosa News (@taise.anarosanews)",
+      "url": "https://www.instagram.com/reel/DhqKCEIzxzM/",
+      "cidade": "Cambé",
+      "bairro": "Ana Rosa",
+      "local_detalhe": null,
+      "categoria": "seguranca",
+      "subcategoria": "perturbacao_sossego",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": "101 curtidas e 25 comentários na captura",
+      "palavras_chave": [
+        "#AnaRosaNews",
+        "#Cambé",
+        "#AnaRosa",
+        "#MotosBarulhentas",
+        "#PerturbaçãoDoSossego",
+        "perturbação do sossego",
+        "motos barulhentas",
+        "fiscalização"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "seguranca-cambe-ana-rosa-motos-barulhentas",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": [
+        {
+          "nome": "Comentário no post (pattygoncalves56)",
+          "titulo": "Comentário de morador",
+          "canal": "instagram",
+          "data": "2027-01-01",
+          "url": "https://www.instagram.com/reel/DhqKCEIzxzM/",
+          "tipo": "comentario",
+          "resumo": "Comenta que o problema das motos barulhentas não é só no Ana Rosa e que todo bairro teria o mesmo problema, sem citar bairro específico.",
+          "bairro": null,
+          "autor": "pattygoncalves56"
+        }
+      ]
+    },
+    {
+      "id": "londrina-dengue-morte-adolescente-investigacao-2027-01-01",
+      "titulo": "Saúde de Londrina investiga possível morte de adolescente de 17 anos por dengue",
+      "resumo": "Adolescente de 17 anos morreu em Londrina em 31/12 e, segundo a família, o atestado de óbito aponta dengue entre as causas; a Secretaria Municipal de Saúde diz que ainda não há confirmação e que amostras serão enviadas ao Lacen/PR em 4 de janeiro para investigar a relação do óbito com a dengue. Fato também exibido na manchete da Folha de Londrina no Google Notícias (5 horas antes da coleta); entrou pela URL do Bonde, sem duplicar.",
+      "data_publicacao": "2027-01-01",
+      "data_fato": "2026-12-31",
+      "periodo": "principal",
+      "canal": "noticias",
+      "fonte": "bonde.com.br",
+      "autor": null,
+      "url": "https://www.bonde.com.br/bondenews/londrina/dengue-pode-ter-causado-morte-de-adolescente-de-17-anos-em-londrina",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "saude",
+      "subcategoria": "dengue_investigacao_obito",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": null,
+      "palavras_chave": [
+        "dengue",
+        "óbito adolescente",
+        "investigação",
+        "Secretaria de Saúde",
+        "Lacen"
+      ],
+      "tipo_sinal": "contexto_prevencao",
+      "confianca": "media",
+      "status": "em_atendimento",
+      "cluster_id": "saude-londrina-dengue-obito-adolescente",
+      "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
     {
       "id": "ibipora-sem-agua-virada-ano-novo-2027-01-01",
       "titulo": "O ano é novo, mas a novela é antiga: Ibiporã ficará sem água",
