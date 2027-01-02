@@ -1,6 +1,6 @@
 {
   "painel": "Demandas de Londrina e Região",
-  "gerado_em": "2027-01-01T21:50:11.608Z",
+  "gerado_em": "2027-01-02T09:50:09.736Z",
   "escopo": {
     "cidades": [
       "Londrina",
@@ -230,23 +230,23 @@
     },
     "cobertura": "Conteúdo público/indexado de redes sociais, jornais/sites regionais e fontes oficiais; grupos privados fora sem autorização; amostra não estatística."
   },
-  "total": 131,
-  "total_ranking": 89,
+  "total": 133,
+  "total_ranking": 91,
   "agregados": {
     "escopo_agregados": "todos os itens das sete cidades do escopo (sem recorte de período ou município)",
     "sentimento": {
-      "total": 131,
+      "total": 133,
       "favoravel": {
         "contagem": 4,
-        "percentual": 3.1
+        "percentual": 3
       },
       "neutro": {
         "contagem": 33,
-        "percentual": 25.2
+        "percentual": 24.8
       },
       "critico": {
-        "contagem": 94,
-        "percentual": 71.8
+        "contagem": 96,
+        "percentual": 72.2
       },
       "predominante": "critico",
       "mapeamento": "positivo→favoravel; neutro/misto→neutro; negativo→crítico"
@@ -255,44 +255,44 @@
       {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 23,
-        "percentual_ranking": 25.8
+        "contagem": 24,
+        "percentual_ranking": 26.4
       },
       {
         "categoria": "agua_esgoto",
         "rotulo": "Água e esgoto",
         "contagem": 20,
-        "percentual_ranking": 22.5
+        "percentual_ranking": 22
       },
       {
         "categoria": "limpeza_urbana",
         "rotulo": "Limpeza urbana",
-        "contagem": 16,
-        "percentual_ranking": 18
+        "contagem": 17,
+        "percentual_ranking": 18.7
       },
       {
         "categoria": "saude",
         "rotulo": "Saúde",
         "contagem": 8,
-        "percentual_ranking": 9
+        "percentual_ranking": 8.8
       },
       {
         "categoria": "transporte",
         "rotulo": "Transporte",
         "contagem": 7,
-        "percentual_ranking": 7.9
+        "percentual_ranking": 7.7
       },
       {
         "categoria": "seguranca",
         "rotulo": "Segurança",
         "contagem": 4,
-        "percentual_ranking": 4.5
+        "percentual_ranking": 4.4
       },
       {
         "categoria": "servicos_publicos",
         "rotulo": "Serviços públicos",
         "contagem": 3,
-        "percentual_ranking": 3.4
+        "percentual_ranking": 3.3
       },
       {
         "categoria": "assistencia_social",
@@ -328,7 +328,7 @@
     "fontes": [
       {
         "fonte": "Instagram",
-        "contagem": 45
+        "contagem": 46
       },
       {
         "fonte": "taroba.com.br",
@@ -339,11 +339,11 @@
         "contagem": 10
       },
       {
-        "fonte": "bonde.com.br",
-        "contagem": 7
+        "fonte": "Facebook",
+        "contagem": 8
       },
       {
-        "fonte": "Facebook",
+        "fonte": "bonde.com.br",
         "contagem": 7
       },
       {
@@ -438,7 +438,7 @@
       },
       {
         "canal": "instagram",
-        "contagem": 46
+        "contagem": 47
       },
       {
         "canal": "site_oficial",
@@ -446,7 +446,7 @@
       },
       {
         "canal": "facebook",
-        "contagem": 7
+        "contagem": 8
       },
       {
         "canal": "threads",
@@ -456,7 +456,7 @@
     "cidades": [
       {
         "cidade": "Londrina",
-        "contagem": 99
+        "contagem": 101
       },
       {
         "cidade": "Ibiporã",
@@ -478,7 +478,7 @@
     "hashtags_palavras_chave": [
       {
         "termo": "londrina",
-        "contagem": 30
+        "contagem": 32
       },
       {
         "termo": "sanepar",
@@ -490,7 +490,11 @@
       },
       {
         "termo": "coleta de lixo",
-        "contagem": 13
+        "contagem": 14
+      },
+      {
+        "termo": "buracos",
+        "contagem": 12
       },
       {
         "termo": "buraco",
@@ -499,10 +503,6 @@
       {
         "termo": "taxa de lixo",
         "contagem": 11
-      },
-      {
-        "termo": "buracos",
-        "contagem": 10
       },
       {
         "termo": "natal",
@@ -514,7 +514,7 @@
       },
       {
         "termo": "asfalto",
-        "contagem": 6
+        "contagem": 7
       },
       {
         "termo": "cambé",
@@ -538,6 +538,10 @@
       },
       {
         "termo": "fiscalização",
+        "contagem": 5
+      },
+      {
+        "termo": "lixo acumulado",
         "contagem": 5
       },
       {
@@ -566,10 +570,6 @@
       },
       {
         "termo": "ibiporã",
-        "contagem": 4
-      },
-      {
-        "termo": "lixo acumulado",
         "contagem": 4
       },
       {
@@ -614,6 +614,10 @@
       },
       {
         "termo": "onda de calor",
+        "contagem": 3
+      },
+      {
+        "termo": "recapeamento",
         "contagem": 3
       },
       {
@@ -1429,6 +1433,10 @@
         "contagem": 1
       },
       {
+        "termo": "paraná",
+        "contagem": 1
+      },
+      {
         "termo": "pausa no abastecimento",
         "contagem": 1
       },
@@ -1558,10 +1566,6 @@
       },
       {
         "termo": "recape",
-        "contagem": 1
-      },
-      {
-        "termo": "recapeamento",
         "contagem": 1
       },
       {
@@ -1887,6 +1891,10 @@
         "contagem": 1
       },
       {
+        "autor": "Frente Social do Sul Global (@frentesocialdosulglobal)",
+        "contagem": 1
+      },
+      {
         "autor": "Gallego Proença Farias (@galego_vereador17)",
         "contagem": 1
       },
@@ -1908,6 +1916,10 @@
       },
       {
         "autor": "MAICON DENIS | LONDRINA (@maicondenis.oficial)",
+        "contagem": 1
+      },
+      {
+        "autor": "Marcio Rosa Oliveira",
         "contagem": 1
       },
       {
@@ -2006,17 +2018,244 @@
     "cruzamento_respostas": {
       "criterio": "Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.",
       "resumo": {
-        "demandas_ranking": 89,
+        "demandas_ranking": 91,
         "resolvidas": 1,
-        "cobranca_ativa": 14,
+        "cobranca_ativa": 15,
         "com_resposta": 30,
         "somente_indicacao": 3,
-        "sem_resposta_registrada": 41,
+        "sem_resposta_registrada": 42,
         "respostas_oficiais": 15,
         "indicacoes": 13,
         "respostas_sem_demanda_correspondente": 8
       },
       "pares": [
+        {
+          "demanda": {
+            "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+            "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+            "data_publicacao": "2027-01-01T20:15:23-03:00",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "limpeza_urbana",
+            "canal": "facebook",
+            "fonte": "Facebook",
+            "autor": "Marcio Rosa Oliveira",
+            "sentimento": "critico",
+            "urgencia": "alta",
+            "tipo_sinal": "demanda_cidada_direta",
+            "status": "aberto",
+            "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+            "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+          },
+          "desfecho": "cobranca_ativa",
+          "respostas": [
+            {
+              "id": "londrina-coleta-lixo-cmtu-normalizar-2026-12-30",
+              "titulo": "CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira",
+              "data_publicacao": "2026-12-30T16:35:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "bonde.com.br",
+              "autor": "Redação Bonde",
+              "sentimento": "neutro",
+              "urgencia": "alta",
+              "tipo_sinal": "resposta_oficial",
+              "status": "em_atendimento",
+              "url": "https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "vinculo": "confirmado",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-taxa-lixo-veto-emendas-oguido-2026-12-31",
+              "titulo": "Vereador Marcelo Oguido critica veto às emendas da taxa de lixo e promete tentar derrubar o veto",
+              "data_publicacao": "2026-12-31T13:55:16-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhnsoLfvZQm/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            },
+            {
+              "id": "londrina-taxa-lixo-emendas-oguido-2026-12-30",
+              "titulo": "Vereador Marcelo Oguido divulga emendas aprovadas que limitam aumento da taxa de lixo a 25%",
+              "data_publicacao": "2026-12-30T17:05:59-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Marcelo Oguido (@marcelooguido)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "proxy_legislativo",
+              "status": "resposta_anunciada",
+              "url": "https://www.instagram.com/reel/DhldhaCy5i8/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "vinculo": "provavel",
+              "motivo": "mesma cidade e tema, termo em comum: londrina"
+            }
+          ],
+          "mesmo_fato": [
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "mesmo fato provável (termos em comum: londrina, coleta de lixo)"
+            },
+            {
+              "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
+              "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Léo José",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/leonardo.ramos.9026/posts/pfbid02xh8SXsPxQDmn4WHPTT2ayyWDGsx2xbqBvopvwbA2QqkSH6dFUe1QN9FWiTiEZJmyl",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-lixo-nao-coletado-rua-residencial-2026-12-30",
+              "titulo": "Moradora filma rua residencial de Londrina com lixo não coletado e cobra explicação da Prefeitura",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "larissa Brito (@larissa_britooficial)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/Dhk0lUPhnI2/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-atraso-coleta-lixo-frota-taroba-2026-12-30",
+              "titulo": "Atraso na coleta de lixo em Londrina expõe problemas na frota",
+              "data_publicacao": "2026-12-30",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMioAFBVV95cUxOTWNkWi1jeVRzMWRmNjFySTlxXzAtRjB0UHVZUkdVZGZBSUlmUlM3SEJQTmp1UzVjMzQwR0liRVl4eWZudWdGdW1KRUM4WU9Cd2V1b1FEQUNoQldUbEJRTmxKamF0ZndmRHpuY3dTMW9JRzBBNm9pZHB3a3o1eERyYTg5OVdjVDJZd0ozZGRJMHNiZnNYTUxoYWl0NXpKbEdN?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-lixo-nove-dias-jardim-columbia-2026-12-29",
+              "titulo": "Lixo acumulado há 9 dias sem coleta no Jardim Colúmbia, em Londrina",
+              "data_publicacao": "2026-12-29T15:28:45-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim Colúmbia",
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "DUARTE NEWS | CAMBÉ E REGIÃO (@duarte_news)",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/reel/DhiuMhIBk09/",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
+              "id": "londrina-bairros-sem-coleta-lixo-pos-natal-2026-12-29",
+              "titulo": "Bairros de Londrina ficam sem coleta de lixo após feriado de Natal",
+              "data_publicacao": "2026-12-29T11:24:00-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "noticias",
+              "fonte": "taroba.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://news.google.com/read/CBMipwFBVV95cUxOM1V5MEREdzRIWExZLUJpSHBCQVpmRnUtWURXNXJlUUpobENfbFRwYmVEUE9TSDhZUDN6QWVFSkUyQ09mLUxmdXRUdGlrNlJrdkpQVlFqQ09lcW9LMGdIdktDMXhzMl9OV3dVSTJCX0JmSVFmTG9ZQXdWLTdVWWV4MUplRFdOWUhrSWRTWjBzUWRTd0Z5akZqT08xeVoxdVlhckFPcGVPSQ?hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            }
+          ],
+          "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
+            {
+              "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
+              "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
+              "data_publicacao": "2026-12-31T12:07:46-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "BOCA ABERTA (@bocaabertaoficial)",
+              "sentimento": "neutro",
+              "urgencia": "media",
+              "tipo_sinal": "cobranca_institucional",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhngzLAKcyZ/",
+              "cluster_id": "limpeza-londrina-taxa-lixo",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            }
+          ]
+        },
         {
           "demanda": {
             "id": "londrina-calcada-danificada-sanepar-2027-01-01",
@@ -2061,6 +2300,66 @@
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
           "mesmo_fato": [],
+          "cobrancas_ativas": []
+        },
+        {
+          "demanda": {
+            "id": "londrina-recapeamento-queda-2025-frente-social-2027-01-01",
+            "titulo": "Recapeamento asfáltico de Londrina teria caído 93,54% em 2025, aponta perfil com dados da Prefeitura",
+            "data_publicacao": "2027-01-01",
+            "cidade": "Londrina",
+            "bairro": null,
+            "categoria": "obras_viario",
+            "canal": "instagram",
+            "fonte": "Instagram",
+            "autor": "Frente Social do Sul Global (@frentesocialdosulglobal)",
+            "sentimento": "critico",
+            "urgencia": "media",
+            "tipo_sinal": "sinal_agregado",
+            "status": "aberto",
+            "url": "https://www.instagram.com/p/DhpsvUaFrnX/",
+            "cluster_id": "viario-londrina-recapeamento-queda"
+          },
+          "desfecho": "sem_resposta_registrada",
+          "respostas": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-asfalto-jardim-olimpico-2026-12-28",
+              "titulo": "Asfalto do Jardim Olímpico se desfaz na mão em fiscalização; morador cobra recape da rua inteira",
+              "data_publicacao": "2026-12-28T06:34:30-03:00",
+              "cidade": "Londrina",
+              "bairro": "Jardim Olímpico",
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Ⓜ️AICON DENIS | LONDRINA (@maicondenis.oficial)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhfMRudR8nd/",
+              "cluster_id": "viario-londrina-jardim-olimpico",
+              "motivo": "mesmo fato provável (termos em comum: londrina, asfalto)"
+            },
+            {
+              "id": "londrina-buraco-joao-paz-rudolf-keilhold",
+              "titulo": "Buraco em rua recém-recapeada gera revolta no Conjunto João Paz, em Londrina",
+              "data_publicacao": "2026-12-23",
+              "cidade": "Londrina",
+              "bairro": "Conjunto João Paz",
+              "categoria": "obras_viario",
+              "canal": "noticias",
+              "fonte": "portalverdade.com.br",
+              "autor": null,
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://portalverdade.com.br/buraco-em-rua-recem-recapeada-gera-revolta-no-conjunto-joao-paz-em-londrina/",
+              "cluster_id": "viario-londrina-joao-paz-rudolf-keilhold",
+              "motivo": "mesmo fato provável (termos em comum: recapeamento)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -2394,6 +2693,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato provável (termos em comum: coleta de lixo, londrina)"
+            },
+            {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
               "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
               "data_publicacao": "2026-12-30",
@@ -2521,6 +2838,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -2861,6 +3196,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
               "data_publicacao": "2026-12-31T12:07:46-03:00",
@@ -2952,6 +3305,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -3052,6 +3423,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
               "data_publicacao": "2026-12-31T12:07:46-03:00",
@@ -3143,6 +3532,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -3251,6 +3658,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
               "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
               "data_publicacao": "2026-12-30",
@@ -3324,6 +3749,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -3692,6 +4135,24 @@
           ],
           "mesmo_fato": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
+            {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
               "data_publicacao": "2026-12-31T12:07:46-03:00",
@@ -3784,6 +4245,24 @@
           ],
           "cobrancas_ativas": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
+            {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
               "data_publicacao": "2026-12-31T12:07:46-03:00",
@@ -3844,6 +4323,24 @@
             }
           ],
           "mesmo_fato": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "mesmo fato (cluster da coleta)"
+            },
             {
               "id": "londrina-coleta-lixo-desde-23-dezembro-2026-12-30",
               "titulo": "Morador relata que caminhão de coleta de lixo não passa em sua rua desde 23 de dezembro, em Londrina",
@@ -3918,6 +4415,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -4300,7 +4815,26 @@
           },
           "desfecho": "sem_resposta_registrada",
           "respostas": [],
-          "mesmo_fato": [],
+          "mesmo_fato": [
+            {
+              "id": "londrina-recapeamento-queda-2025-frente-social-2027-01-01",
+              "titulo": "Recapeamento asfáltico de Londrina teria caído 93,54% em 2025, aponta perfil com dados da Prefeitura",
+              "data_publicacao": "2027-01-01",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Frente Social do Sul Global (@frentesocialdosulglobal)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhpsvUaFrnX/",
+              "cluster_id": "viario-londrina-recapeamento-queda",
+              "motivo": "mesmo fato provável (termos em comum: asfalto, londrina)"
+            }
+          ],
           "cobrancas_ativas": []
         },
         {
@@ -4709,6 +5243,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -5567,6 +6119,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -7552,6 +8122,24 @@
           ],
           "cobrancas_ativas": [
             {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
+            {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
               "data_publicacao": "2026-12-31T12:07:46-03:00",
@@ -7974,6 +8562,24 @@
             }
           ],
           "cobrancas_ativas": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+              "motivo": "cobrança/demanda posterior à resolução registrada do mesmo fato, ainda em aberto — fato não resolvido"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -9131,8 +9737,8 @@
     "sintese_agrupamentos": {
       "criterio": "Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.",
       "total_agrupamentos": 10,
-      "itens_agrupados": 63,
-      "itens_ranking": 89,
+      "itens_agrupados": 65,
+      "itens_ranking": 91,
       "itens_sem_agrupamento": 26,
       "agrupamentos": [
         {
@@ -9140,7 +9746,7 @@
           "bairro": null,
           "categoria": "obras_viario",
           "rotulo": "Obras e viário",
-          "mencoes": 14,
+          "mencoes": 15,
           "evidencias_comentarios": 5,
           "bairros_afetados": [],
           "fontes_distintas": [
@@ -9155,10 +9761,10 @@
           ],
           "urgencias_altas": 7,
           "status": {
-            "aberto": 14
+            "aberto": 15
           },
           "desfechos": {
-            "sem_resposta_registrada": 12,
+            "sem_resposta_registrada": 13,
             "somente_indicacao": 2
           },
           "primeira_data": "2026-12-14",
@@ -9181,6 +9787,23 @@
               "status": "aberto",
               "url": "https://www.instagram.com/reel/DhqRq6dO7ej/",
               "cluster_id": "viario-londrina-calcada-sanepar-2027-01-01"
+            },
+            {
+              "id": "londrina-recapeamento-queda-2025-frente-social-2027-01-01",
+              "titulo": "Recapeamento asfáltico de Londrina teria caído 93,54% em 2025, aponta perfil com dados da Prefeitura",
+              "data_publicacao": "2027-01-01",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "obras_viario",
+              "canal": "instagram",
+              "fonte": "Instagram",
+              "autor": "Frente Social do Sul Global (@frentesocialdosulglobal)",
+              "sentimento": "critico",
+              "urgencia": "media",
+              "tipo_sinal": "sinal_agregado",
+              "status": "aberto",
+              "url": "https://www.instagram.com/p/DhpsvUaFrnX/",
+              "cluster_id": "viario-londrina-recapeamento-queda"
             },
             {
               "id": "londrina-buracos-aniversario-rua-2026-12-31",
@@ -9410,12 +10033,12 @@
           "bairro": null,
           "categoria": "limpeza_urbana",
           "rotulo": "Limpeza urbana",
-          "mencoes": 12,
+          "mencoes": 13,
           "evidencias_comentarios": 0,
           "bairros_afetados": [],
           "fontes_distintas": [
-            "Instagram",
             "Facebook",
+            "Instagram",
             "taroba.com.br",
             "folhadelondrina.com.br",
             "pacocacomcebola.com.br",
@@ -9423,24 +10046,41 @@
             "pontocardial.com.br"
           ],
           "canais": [
-            "instagram",
             "facebook",
+            "instagram",
             "noticias"
           ],
-          "urgencias_altas": 5,
+          "urgencias_altas": 6,
           "status": {
-            "aberto": 11,
+            "aberto": 12,
             "resolvido": 1
           },
           "desfechos": {
-            "cobranca_ativa": 9,
+            "cobranca_ativa": 10,
             "com_resposta": 2,
             "sem_resposta_registrada": 1
           },
           "primeira_data": "2026-11-30",
-          "ultima_data": "2026-12-31",
-          "dias_recorrencia": 9,
+          "ultima_data": "2027-01-01",
+          "dias_recorrencia": 10,
           "itens": [
+            {
+              "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+              "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+              "data_publicacao": "2027-01-01T20:15:23-03:00",
+              "cidade": "Londrina",
+              "bairro": null,
+              "categoria": "limpeza_urbana",
+              "canal": "facebook",
+              "fonte": "Facebook",
+              "autor": "Marcio Rosa Oliveira",
+              "sentimento": "critico",
+              "urgencia": "alta",
+              "tipo_sinal": "demanda_cidada_direta",
+              "status": "aberto",
+              "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+              "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29"
+            },
             {
               "id": "londrina-taxa-lixo-critica-boca-aberta-2026-12-31",
               "titulo": "Boca Aberta critica aumento da taxa de lixo de Londrina como 'presente' de fim de ano do prefeito",
@@ -11066,8 +11706,24 @@
     },
     "cobrancas_populacao": {
       "criterio": "tipo_sinal demanda_cidada_direta ou cobranca_institucional",
-      "total": 65,
+      "total": 66,
       "itens": [
+        {
+          "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+          "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+          "data_publicacao": "2027-01-01T20:15:23-03:00",
+          "cidade": "Londrina",
+          "bairro": null,
+          "categoria": "limpeza_urbana",
+          "canal": "facebook",
+          "fonte": "Facebook",
+          "autor": "Marcio Rosa Oliveira",
+          "sentimento": "critico",
+          "urgencia": "alta",
+          "tipo_sinal": "demanda_cidada_direta",
+          "status": "aberto",
+          "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil"
+        },
         {
           "id": "londrina-calcada-danificada-sanepar-2027-01-01",
           "titulo": "Calçada danificada em Londrina vira cobrança à Sanepar em vídeo",
@@ -12111,29 +12767,29 @@
       ]
     },
     "recomendacao_inteligencia": {
-      "texto": "Nos 131 registros coletados, o tema dominante no ranking é Obras e viário (23 de 89 itens do ranking), e Londrina concentra o maior volume (99 registros). A percepção predominante é crítico (71.8% dos registros), com 59 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (45 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 14 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 41 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 14 menções em 9 dia(s) e 5 evidência(s) de comentários; 10 agrupamento(s) reúnem 63 dos 89 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
+      "texto": "Nos 133 registros coletados, o tema dominante no ranking é Obras e viário (24 de 91 itens do ranking), e Londrina concentra o maior volume (101 registros). A percepção predominante é crítico (72.2% dos registros), com 60 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (46 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 15 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 15 menções em 9 dia(s) e 5 evidência(s) de comentários; 10 agrupamento(s) reúnem 65 dos 91 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.",
       "tema_dominante": {
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "contagem": 23,
-        "percentual_ranking": 25.8
+        "contagem": 24,
+        "percentual_ranking": 26.4
       },
       "cidade_maior_registros": {
         "cidade": "Londrina",
-        "contagem": 99
+        "contagem": 101
       },
       "sentimento_predominante": "critico",
-      "urgencias_altas_abertas": 59,
+      "urgencias_altas_abertas": 60,
       "fonte_maior_repercussao": {
         "fonte": "Instagram",
-        "contagem": 45
+        "contagem": 46
       },
       "maior_agrupamento": {
         "cidade": "Londrina",
         "bairro": null,
         "categoria": "obras_viario",
         "rotulo": "Obras e viário",
-        "mencoes": 14,
+        "mencoes": 15,
         "evidencias_comentarios": 5,
         "dias_recorrencia": 9
       },
@@ -12144,6 +12800,37 @@
     "metodologia": "Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados."
   },
   "itens": [
+    {
+      "id": "londrina-coleta-lixo-semana-marcio-rosa-2027-01-01",
+      "titulo": "Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura",
+      "resumo": "Post no Facebook na noite de 01/01/2027 relata que o lixo não é coletado há uma semana em Londrina (bairro não citado) e questiona onde estão os vereadores e a Prefeitura. Nova cobrança sobre o mesmo fato da coleta atrasada pós-Natal já acompanhado.",
+      "data_publicacao": "2027-01-01T20:15:23-03:00",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "facebook",
+      "fonte": "Facebook",
+      "autor": "Marcio Rosa Oliveira",
+      "url": "https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "limpeza_urbana",
+      "subcategoria": "coleta de lixo atrasada",
+      "urgencia": "alta",
+      "sentimento": "negativo",
+      "engajamento": "1 curtida",
+      "palavras_chave": [
+        "#londrina",
+        "coleta de lixo",
+        "lixo acumulado"
+      ],
+      "tipo_sinal": "demanda_cidada_direta",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "limpeza-londrina-coleta-pos-natal-2026-12-29",
+      "incluir_no_ranking": true,
+      "fontes_relacionadas": []
+    },
     {
       "id": "londrina-calcada-danificada-sanepar-2027-01-01",
       "titulo": "Calçada danificada em Londrina vira cobrança à Sanepar em vídeo",
@@ -12315,6 +13002,41 @@
       "status": "em_atendimento",
       "cluster_id": "saude-londrina-dengue-obito-adolescente",
       "incluir_no_ranking": false,
+      "fontes_relacionadas": []
+    },
+    {
+      "id": "londrina-recapeamento-queda-2025-frente-social-2027-01-01",
+      "titulo": "Recapeamento asfáltico de Londrina teria caído 93,54% em 2025, aponta perfil com dados da Prefeitura",
+      "resumo": "Post do @frentesocialdosulglobal, com dados atribuídos à própria Prefeitura (Perfil de Londrina 2026 e Relatório de Gestão 2025 da Secretaria de Obras), afirma que o recapeamento caiu de 123,1 km em 2024 para 7,95 km em 2025, menor volume da série desde 2011; o post ressalva que o relatório da Secretaria traz número diferente para 2025, ainda assim com queda de cerca de 86% se os critérios forem os mesmos. Cobrança agregada sobre manutenção viária e buracos na cidade.",
+      "data_publicacao": "2027-01-01",
+      "data_fato": null,
+      "periodo": "principal",
+      "canal": "instagram",
+      "fonte": "Instagram",
+      "autor": "Frente Social do Sul Global (@frentesocialdosulglobal)",
+      "url": "https://www.instagram.com/p/DhpsvUaFrnX/",
+      "cidade": "Londrina",
+      "bairro": null,
+      "local_detalhe": null,
+      "categoria": "obras_viario",
+      "subcategoria": "recapeamento asfáltico",
+      "urgencia": "media",
+      "sentimento": "negativo",
+      "engajamento": "4 curtidas, 0 comentários",
+      "palavras_chave": [
+        "#Londrina",
+        "#Paraná",
+        "#Recapeamento",
+        "#Asfalto",
+        "#Buracos",
+        "recapeamento",
+        "buracos"
+      ],
+      "tipo_sinal": "sinal_agregado",
+      "confianca": "media",
+      "status": "aberto",
+      "cluster_id": "viario-londrina-recapeamento-queda",
+      "incluir_no_ranking": true,
       "fontes_relacionadas": []
     },
     {
