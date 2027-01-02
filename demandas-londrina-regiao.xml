@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<demandas painel="Demandas de Londrina e Região" gerado_em="2027-01-02T09:50:09.736Z" total="133" total_ranking="91">
+<demandas painel="Demandas de Londrina e Região" gerado_em="2027-01-02T15:50:19.392Z" total="135" total_ranking="93">
   <google_noticias_folha url="https://news.google.com/search?q=folha%20de%20londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;folha de londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes da Folha de Londrina (o domínio da Folha não abre no navegador da coleta); varredura das últimas 48 horas, itens da Folha com fonte folhadelondrina.com.br.</google_noticias_folha>
   <google_noticias_taroba url="https://news.google.com/search?for=taroba+news+londrina&amp;hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419">Busca do Google Notícias por &apos;taroba news londrina&apos; aberta a cada coleta para procurar demandas e problemas de Londrina e região nas manchetes recentes do Tarobá (o domínio do Tarobá não abre no navegador da coleta); varredura das últimas 48 horas, itens do Tarobá com fonte taroba.com.br.</google_noticias_taroba>
   <perfil_instagram_newslondrina handle="@newslondrinaoficial" url="https://www.instagram.com/newslondrinaoficial">Perfil do Instagram aberto a cada coleta porque manda muitas demandas dos munícipes; varredura dos posts recentes das sete cidades do escopo, itens com canal instagram e fonte Instagram, autor com o @ do perfil. Fonte separada do site newslondrina.com.br: mesmo fato nas duas vias não duplica.</perfil_instagram_newslondrina>
@@ -29,21 +29,21 @@
   <agregados>
     <escopo_agregados>todos os itens das sete cidades do escopo (sem recorte de período ou município)</escopo_agregados>
     <sentimento>
-      <total>133</total>
+      <total>135</total>
       <favoravel contagem="4" percentual="3"/>
-      <neutro contagem="33" percentual="24.8"/>
-      <critico contagem="96" percentual="72.2"/>
+      <neutro contagem="33" percentual="24.4"/>
+      <critico contagem="98" percentual="72.6"/>
       <predominante>critico</predominante>
       <mapeamento>positivo→favoravel; neutro/misto→neutro; negativo→crítico</mapeamento>
     </sentimento>
     <temas>
-      <tema categoria="obras_viario" contagem="24" percentual_ranking="26.4">Obras e viário</tema>
-      <tema categoria="agua_esgoto" contagem="20" percentual_ranking="22">Água e esgoto</tema>
-      <tema categoria="limpeza_urbana" contagem="17" percentual_ranking="18.7">Limpeza urbana</tema>
-      <tema categoria="saude" contagem="8" percentual_ranking="8.8">Saúde</tema>
-      <tema categoria="transporte" contagem="7" percentual_ranking="7.7">Transporte</tema>
-      <tema categoria="seguranca" contagem="4" percentual_ranking="4.4">Segurança</tema>
-      <tema categoria="servicos_publicos" contagem="3" percentual_ranking="3.3">Serviços públicos</tema>
+      <tema categoria="obras_viario" contagem="24" percentual_ranking="25.8">Obras e viário</tema>
+      <tema categoria="agua_esgoto" contagem="22" percentual_ranking="23.7">Água e esgoto</tema>
+      <tema categoria="limpeza_urbana" contagem="17" percentual_ranking="18.3">Limpeza urbana</tema>
+      <tema categoria="saude" contagem="8" percentual_ranking="8.6">Saúde</tema>
+      <tema categoria="transporte" contagem="7" percentual_ranking="7.5">Transporte</tema>
+      <tema categoria="seguranca" contagem="4" percentual_ranking="4.3">Segurança</tema>
+      <tema categoria="servicos_publicos" contagem="3" percentual_ranking="3.2">Serviços públicos</tema>
       <tema categoria="assistencia_social" contagem="2" percentual_ranking="2.2">Assistência social</tema>
       <tema categoria="esporte_lazer" contagem="2" percentual_ranking="2.2">Esporte e lazer</tema>
       <tema categoria="iluminacao" contagem="2" percentual_ranking="2.2">Iluminação</tema>
@@ -51,7 +51,7 @@
       <tema categoria="meio_ambiente" contagem="1" percentual_ranking="1.1">Meio ambiente</tema>
     </temas>
     <fontes>
-      <fonte contagem="46">Instagram</fonte>
+      <fonte contagem="47">Instagram</fonte>
       <fonte contagem="14">taroba.com.br</fonte>
       <fonte contagem="10">portalverdade.com.br</fonte>
       <fonte contagem="8">Facebook</fonte>
@@ -65,6 +65,7 @@
       <fonte contagem="3">Threads</fonte>
       <fonte contagem="2">Portal Tudo Ibiporã (tudoibipora.com.br)</fonte>
       <fonte contagem="1">cambe.pr.gov.br</fonte>
+      <fonte contagem="1">cbnlondrina.com.br</fonte>
       <fonte contagem="1">cmibipora.pr.gov.br</fonte>
       <fonte contagem="1">estacaosul.com.br</fonte>
       <fonte contagem="1">Instagram @jovem_magnata011</fonte>
@@ -79,23 +80,23 @@
       <fonte contagem="1">temlondrina.com.br</fonte>
     </fontes>
     <canais>
-      <canal contagem="63">noticias</canal>
-      <canal contagem="47">instagram</canal>
+      <canal contagem="64">noticias</canal>
+      <canal contagem="48">instagram</canal>
       <canal contagem="12">site_oficial</canal>
       <canal contagem="8">facebook</canal>
       <canal contagem="3">threads</canal>
     </canais>
     <cidades>
-      <cidade contagem="101">Londrina</cidade>
+      <cidade contagem="103">Londrina</cidade>
       <cidade contagem="13">Ibiporã</cidade>
       <cidade contagem="9">Cambé</cidade>
       <cidade contagem="6">Arapongas</cidade>
       <cidade contagem="4">Rolândia</cidade>
     </cidades>
     <hashtags_palavras_chave>
-      <termo contagem="32">londrina</termo>
-      <termo contagem="20">sanepar</termo>
-      <termo contagem="16">falta de água</termo>
+      <termo contagem="33">londrina</termo>
+      <termo contagem="22">sanepar</termo>
+      <termo contagem="17">falta de água</termo>
       <termo contagem="14">coleta de lixo</termo>
       <termo contagem="12">buracos</termo>
       <termo contagem="11">buraco</termo>
@@ -103,7 +104,7 @@
       <termo contagem="8">natal</termo>
       <termo contagem="8">samae</termo>
       <termo contagem="7">asfalto</termo>
-      <termo contagem="6">cambé</termo>
+      <termo contagem="7">cambé</termo>
       <termo contagem="6">maicondenis</termo>
       <termo contagem="6">repasse</termo>
       <termo contagem="5">abastecimento</termo>
@@ -125,13 +126,17 @@
       <termo contagem="3">copel</termo>
       <termo contagem="3">faltadeagua</termo>
       <termo contagem="3">iptu</termo>
+      <termo contagem="3">londrinando</termo>
+      <termo contagem="3">londrinapr</termo>
       <termo contagem="3">manutenção viária</termo>
       <termo contagem="3">ministério público</termo>
       <termo contagem="3">onda de calor</termo>
       <termo contagem="3">recapeamento</termo>
       <termo contagem="3">reservatórios</termo>
+      <termo contagem="3">rua esburacada</termo>
       <termo contagem="3">saúde</termo>
       <termo contagem="3">segurança</termo>
+      <termo contagem="3">sem água</termo>
       <termo contagem="3">tapa-buraco</termo>
       <termo contagem="3">zona sul</termo>
       <termo contagem="2">13º salário</termo>
@@ -152,9 +157,7 @@
       <termo contagem="2">iluminação</termo>
       <termo contagem="2">iluminação pública</termo>
       <termo contagem="2">lago igapó</termo>
-      <termo contagem="2">londrinando</termo>
       <termo contagem="2">londrinaofficial</termo>
-      <termo contagem="2">londrinapr</termo>
       <termo contagem="2">londrisul</termo>
       <termo contagem="2">mato alto</termo>
       <termo contagem="2">ônibus</termo>
@@ -162,7 +165,6 @@
       <termo contagem="2">pronto atendimento 18h</termo>
       <termo contagem="2">recesso</termo>
       <termo contagem="2">recurso</termo>
-      <termo contagem="2">rua esburacada</termo>
       <termo contagem="2">saude</termo>
       <termo contagem="2">segurança viária</termo>
       <termo contagem="2">subsídio</termo>
@@ -253,6 +255,7 @@
       <termo contagem="1">enxurrada</termo>
       <termo contagem="1">estrada do limoeiro</termo>
       <termo contagem="1">estrada rural</termo>
+      <termo contagem="1">eta tibagi</termo>
       <termo contagem="1">excesso de velocidade</termo>
       <termo contagem="1">falta de medico</termo>
       <termo contagem="1">falta de pagamento</termo>
@@ -296,7 +299,13 @@
       <termo contagem="1">liminar</termo>
       <termo contagem="1">limpeza</termo>
       <termo contagem="1">lixo</termo>
+      <termo contagem="1">londrinacity</termo>
+      <termo contagem="1">londrinaeregiao</termo>
+      <termo contagem="1">londrinanews</termo>
+      <termo contagem="1">londrinaoficial</termo>
       <termo contagem="1">londrinaparaná</termo>
+      <termo contagem="1">londrinapod</termo>
+      <termo contagem="1">londrinense</termo>
       <termo contagem="1">loris sahyun</termo>
       <termo contagem="1">luminária apagada</termo>
       <termo contagem="1">manobra emergencial</termo>
@@ -391,7 +400,6 @@
       <termo contagem="1">santos dumont</termo>
       <termo contagem="1">saúde pública</termo>
       <termo contagem="1">secretaria de saúde</termo>
-      <termo contagem="1">sem água</termo>
       <termo contagem="1">serviços municipais</termo>
       <termo contagem="1">serviços públicos</termo>
       <termo contagem="1">servidores</termo>
@@ -431,6 +439,7 @@
       <perfil contagem="2">Reproduções</perfil>
       <perfil contagem="1">(@newslondrinaoficial)</perfil>
       <perfil contagem="1">@jovem_magnata011</perfil>
+      <perfil contagem="1">@londrinapod</perfil>
       <perfil contagem="1">@marcfilh</perfil>
       <perfil contagem="1">Adriana Adami (@adrikadr)</perfil>
       <perfil contagem="1">Adriana Jacobowski (print de story de @samaeibipora)</perfil>
@@ -451,6 +460,7 @@
       <perfil contagem="1">Frente Social do Sul Global (@frentesocialdosulglobal)</perfil>
       <perfil contagem="1">Gallego Proença Farias (@galego_vereador17)</perfil>
       <perfil contagem="1">Janete (@janete_em_londrina)</perfil>
+      <perfil contagem="1">João Gabriel Rodrigues</perfil>
       <perfil contagem="1">José Carlos Farina (@canal_farina), reproduzindo relato de Maria Paes</perfil>
       <perfil contagem="1">larissa Brito (@larissa_britooficial)</perfil>
       <perfil contagem="1">Léo José</perfil>
@@ -482,7 +492,17 @@
     </perfis_destaque>
     <cruzamento_respostas>
       <criterio>Demandas = itens do ranking principal. Respostas = resposta_oficial e proxy_legislativo (indicação/pedido de vereador). Vínculo confirmado: mesmo cluster_id. Vínculo provável: mesma cidade e tema + mesmo bairro, palavra-chave distintiva ou termo de local em comum (sinalizado como provável). Desfecho também conta quando o próprio registro da demanda já traz status resolvido, resposta_anunciada ou em_atendimento. Resolvida só quando uma fonte confirma a conclusão; promessa/anúncio é resposta_anunciada, não resolução. Registros do mesmo fato (mesmo cluster, ou mesma cidade/tema com 2+ termos distintivos em comum) são ligados em mesmo_fato, inclusive por transitividade, e o melhor desfecho do grupo vale para todos, sem apagar registro. Cobrança ativa (decisão do usuário em 2026-12-23): se há registro posterior do mesmo fato com status aberto (demanda/cobrança) depois da última resolução registrada, o fato NÃO conta como resolvido — desfecho cobranca_ativa, com as cobranças em cobrancas_ativas (ex.: paralisação encerrada, mas cobrança posterior ativa). Resposta oficial posterior à cobrança rebaixa para com_resposta; só conclusão posterior à cobrança volta a ser resolvida. Posterioridade pela data_publicacao (ou data_fato); registro sem data não prova cobrança posterior.</criterio>
-      <resumo demandas_ranking="91" resolvidas="1" cobranca_ativa="15" com_resposta="30" somente_indicacao="3" sem_resposta_registrada="42" respostas_oficiais="15" indicacoes="13" respostas_sem_demanda_correspondente="8"/>
+      <resumo demandas_ranking="93" resolvidas="1" cobranca_ativa="15" com_resposta="32" somente_indicacao="3" sem_resposta_registrada="42" respostas_oficiais="15" indicacoes="13" respostas_sem_demanda_correspondente="8"/>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-cambe-falta-agua-eta-tibagi-2027-01-02" cluster_id="agua-londrina-cambe-eta-tibagi-2027-01-02" status="em_atendimento"><titulo>Falta de água atinge bairros de Londrina e Cambé neste sábado (2)</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>cbnlondrina.com.br</fonte><url>https://cbnlondrina.com.br/materias/falta-de-agua-atinge-bairros-de-londrina-e-cambe-neste-sabado-2</url></demanda>
+        <resposta id="londrina-sanepar-medidas-onda-calor-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="provavel" motivo="mesma cidade e tema, local em comum: londrina"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>sanepar.com.br</fonte><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></resposta>
+        <mesmo_fato id="londrina-rua-porto-jd-piza-sanepar-londrinapod-2027-01-02" cluster_id="agua-londrina-cambe-eta-tibagi-2027-01-02" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Rua Porto, no Jardim Piza, com buracos e lama vira cobrança à Sanepar</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></mesmo_fato>
+      </par>
+      <par desfecho="com_resposta">
+        <demanda id="londrina-rua-porto-jd-piza-sanepar-londrinapod-2027-01-02" cluster_id="agua-londrina-cambe-eta-tibagi-2027-01-02" status="aberto"><titulo>Rua Porto, no Jardim Piza, com buracos e lama vira cobrança à Sanepar</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></demanda>
+        <mesmo_fato id="londrina-cambe-falta-agua-eta-tibagi-2027-01-02" cluster_id="agua-londrina-cambe-eta-tibagi-2027-01-02" status="em_atendimento" motivo="mesmo fato (cluster da coleta)"><titulo>Falta de água atinge bairros de Londrina e Cambé neste sábado (2)</titulo><fonte>cbnlondrina.com.br</fonte><url>https://cbnlondrina.com.br/materias/falta-de-agua-atinge-bairros-de-londrina-e-cambe-neste-sabado-2</url></mesmo_fato>
+        <mesmo_fato id="londrina-vazamento-rua-falta-agua-2026-12-26" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto" motivo="mesmo fato provável (termos em comum: londrina, londrinando, londrinapr)"><titulo>Em casa falta água, mas vazamento jorra em rua de Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhaWz1OOF66/</url></mesmo_fato>
+      </par>
       <par desfecho="cobranca_ativa">
         <demanda id="londrina-coleta-lixo-semana-marcio-rosa-2027-01-01" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" status="aberto"><titulo>Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>Facebook</fonte><url>https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil</url></demanda>
         <resposta id="londrina-coleta-lixo-cmtu-normalizar-2026-12-30" cluster_id="limpeza-londrina-coleta-pos-natal-2026-12-29" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>CMTU atribui atraso da coleta ao aumento de lixo após o Natal e prevê normalizar até quinta-feira</titulo><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><fonte>bonde.com.br</fonte><url>https://www.bonde.com.br/bondenews/londrina/aumento-de-lixo-apos-o-natal-causou-atraso-na-coleta-em-londrina-diz-cmtu</url></resposta>
@@ -789,6 +809,7 @@
       <par desfecho="com_resposta">
         <demanda id="londrina-vazamento-rua-falta-agua-2026-12-26" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Em casa falta água, mas vazamento jorra em rua de Londrina</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhaWz1OOF66/</url></demanda>
         <resposta id="londrina-sanepar-medidas-onda-calor-2026-12-24" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" tipo_sinal="resposta_oficial" status="em_atendimento" vinculo="confirmado" motivo="mesmo fato (cluster da coleta)"><titulo>Sanepar diz operar no limite e adotar manobras e caminhões-pipa durante onda de calor</titulo><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><fonte>sanepar.com.br</fonte><url>https://www.sanepar.com.br/noticias/sanepar-adota-medidas-para-equilibrar-o-abastecimento-durante-onda-de-calor-que-atinge-o-parana</url></resposta>
+        <mesmo_fato id="londrina-rua-porto-jd-piza-sanepar-londrinapod-2027-01-02" cluster_id="agua-londrina-cambe-eta-tibagi-2027-01-02" status="aberto" motivo="mesmo fato provável (termos em comum: londrina, londrinando, londrinapr)"><titulo>Rua Porto, no Jardim Piza, com buracos e lama vira cobrança à Sanepar</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></mesmo_fato>
         <mesmo_fato id="londrina-vazamento-rua-capivari-2026-12-29" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></mesmo_fato>
         <mesmo_fato id="londrina-vazamento-oito-dias-conserto-taroba-2026-12-28" cluster_id="agua-londrina-vazamento-oito-dias-2026-12-28" status="em_atendimento" motivo="mesmo fato provável (termos em comum: londrina, vazamento)"><titulo>Vazamento que durava oito dias começa a ser consertado em Londrina</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></mesmo_fato>
         <mesmo_fato id="londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto" motivo="mesmo fato (cluster da coleta)"><titulo>Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DheGhWiRdKp/</url></mesmo_fato>
@@ -1059,7 +1080,7 @@
       <resposta_sem_demanda id="londrina-tapa-buraco-jamile-dequech" cluster_id="viario-londrina-jamile-dequech" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Conjunto Jamile Dequech (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/4/0/302477</url></resposta_sem_demanda>
       <resposta_sem_demanda id="londrina-tapa-buraco-loris-sahyun" cluster_id="viario-londrina-loris-sahyun" tipo_sinal="proxy_legislativo" status="aberto"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><cidade>Londrina</cidade><categoria>obras_viario</categoria><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></resposta_sem_demanda>
     </cruzamento_respostas>
-    <sintese_agrupamentos total_agrupamentos="10" itens_agrupados="65" itens_ranking="91" itens_sem_agrupamento="26">
+    <sintese_agrupamentos total_agrupamentos="10" itens_agrupados="66" itens_ranking="93" itens_sem_agrupamento="27">
       <criterio>Itens do ranking principal agrupados por cidade + tema (categoria) + bairro (sem bairro informado agrupa por cidade + tema, sinalizado com bairro null). Só entram agrupamentos com 2+ menções; menções são registros distintos (URLs distintas), evidências de comentários são relatos agrupados aos posts, e recorrência é o número de dias distintos com registro. Nenhum registro é apagado ou fundido: cada item segue listado com sua URL, status e desfecho do cruzamento demandas × respostas.</criterio>
       <agrupamento cidade="Londrina" categoria="obras_viario" mencoes="15" evidencias_comentarios="5" urgencias_altas="7" dias_recorrencia="9" primeira_data="2026-12-14" ultima_data="2027-01-01">
         <rotulo>Obras e viário</rotulo>
@@ -1103,12 +1124,13 @@
         <item id="londrina-mato-alto-norte-shopping" cluster_id="limpeza-londrina-norte-shopping" status="aberto"><titulo>Mato alto no entorno do Londrina Norte Shopping</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/p/Dg5_yrsjtDm/</url></item>
         <item id="londrina-mp-descarte-lixo" cluster_id="limpeza-londrina-descarte-irregular" status="aberto"><titulo>MP cobra Prefeitura de Londrina por descarte irregular de lixo e uso de terrenos de praça para moradias</titulo><fonte>pontocardial.com.br</fonte><url>https://pontocardial.com.br/noticia/656/mp-cobra-prefeitura-de-londrina-por-descarte-irregular-de-lixo-e-uso-de-terrenos-de-praca-para-moradias</url></item>
       </agrupamento>
-      <agrupamento cidade="Londrina" categoria="agua_esgoto" mencoes="9" evidencias_comentarios="0" urgencias_altas="8" dias_recorrencia="6" primeira_data="2026-12-24" ultima_data="2026-12-29">
+      <agrupamento cidade="Londrina" categoria="agua_esgoto" mencoes="10" evidencias_comentarios="0" urgencias_altas="9" dias_recorrencia="7" primeira_data="2026-12-24" ultima_data="2027-01-02">
         <rotulo>Água e esgoto</rotulo>
-        <fontes_distintas><fonte>Instagram</fonte><fonte>taroba.com.br</fonte><fonte>gazetadoparana.com.br</fonte></fontes_distintas>
-        <canais><canal>instagram</canal><canal>noticias</canal></canais>
-        <status><aberto>8</aberto><em_atendimento>1</em_atendimento></status>
-        <desfechos><com_resposta>9</com_resposta></desfechos>
+        <fontes_distintas><fonte>cbnlondrina.com.br</fonte><fonte>Instagram</fonte><fonte>taroba.com.br</fonte><fonte>gazetadoparana.com.br</fonte></fontes_distintas>
+        <canais><canal>noticias</canal><canal>instagram</canal></canais>
+        <status><em_atendimento>2</em_atendimento><aberto>8</aberto></status>
+        <desfechos><com_resposta>10</com_resposta></desfechos>
+        <item id="londrina-cambe-falta-agua-eta-tibagi-2027-01-02" cluster_id="agua-londrina-cambe-eta-tibagi-2027-01-02" status="em_atendimento"><titulo>Falta de água atinge bairros de Londrina e Cambé neste sábado (2)</titulo><fonte>cbnlondrina.com.br</fonte><url>https://cbnlondrina.com.br/materias/falta-de-agua-atinge-bairros-de-londrina-e-cambe-neste-sabado-2</url></item>
         <item id="londrina-vazamento-rua-capivari-2026-12-29" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Vazamento na Rua Capivari enquanto moradores estão sem água em Londrina</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DhjACqQOzpm/</url></item>
         <item id="londrina-vazamento-oito-dias-conserto-taroba-2026-12-28" cluster_id="agua-londrina-vazamento-oito-dias-2026-12-28" status="em_atendimento"><titulo>Vazamento que durava oito dias começa a ser consertado em Londrina</titulo><fonte>taroba.com.br</fonte><url>https://news.google.com/read/CBMipwFBVV95cUxNTlhjLUc4X1VXelRYZVo5VnJrS1J2Z3pvVjh4MWtSSzhFMjdrSEJqMlV0OEZCVGZBT3RUVmFmVGlPNmZhemptdTlVbm1sN2tiamt2c1F3Q1NfUXl1MUFod3pDNkw1S1B6UmsxV1pFNDlwYTczdkQzRklHQTZKSzE3elBMMnZYbmRHMTFJck1UQXM5VzkyTURMSGFmUnVTc2JUVFhIaHA4WQ?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></item>
         <item id="londrina-buraco-mato-alto-falta-agua-maicon-2026-12-27" cluster_id="agua-londrina-falta-vespera-natal-2026-12-24" status="aberto"><titulo>Post de fiscalização resume Londrina como buraco, mato alto e falta de água e pergunta se outros bairros estão assim</titulo><fonte>Instagram</fonte><url>https://www.instagram.com/reel/DheGhWiRdKp/</url></item>
@@ -1235,8 +1257,9 @@
       <registro id="londrina-tapa-buraco-loris-sahyun"><titulo>Tapa-buraco no Residencial Loris Sahyun (indicação)</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>site_oficial</canal><fonte>Câmara Municipal de Londrina (cml.pr.gov.br)</fonte><autor/><sentimento>neutro</sentimento><urgencia>media</urgencia><tipo_sinal>proxy_legislativo</tipo_sinal><status>aberto</status><url>https://www.cml.pr.gov.br/proposicoes/Indicacoes/0/7/0/302291</url></registro>
       <registro id="arapongas-pa18h-recesso-confirmado"><titulo>Recesso de Arapongas confirma fechamento dos prontos atendimentos 18h até 4 de janeiro</titulo><data_publicacao/><cidade>Arapongas</cidade><categoria>saude</categoria><canal>noticias</canal><fonte>portalblogdolago.com.br</fonte><autor/><sentimento>neutro</sentimento><urgencia>alta</urgencia><tipo_sinal>resposta_oficial</tipo_sinal><status>resposta_anunciada</status><url>https://www.portalblogdolago.com.br/noticias/arapongas/prefeitura-entra-recesso-partir-dia-19-veja-servicos-essenciais</url></registro>
     </gestao_oficial>
-    <cobrancas_populacao total="66">
+    <cobrancas_populacao total="67">
       <criterio>tipo_sinal demanda_cidada_direta ou cobranca_institucional</criterio>
+      <registro id="londrina-rua-porto-jd-piza-sanepar-londrinapod-2027-01-02"><titulo>Rua Porto, no Jardim Piza, com buracos e lama vira cobrança à Sanepar</titulo><data_publicacao>2027-01-02</data_publicacao><cidade>Londrina</cidade><categoria>agua_esgoto</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>@londrinapod</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></registro>
       <registro id="londrina-coleta-lixo-semana-marcio-rosa-2027-01-01"><titulo>Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura</titulo><data_publicacao>2027-01-01T20:15:23-03:00</data_publicacao><cidade>Londrina</cidade><categoria>limpeza_urbana</categoria><canal>facebook</canal><fonte>Facebook</fonte><autor>Marcio Rosa Oliveira</autor><sentimento>critico</sentimento><urgencia>alta</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.facebook.com/2012marciorosa/posts/pfbid02CpyLTTeeTigA1CkXVibtHxgcngELJe7kacREMQTsKe394x9VuZhus4vJiavqmisil</url></registro>
       <registro id="londrina-calcada-danificada-sanepar-2027-01-01"><titulo>Calçada danificada em Londrina vira cobrança à Sanepar em vídeo</titulo><data_publicacao>2027-01-01T13:53:44-03:00</data_publicacao><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>LondrinaPod (@londrinapod)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhqRq6dO7ej/</url></registro>
       <registro id="cambe-motos-barulhentas-ana-rosa-2027-01-01"><titulo>Moradores do Ana Rosa, em Cambé, reclamam de motos barulhentas e perturbação do sossego</titulo><data_publicacao>2027-01-01T12:47:43-03:00</data_publicacao><cidade>Cambé</cidade><categoria>seguranca</categoria><canal>instagram</canal><fonte>Instagram</fonte><autor>Taíse Souza | Ana Rosa News (@taise.anarosanews)</autor><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>demanda_cidada_direta</tipo_sinal><status>aberto</status><url>https://www.instagram.com/reel/DhqKCEIzxzM/</url></registro>
@@ -1305,12 +1328,12 @@
       <registro id="londrina-estrada-limoeiro-manutencao"><titulo>Associação cobra manutenção na Estrada do Limoeiro, em Londrina</titulo><data_publicacao/><cidade>Londrina</cidade><categoria>obras_viario</categoria><canal>noticias</canal><fonte>taroba.com.br</fonte><autor/><sentimento>critico</sentimento><urgencia>media</urgencia><tipo_sinal>cobranca_institucional</tipo_sinal><status>aberto</status><url>https://news.google.com/read/CBMiogFBVV95cUxOQ1RuSHlWeTRoa0tYZEdZTjdUWDdWRHZWY2RfYVdrYU9xT18xWjBCR1haaXZ4YlZ1c2JmSURKcjYxV3VQSEgtc3dyaGN5dHI1dVNod1c3cTVXaGhwSnFUcTYwbElUalRVS1l0eTlLN0ZjVDhFcTlQVGdoRF9uSVdGNEF5RFdFd2VqcC1IZnJQMFBaTWw1Nk0zRkZGTkpxTkVtSGc?hl=pt-BR&amp;gl=BR&amp;ceid=BR%3Apt-419</url></registro>
     </cobrancas_populacao>
     <recomendacao_inteligencia>
-      <texto>Nos 133 registros coletados, o tema dominante no ranking é Obras e viário (24 de 91 itens do ranking), e Londrina concentra o maior volume (101 registros). A percepção predominante é crítico (72.2% dos registros), com 60 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (46 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 15 com cobrança ativa após resolução registrada (não resolvida(s)), 30 com resposta ou atendimento registrado, 3 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 15 menções em 9 dia(s) e 5 evidência(s) de comentários; 10 agrupamento(s) reúnem 65 dos 91 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
+      <texto>Nos 135 registros coletados, o tema dominante no ranking é Obras e viário (24 de 93 itens do ranking), e Londrina concentra o maior volume (103 registros). A percepção predominante é crítico (72.6% dos registros), com 61 urgência(s) alta(s) ainda em aberto e maior repercussão em Instagram (47 registros). No cruzamento com respostas, 1 demanda(s) do ranking consta(m) resolvida(s), 15 com cobrança ativa após resolução registrada (não resolvida(s)), 32 com resposta ou atendimento registrado, 3 só com indicação de vereador e 42 sem resposta registrada ainda. Na síntese por agrupamento (tema + bairro/cidade), o maior foco é obras e viário em Londrina, com 15 menções em 9 dia(s) e 5 evidência(s) de comentários; 10 agrupamento(s) reúnem 66 dos 93 itens do ranking. 4 sinal(is) fraco(s) de confiança baixa aguarda(m) repetição fora do ranking. Pauta sugerida de resposta: posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento. É leitura dos registros coletados, não pesquisa de opinião.</texto>
       <tema_dominante categoria="obras_viario" contagem="24">Obras e viário</tema_dominante>
-      <cidade_maior_registros contagem="101">Londrina</cidade_maior_registros>
+      <cidade_maior_registros contagem="103">Londrina</cidade_maior_registros>
       <sentimento_predominante>critico</sentimento_predominante>
-      <urgencias_altas_abertas>60</urgencias_altas_abertas>
-      <fonte_maior_repercussao contagem="46">Instagram</fonte_maior_repercussao>
+      <urgencias_altas_abertas>61</urgencias_altas_abertas>
+      <fonte_maior_repercussao contagem="47">Instagram</fonte_maior_repercussao>
       <maior_agrupamento cidade="Londrina" categoria="obras_viario" mencoes="15" evidencias_comentarios="5" dias_recorrencia="9">Obras e viário</maior_agrupamento>
       <sinais_fracos_na_fila>4</sinais_fracos_na_fila>
       <pauta_sugerida>Posicionamento público sobre obras e viário em Londrina, começando pelas urgências altas em aberto e indicando o canal oficial de acompanhamento.</pauta_sugerida>
@@ -1318,6 +1341,86 @@
     </recomendacao_inteligencia>
     <metodologia>Percepção manifestada em conteúdo público indexado (redes sociais, portais regionais e fontes oficiais das sete cidades); volume reflete repercussão, não necessariamente urgência administrativa; perfis oficiais com tratamento separado; não substitui ouvidoria nem dados oficiais; grupos privados fora sem autorização. Captura econômica nas mesmas fontes (desde 2026-12-29): comentários apenas dos posts novos de maior repercussão, como evidência agrupada ao item; busca por termos de demanda cruzando cidade × tema com matriz rotacionando entre coletas e cota mínima para Jataizinho, Bela Vista do Paraíso, Rolândia, Arapongas e Cambé; síntese por agrupamento tema + bairro/cidade; sinais de confiança baixa fora do ranking até repetirem. Fontes e horários de coleta (06:00, 12:00 e 18:00) inalterados.</metodologia>
   </agregados>
+  <item>
+    <id>londrina-cambe-falta-agua-eta-tibagi-2027-01-02</id>
+    <titulo>Falta de água atinge bairros de Londrina e Cambé neste sábado (2)</titulo>
+    <resumo>Sanepar informou na manhã de sábado (2) falta de água em bairros de Londrina e Cambé por manutenção emergencial na ETA Tibagi para corrigir vazamento em adutora de grande diâmetro; normalização gradual prevista para a tarde, com prioridade a hospitais, escolas e unidades de saúde, e pedido de uso racional. Sem bairro nomeado na matéria.</resumo>
+    <data_publicacao>2027-01-02T09:38:00-03:00</data_publicacao>
+    <data_fato>2027-01-02</data_fato>
+    <periodo>principal</periodo>
+    <canal>noticias</canal>
+    <fonte>cbnlondrina.com.br</fonte>
+    <autor>João Gabriel Rodrigues</autor>
+    <url>https://cbnlondrina.com.br/materias/falta-de-agua-atinge-bairros-de-londrina-e-cambe-neste-sabado-2</url>
+    <cidade>Londrina</cidade>
+    <bairro/>
+    <local_detalhe>ETA Tibagi; bairros de Londrina e Cambé não nomeados</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta_de_agua</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>sinal_agregado</tipo_sinal>
+    <confianca>media</confianca>
+    <status>em_atendimento</status>
+    <cluster_id>agua-londrina-cambe-eta-tibagi-2027-01-02</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>falta de água</palavra>
+      <palavra>Sanepar</palavra>
+      <palavra>ETA Tibagi</palavra>
+      <palavra>Cambé</palavra>
+      <palavra>sem água</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+
+    </fontes_relacionadas>
+  </item>
+  <item>
+    <id>londrina-rua-porto-jd-piza-sanepar-londrinapod-2027-01-02</id>
+    <titulo>Rua Porto, no Jardim Piza, com buracos e lama vira cobrança à Sanepar</titulo>
+    <resumo>Reel do @londrinapod publicado na manhã de 2/1 mostra rua esburacada e molhada/com lama e apela novamente à Sanepar; comentário fixado do autor identifica Rua Porto - Jd Piza. Comentários relatam falta de água em outros bairros (evidências agrupadas).</resumo>
+    <data_publicacao>2027-01-02</data_publicacao>
+    <data_fato>2027-01-02</data_fato>
+    <periodo>principal</periodo>
+    <canal>instagram</canal>
+    <fonte>Instagram</fonte>
+    <autor>@londrinapod</autor>
+    <url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url>
+    <cidade>Londrina</cidade>
+    <bairro>Jardim Piza</bairro>
+    <local_detalhe>Rua Porto</local_detalhe>
+    <categoria>agua_esgoto</categoria>
+    <subcategoria>falta_de_agua_e_via_danificada</subcategoria>
+    <urgencia>alta</urgencia>
+    <sentimento>negativo</sentimento>
+    <engajamento/>
+    <tipo_sinal>demanda_cidada_direta</tipo_sinal>
+    <confianca>media</confianca>
+    <status>aberto</status>
+    <cluster_id>agua-londrina-cambe-eta-tibagi-2027-01-02</cluster_id>
+    <incluir_no_ranking>true</incluir_no_ranking>
+    <palavras_chave>
+      <palavra>#londrina</palavra>
+      <palavra>#londrinapod</palavra>
+      <palavra>#londrinando</palavra>
+      <palavra>#londrinense</palavra>
+      <palavra>#londrinapr</palavra>
+      <palavra>#londrinanews</palavra>
+      <palavra>#londrinaoficial</palavra>
+      <palavra>#londrinacity</palavra>
+      <palavra>#londrinaeregiao</palavra>
+      <palavra>Sanepar</palavra>
+      <palavra>sem água</palavra>
+      <palavra>rua esburacada</palavra>
+    </palavras_chave>
+    <fontes_relacionadas>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post</nome><titulo>Comentário — Jatobá</titulo><resumo>Comentário relata falta de água no Jatobá (zona sul). (zona sul)</resumo><bairro>Jatobá</bairro><canal>instagram</canal><data/><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></fonte_relacionada>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post</nome><titulo>Comentário — San Fernando</titulo><resumo>Comentário relata falta de água no San Fernando.</resumo><bairro>San Fernando</bairro><canal>instagram</canal><data/><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></fonte_relacionada>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post</nome><titulo>Comentário — Jardim Adriana II</titulo><resumo>Comentário relata falta de água no Jardim Adriana II / Rua Escócia e cita previsão da Sanepar para 23h59. (Rua Escócia)</resumo><bairro>Jardim Adriana II</bairro><canal>instagram</canal><data/><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></fonte_relacionada>
+      <fonte_relacionada tipo="comentario"><nome>Comentário no post</nome><titulo>Comentário de morador</titulo><resumo>Comentário relata estar sem água desde a noite anterior; outro comentário diz que a água já voltou (relatos não verificados).</resumo><canal>instagram</canal><data/><url>https://www.instagram.com/londrinapod/reel/Dhshs34uBCM/</url></fonte_relacionada>
+    </fontes_relacionadas>
+  </item>
   <item>
     <id>londrina-coleta-lixo-semana-marcio-rosa-2027-01-01</id>
     <titulo>Morador de Londrina reclama de uma semana sem coleta de lixo e cobra vereadores e Prefeitura</titulo>
